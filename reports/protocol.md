@@ -41,3 +41,39 @@ failure, joint tracking error, or control effort on paired simulated cases?
   config SHA-256 and validation SHA-256 in each full run's manifest.
   Incomplete attempts are preserved and restarted in a new run directory
   unless exact continuation has independently been verified.
+
+## Dynamics, observations and time convention
+
+The simulated rigid vertical arm obeys
+`M(q) q_ddot + C(q,q_dot) + G(q) + B q_dot = tau`.
+Angles are measured from the horizontal. Gravity loads and coupling
+are reconstructed from kinematics and the link-center inertias; a tip
+payload is a point mass. The nominal controller computes
+`a* = q_ref_ddot + Kp(q_ref-q) + Kd(q_ref_dot-q_dot)`
+using the nominal model to form raw torque. Gains are 64 and 16 and
+both methods share the actuator bounds ±20 and ±8 N m. The plant and
+controller never share the uncertain test parameters with the actor.
+
+Ordinary decisions hold torque through ten RK4 steps at 0.002 s,
+so the actor period is 0.020 s. The state starts at the fixed initial
+reference plus the scenario's angle offsets, with zero velocity.
+The ten normalized observations encode angle, angular speed and
+position/velocity/accelerative reference terms. Specifically they
+are each 2D: `q/pi`, `dq/8`, `(qr-q)/pi`, `(dqr-dq)/10`, and
+`ddqr/2`. Two normalized commands in [-1,1] map directly to applied
+torques. End the episode on angle or speed limit, or truncate at
+200 decisions. For direct control, one reward is
+`exp(-E-0.1*V)-0.02*U-10*terminated`, with E and V the mean squared
+normalized post-action tracking errors, and U the mean applied action square.
+
+## Held-out evaluation
+
+S08 selected three checkpoints per learning group. The S09 preflight
+requires both the exact committed selection manifest and every model SHA,
+plus the committed primary and transfer scenarios and unchanged frozen
+dynamics and metric code. S09 adds an evaluation CLI and independent
+data verifier, not a change to the training algorithm or scientific setup.
+Use the first start under case D on the primary path, seed 22, as the
+representative trace. Results are primary B–D first, followed by E
+(out-of-range mass), F (tip payload) and transfer. There are ten different
+starts per case, but only three independent training seeds per group.

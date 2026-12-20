@@ -1,0 +1,11 @@
+{
+  "episode_keys": 840,
+  "maximum_absolute_numeric_difference": 0.0,
+  "tolerances": {
+    "relative": 1e-05,
+    "absolute": 1e-06
+  },
+  "equal_analysis_tables": 4,
+  "equal_vector_figures": 8,
+  "equal_png_pixels": 8
+}
