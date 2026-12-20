@@ -1,0 +1,2578 @@
+{
+  "cases": [
+    {
+      "id": "r65-rest-bothDown-mild",
+      "pair": "bothDown-mild",
+      "plant": "bothDown",
+      "route": {
+        "family": "blend-j",
+        "amp": [
+          [
+            6.64,
+            -7.16
+          ],
+          [
+            -3.34,
+            5.51
+          ],
+          [
+            0.84,
+            -0.71
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          4
+        ],
+        "hold": 0.51,
+        "duration": 3.49,
+        "anchor": [
+          -52.9,
+          58.4
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.16,
+              2.77
+            ],
+            [
+              2.43,
+              -1.62
+            ],
+            [
+              0.41,
+              -0.26
+            ]
+          ],
+          "freq": [
+            1,
+            2,
+            5
+          ],
+          "hold": 0.51,
+          "duration": 3.49
+        }
+      },
+      "noise": "mild",
+      "nuisance": [
+        0.92,
+        1.08,
+        0.082,
+        0.083
+      ],
+      "before": 0.455,
+      "after": 0.032,
+      "fr_after": [
+        0.033,
+        0.036
+      ],
+      "start_offset": [
+        0.8135671623208516,
+        -0.5729998587043179
+      ],
+      "cal_seed": 527735705,
+      "test_seed": 1598655824,
+      "tier": "rest",
+      "motion": "rest",
+      "event_step": 20
+    },
+    {
+      "id": "r65-rest-bothDown-stress",
+      "pair": "bothDown-stress",
+      "plant": "bothDown",
+      "route": {
+        "family": "blend-j",
+        "amp": [
+          [
+            6.64,
+            -7.16
+          ],
+          [
+            -3.34,
+            5.51
+          ],
+          [
+            0.84,
+            -0.71
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          4
+        ],
+        "hold": 0.51,
+        "duration": 3.49,
+        "anchor": [
+          -52.9,
+          58.4
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.16,
+              2.77
+            ],
+            [
+              2.43,
+              -1.62
+            ],
+            [
+              0.41,
+              -0.26
+            ]
+          ],
+          "freq": [
+            1,
+            2,
+            5
+          ],
+          "hold": 0.51,
+          "duration": 3.49
+        }
+      },
+      "noise": "stress",
+      "nuisance": [
+        0.92,
+        1.08,
+        0.082,
+        0.083
+      ],
+      "before": 0.455,
+      "after": 0.032,
+      "fr_after": [
+        0.033,
+        0.036
+      ],
+      "start_offset": [
+        0.4742296171707576,
+        -0.7573513256938915
+      ],
+      "cal_seed": 1529480668,
+      "test_seed": 884930503,
+      "tier": "rest",
+      "motion": "rest",
+      "event_step": 20
+    },
+    {
+      "id": "r65-rest-bothUp-mild",
+      "pair": "bothUp-mild",
+      "plant": "bothUp",
+      "route": {
+        "family": "blend-i",
+        "amp": [
+          [
+            7.35,
+            -6.14
+          ],
+          [
+            5.61,
+            -4.78
+          ],
+          [
+            0.82,
+            -0.63
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          5
+        ],
+        "hold": 0.5,
+        "duration": 3.5,
+        "anchor": [
+          -47.4,
+          64.7
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.53,
+              3.54
+            ],
+            [
+              3.22,
+              -2.16
+            ],
+            [
+              0.52,
+              -0.3
+            ]
+          ],
+          "freq": [
+            1,
+            3,
+            4
+          ],
+          "hold": 0.5,
+          "duration": 3.5
+        }
+      },
+      "noise": "mild",
+      "nuisance": [
+        0.93,
+        1.12,
+        0.039,
+        0.042
+      ],
+      "before": 0.113,
+      "after": 0.437,
+      "fr_after": [
+        0.083,
+        0.089
+      ],
+      "start_offset": [
+        1.0018490077091122,
+        -0.5764805270023838
+      ],
+      "cal_seed": 791950683,
+      "test_seed": 1832436046,
+      "tier": "rest",
+      "motion": "rest",
+      "event_step": 17
+    },
+    {
+      "id": "r65-rest-bothUp-stress",
+      "pair": "bothUp-stress",
+      "plant": "bothUp",
+      "route": {
+        "family": "blend-i",
+        "amp": [
+          [
+            7.35,
+            -6.14
+          ],
+          [
+            5.61,
+            -4.78
+          ],
+          [
+            0.82,
+            -0.63
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          5
+        ],
+        "hold": 0.5,
+        "duration": 3.5,
+        "anchor": [
+          -47.4,
+          64.7
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.53,
+              3.54
+            ],
+            [
+              3.22,
+              -2.16
+            ],
+            [
+              0.52,
+              -0.3
+            ]
+          ],
+          "freq": [
+            1,
+            3,
+            4
+          ],
+          "hold": 0.5,
+          "duration": 3.5
+        }
+      },
+      "noise": "stress",
+      "nuisance": [
+        0.93,
+        1.12,
+        0.039,
+        0.042
+      ],
+      "before": 0.113,
+      "after": 0.437,
+      "fr_after": [
+        0.083,
+        0.089
+      ],
+      "start_offset": [
+        0.8073905298150541,
+        -1.0733765205434742
+      ],
+      "cal_seed": 1836129529,
+      "test_seed": 819455559,
+      "tier": "rest",
+      "motion": "rest",
+      "event_step": 17
+    },
+    {
+      "id": "r65-rest-sham0-mild",
+      "pair": "sham0-mild",
+      "plant": "sham0",
+      "route": {
+        "family": "blend-i",
+        "amp": [
+          [
+            7.35,
+            -6.14
+          ],
+          [
+            5.61,
+            -4.78
+          ],
+          [
+            0.82,
+            -0.63
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          5
+        ],
+        "hold": 0.5,
+        "duration": 3.5,
+        "anchor": [
+          -47.4,
+          64.7
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.53,
+              3.54
+            ],
+            [
+              3.22,
+              -2.16
+            ],
+            [
+              0.52,
+              -0.3
+            ]
+          ],
+          "freq": [
+            1,
+            3,
+            4
+          ],
+          "hold": 0.5,
+          "duration": 3.5
+        }
+      },
+      "noise": "mild",
+      "nuisance": [
+        0.96,
+        1.08,
+        0.044,
+        0.058
+      ],
+      "before": 0.0,
+      "after": 0.0,
+      "fr_after": [
+        0.044,
+        0.058
+      ],
+      "start_offset": [
+        -0.3382960431643117,
+        1.296782237259699
+      ],
+      "cal_seed": 1029866014,
+      "test_seed": 1017272756,
+      "tier": "rest",
+      "motion": "rest",
+      "event_step": 17
+    },
+    {
+      "id": "r65-rest-sham0-stress",
+      "pair": "sham0-stress",
+      "plant": "sham0",
+      "route": {
+        "family": "blend-i",
+        "amp": [
+          [
+            7.35,
+            -6.14
+          ],
+          [
+            5.61,
+            -4.78
+          ],
+          [
+            0.82,
+            -0.63
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          5
+        ],
+        "hold": 0.5,
+        "duration": 3.5,
+        "anchor": [
+          -47.4,
+          64.7
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.53,
+              3.54
+            ],
+            [
+              3.22,
+              -2.16
+            ],
+            [
+              0.52,
+              -0.3
+            ]
+          ],
+          "freq": [
+            1,
+            3,
+            4
+          ],
+          "hold": 0.5,
+          "duration": 3.5
+        }
+      },
+      "noise": "stress",
+      "nuisance": [
+        0.96,
+        1.08,
+        0.044,
+        0.058
+      ],
+      "before": 0.0,
+      "after": 0.0,
+      "fr_after": [
+        0.044,
+        0.058
+      ],
+      "start_offset": [
+        -0.8956575844487225,
+        0.7328044225119192
+      ],
+      "cal_seed": 955014057,
+      "test_seed": 1574630332,
+      "tier": "rest",
+      "motion": "rest",
+      "event_step": 17
+    },
+    {
+      "id": "r65-rest-shamL-mild",
+      "pair": "shamL-mild",
+      "plant": "shamL",
+      "route": {
+        "family": "blend-j",
+        "amp": [
+          [
+            6.64,
+            -7.16
+          ],
+          [
+            -3.34,
+            5.51
+          ],
+          [
+            0.84,
+            -0.71
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          4
+        ],
+        "hold": 0.51,
+        "duration": 3.49,
+        "anchor": [
+          -52.9,
+          58.4
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.16,
+              2.77
+            ],
+            [
+              2.43,
+              -1.62
+            ],
+            [
+              0.41,
+              -0.26
+            ]
+          ],
+          "freq": [
+            1,
+            2,
+            5
+          ],
+          "hold": 0.51,
+          "duration": 3.49
+        }
+      },
+      "noise": "mild",
+      "nuisance": [
+        1.13,
+        0.91,
+        0.059,
+        0.046
+      ],
+      "before": 0.284,
+      "after": 0.284,
+      "fr_after": [
+        0.059,
+        0.046
+      ],
+      "start_offset": [
+        0.46296962899350036,
+        0.21184068668566547
+      ],
+      "cal_seed": 914251284,
+      "test_seed": 551315560,
+      "tier": "rest",
+      "motion": "rest",
+      "event_step": 20
+    },
+    {
+      "id": "r65-rest-shamL-stress",
+      "pair": "shamL-stress",
+      "plant": "shamL",
+      "route": {
+        "family": "blend-j",
+        "amp": [
+          [
+            6.64,
+            -7.16
+          ],
+          [
+            -3.34,
+            5.51
+          ],
+          [
+            0.84,
+            -0.71
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          4
+        ],
+        "hold": 0.51,
+        "duration": 3.49,
+        "anchor": [
+          -52.9,
+          58.4
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.16,
+              2.77
+            ],
+            [
+              2.43,
+              -1.62
+            ],
+            [
+              0.41,
+              -0.26
+            ]
+          ],
+          "freq": [
+            1,
+            2,
+            5
+          ],
+          "hold": 0.51,
+          "duration": 3.49
+        }
+      },
+      "noise": "stress",
+      "nuisance": [
+        1.13,
+        0.91,
+        0.059,
+        0.046
+      ],
+      "before": 0.284,
+      "after": 0.284,
+      "fr_after": [
+        0.059,
+        0.046
+      ],
+      "start_offset": [
+        0.03881220127504159,
+        0.7708053181040391
+      ],
+      "cal_seed": 1450572554,
+      "test_seed": 1402375693,
+      "tier": "rest",
+      "motion": "rest",
+      "event_step": 20
+    },
+    {
+      "id": "r65-rest-tipDown-mild",
+      "pair": "tipDown-mild",
+      "plant": "tipDown",
+      "route": {
+        "family": "blend-j",
+        "amp": [
+          [
+            6.64,
+            -7.16
+          ],
+          [
+            -3.34,
+            5.51
+          ],
+          [
+            0.84,
+            -0.71
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          4
+        ],
+        "hold": 0.51,
+        "duration": 3.49,
+        "anchor": [
+          -52.9,
+          58.4
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.16,
+              2.77
+            ],
+            [
+              2.43,
+              -1.62
+            ],
+            [
+              0.41,
+              -0.26
+            ]
+          ],
+          "freq": [
+            1,
+            2,
+            5
+          ],
+          "hold": 0.51,
+          "duration": 3.49
+        }
+      },
+      "noise": "mild",
+      "nuisance": [
+        1.09,
+        0.92,
+        0.058,
+        0.044
+      ],
+      "before": 0.432,
+      "after": 0.158,
+      "fr_after": [
+        0.058,
+        0.044
+      ],
+      "start_offset": [
+        1.2069806292845364,
+        0.6742890726007011
+      ],
+      "cal_seed": 894876244,
+      "test_seed": 452141738,
+      "tier": "rest",
+      "motion": "rest",
+      "event_step": 20
+    },
+    {
+      "id": "r65-rest-tipDown-stress",
+      "pair": "tipDown-stress",
+      "plant": "tipDown",
+      "route": {
+        "family": "blend-j",
+        "amp": [
+          [
+            6.64,
+            -7.16
+          ],
+          [
+            -3.34,
+            5.51
+          ],
+          [
+            0.84,
+            -0.71
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          4
+        ],
+        "hold": 0.51,
+        "duration": 3.49,
+        "anchor": [
+          -52.9,
+          58.4
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.16,
+              2.77
+            ],
+            [
+              2.43,
+              -1.62
+            ],
+            [
+              0.41,
+              -0.26
+            ]
+          ],
+          "freq": [
+            1,
+            2,
+            5
+          ],
+          "hold": 0.51,
+          "duration": 3.49
+        }
+      },
+      "noise": "stress",
+      "nuisance": [
+        1.09,
+        0.92,
+        0.058,
+        0.044
+      ],
+      "before": 0.432,
+      "after": 0.158,
+      "fr_after": [
+        0.058,
+        0.044
+      ],
+      "start_offset": [
+        -0.23900466136243637,
+        -0.20518749950006576
+      ],
+      "cal_seed": 685249096,
+      "test_seed": 1079658592,
+      "tier": "rest",
+      "motion": "rest",
+      "event_step": 20
+    },
+    {
+      "id": "r65-rest-tipUp-mild",
+      "pair": "tipUp-mild",
+      "plant": "tipUp",
+      "route": {
+        "family": "blend-i",
+        "amp": [
+          [
+            7.35,
+            -6.14
+          ],
+          [
+            5.61,
+            -4.78
+          ],
+          [
+            0.82,
+            -0.63
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          5
+        ],
+        "hold": 0.5,
+        "duration": 3.5,
+        "anchor": [
+          -47.4,
+          64.7
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.53,
+              3.54
+            ],
+            [
+              3.22,
+              -2.16
+            ],
+            [
+              0.52,
+              -0.3
+            ]
+          ],
+          "freq": [
+            1,
+            3,
+            4
+          ],
+          "hold": 0.5,
+          "duration": 3.5
+        }
+      },
+      "noise": "mild",
+      "nuisance": [
+        1.05,
+        0.96,
+        0.043,
+        0.056
+      ],
+      "before": 0.094,
+      "after": 0.343,
+      "fr_after": [
+        0.043,
+        0.056
+      ],
+      "start_offset": [
+        -0.9777597826474964,
+        1.09949670418263
+      ],
+      "cal_seed": 1775597330,
+      "test_seed": 780593005,
+      "tier": "rest",
+      "motion": "rest",
+      "event_step": 17
+    },
+    {
+      "id": "r65-rest-tipUp-stress",
+      "pair": "tipUp-stress",
+      "plant": "tipUp",
+      "route": {
+        "family": "blend-i",
+        "amp": [
+          [
+            7.35,
+            -6.14
+          ],
+          [
+            5.61,
+            -4.78
+          ],
+          [
+            0.82,
+            -0.63
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          5
+        ],
+        "hold": 0.5,
+        "duration": 3.5,
+        "anchor": [
+          -47.4,
+          64.7
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.53,
+              3.54
+            ],
+            [
+              3.22,
+              -2.16
+            ],
+            [
+              0.52,
+              -0.3
+            ]
+          ],
+          "freq": [
+            1,
+            3,
+            4
+          ],
+          "hold": 0.5,
+          "duration": 3.5
+        }
+      },
+      "noise": "stress",
+      "nuisance": [
+        1.05,
+        0.96,
+        0.043,
+        0.056
+      ],
+      "before": 0.094,
+      "after": 0.343,
+      "fr_after": [
+        0.043,
+        0.056
+      ],
+      "start_offset": [
+        0.7689218997942231,
+        -0.500646917117276
+      ],
+      "cal_seed": 1250273489,
+      "test_seed": 817431971,
+      "tier": "rest",
+      "motion": "rest",
+      "event_step": 17
+    },
+    {
+      "id": "r65-rest-viscDown-mild",
+      "pair": "viscDown-mild",
+      "plant": "viscDown",
+      "route": {
+        "family": "blend-j",
+        "amp": [
+          [
+            6.64,
+            -7.16
+          ],
+          [
+            -3.34,
+            5.51
+          ],
+          [
+            0.84,
+            -0.71
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          4
+        ],
+        "hold": 0.51,
+        "duration": 3.49,
+        "anchor": [
+          -52.9,
+          58.4
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.16,
+              2.77
+            ],
+            [
+              2.43,
+              -1.62
+            ],
+            [
+              0.41,
+              -0.26
+            ]
+          ],
+          "freq": [
+            1,
+            2,
+            5
+          ],
+          "hold": 0.51,
+          "duration": 3.49
+        }
+      },
+      "noise": "mild",
+      "nuisance": [
+        1.1,
+        0.93,
+        0.079,
+        0.084
+      ],
+      "before": 0.239,
+      "after": 0.239,
+      "fr_after": [
+        0.031,
+        0.034
+      ],
+      "start_offset": [
+        0.7457342363028581,
+        -1.152810361424192
+      ],
+      "cal_seed": 309319468,
+      "test_seed": 715365819,
+      "tier": "rest",
+      "motion": "rest",
+      "event_step": 20
+    },
+    {
+      "id": "r65-rest-viscDown-stress",
+      "pair": "viscDown-stress",
+      "plant": "viscDown",
+      "route": {
+        "family": "blend-j",
+        "amp": [
+          [
+            6.64,
+            -7.16
+          ],
+          [
+            -3.34,
+            5.51
+          ],
+          [
+            0.84,
+            -0.71
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          4
+        ],
+        "hold": 0.51,
+        "duration": 3.49,
+        "anchor": [
+          -52.9,
+          58.4
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.16,
+              2.77
+            ],
+            [
+              2.43,
+              -1.62
+            ],
+            [
+              0.41,
+              -0.26
+            ]
+          ],
+          "freq": [
+            1,
+            2,
+            5
+          ],
+          "hold": 0.51,
+          "duration": 3.49
+        }
+      },
+      "noise": "stress",
+      "nuisance": [
+        1.1,
+        0.93,
+        0.079,
+        0.084
+      ],
+      "before": 0.239,
+      "after": 0.239,
+      "fr_after": [
+        0.031,
+        0.034
+      ],
+      "start_offset": [
+        -0.4503987441525815,
+        -0.8143146465786111
+      ],
+      "cal_seed": 491830539,
+      "test_seed": 1489887868,
+      "tier": "rest",
+      "motion": "rest",
+      "event_step": 20
+    },
+    {
+      "id": "r65-rest-viscUp-mild",
+      "pair": "viscUp-mild",
+      "plant": "viscUp",
+      "route": {
+        "family": "blend-i",
+        "amp": [
+          [
+            7.35,
+            -6.14
+          ],
+          [
+            5.61,
+            -4.78
+          ],
+          [
+            0.82,
+            -0.63
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          5
+        ],
+        "hold": 0.5,
+        "duration": 3.5,
+        "anchor": [
+          -47.4,
+          64.7
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.53,
+              3.54
+            ],
+            [
+              3.22,
+              -2.16
+            ],
+            [
+              0.52,
+              -0.3
+            ]
+          ],
+          "freq": [
+            1,
+            3,
+            4
+          ],
+          "hold": 0.5,
+          "duration": 3.5
+        }
+      },
+      "noise": "mild",
+      "nuisance": [
+        0.94,
+        1.13,
+        0.032,
+        0.039
+      ],
+      "before": 0.261,
+      "after": 0.261,
+      "fr_after": [
+        0.086,
+        0.092
+      ],
+      "start_offset": [
+        -0.18669099553855428,
+        -0.744336605385086
+      ],
+      "cal_seed": 1708479843,
+      "test_seed": 1844611899,
+      "tier": "rest",
+      "motion": "rest",
+      "event_step": 17
+    },
+    {
+      "id": "r65-rest-viscUp-stress",
+      "pair": "viscUp-stress",
+      "plant": "viscUp",
+      "route": {
+        "family": "blend-i",
+        "amp": [
+          [
+            7.35,
+            -6.14
+          ],
+          [
+            5.61,
+            -4.78
+          ],
+          [
+            0.82,
+            -0.63
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          5
+        ],
+        "hold": 0.5,
+        "duration": 3.5,
+        "anchor": [
+          -47.4,
+          64.7
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.53,
+              3.54
+            ],
+            [
+              3.22,
+              -2.16
+            ],
+            [
+              0.52,
+              -0.3
+            ]
+          ],
+          "freq": [
+            1,
+            3,
+            4
+          ],
+          "hold": 0.5,
+          "duration": 3.5
+        }
+      },
+      "noise": "stress",
+      "nuisance": [
+        0.94,
+        1.13,
+        0.032,
+        0.039
+      ],
+      "before": 0.261,
+      "after": 0.261,
+      "fr_after": [
+        0.086,
+        0.092
+      ],
+      "start_offset": [
+        1.1804947678631594,
+        -1.1452923523829859
+      ],
+      "cal_seed": 1761133169,
+      "test_seed": 1019401863,
+      "tier": "rest",
+      "motion": "rest",
+      "event_step": 17
+    },
+    {
+      "id": "r65-moving-bothDown-mild",
+      "pair": "bothDown-mild",
+      "plant": "bothDown",
+      "route": {
+        "family": "blend-i",
+        "amp": [
+          [
+            7.35,
+            -6.14
+          ],
+          [
+            5.61,
+            -4.78
+          ],
+          [
+            0.82,
+            -0.63
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          5
+        ],
+        "hold": 0.5,
+        "duration": 3.5,
+        "anchor": [
+          -47.4,
+          64.7
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.53,
+              3.54
+            ],
+            [
+              3.22,
+              -2.16
+            ],
+            [
+              0.52,
+              -0.3
+            ]
+          ],
+          "freq": [
+            1,
+            3,
+            4
+          ],
+          "hold": 0.5,
+          "duration": 3.5
+        }
+      },
+      "noise": "mild",
+      "nuisance": [
+        0.92,
+        1.08,
+        0.082,
+        0.083
+      ],
+      "before": 0.455,
+      "after": 0.032,
+      "fr_after": [
+        0.033,
+        0.036
+      ],
+      "start_offset": [
+        0.8135671623208516,
+        -0.5729998587043179
+      ],
+      "cal_seed": 527735705,
+      "test_seed": 1598655824,
+      "tier": "moving",
+      "motion": "moving",
+      "event_step": 75
+    },
+    {
+      "id": "r65-moving-bothDown-stress",
+      "pair": "bothDown-stress",
+      "plant": "bothDown",
+      "route": {
+        "family": "blend-i",
+        "amp": [
+          [
+            7.35,
+            -6.14
+          ],
+          [
+            5.61,
+            -4.78
+          ],
+          [
+            0.82,
+            -0.63
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          5
+        ],
+        "hold": 0.5,
+        "duration": 3.5,
+        "anchor": [
+          -47.4,
+          64.7
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.53,
+              3.54
+            ],
+            [
+              3.22,
+              -2.16
+            ],
+            [
+              0.52,
+              -0.3
+            ]
+          ],
+          "freq": [
+            1,
+            3,
+            4
+          ],
+          "hold": 0.5,
+          "duration": 3.5
+        }
+      },
+      "noise": "stress",
+      "nuisance": [
+        0.92,
+        1.08,
+        0.082,
+        0.083
+      ],
+      "before": 0.455,
+      "after": 0.032,
+      "fr_after": [
+        0.033,
+        0.036
+      ],
+      "start_offset": [
+        0.4742296171707576,
+        -0.7573513256938915
+      ],
+      "cal_seed": 1529480668,
+      "test_seed": 884930503,
+      "tier": "moving",
+      "motion": "moving",
+      "event_step": 75
+    },
+    {
+      "id": "r65-moving-bothUp-mild",
+      "pair": "bothUp-mild",
+      "plant": "bothUp",
+      "route": {
+        "family": "blend-j",
+        "amp": [
+          [
+            6.64,
+            -7.16
+          ],
+          [
+            -3.34,
+            5.51
+          ],
+          [
+            0.84,
+            -0.71
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          4
+        ],
+        "hold": 0.51,
+        "duration": 3.49,
+        "anchor": [
+          -52.9,
+          58.4
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.16,
+              2.77
+            ],
+            [
+              2.43,
+              -1.62
+            ],
+            [
+              0.41,
+              -0.26
+            ]
+          ],
+          "freq": [
+            1,
+            2,
+            5
+          ],
+          "hold": 0.51,
+          "duration": 3.49
+        }
+      },
+      "noise": "mild",
+      "nuisance": [
+        0.93,
+        1.12,
+        0.039,
+        0.042
+      ],
+      "before": 0.113,
+      "after": 0.437,
+      "fr_after": [
+        0.083,
+        0.089
+      ],
+      "start_offset": [
+        1.0018490077091122,
+        -0.5764805270023838
+      ],
+      "cal_seed": 791950683,
+      "test_seed": 1832436046,
+      "tier": "moving",
+      "motion": "moving",
+      "event_step": 73
+    },
+    {
+      "id": "r65-moving-bothUp-stress",
+      "pair": "bothUp-stress",
+      "plant": "bothUp",
+      "route": {
+        "family": "blend-j",
+        "amp": [
+          [
+            6.64,
+            -7.16
+          ],
+          [
+            -3.34,
+            5.51
+          ],
+          [
+            0.84,
+            -0.71
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          4
+        ],
+        "hold": 0.51,
+        "duration": 3.49,
+        "anchor": [
+          -52.9,
+          58.4
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.16,
+              2.77
+            ],
+            [
+              2.43,
+              -1.62
+            ],
+            [
+              0.41,
+              -0.26
+            ]
+          ],
+          "freq": [
+            1,
+            2,
+            5
+          ],
+          "hold": 0.51,
+          "duration": 3.49
+        }
+      },
+      "noise": "stress",
+      "nuisance": [
+        0.93,
+        1.12,
+        0.039,
+        0.042
+      ],
+      "before": 0.113,
+      "after": 0.437,
+      "fr_after": [
+        0.083,
+        0.089
+      ],
+      "start_offset": [
+        0.8073905298150541,
+        -1.0733765205434742
+      ],
+      "cal_seed": 1836129529,
+      "test_seed": 819455559,
+      "tier": "moving",
+      "motion": "moving",
+      "event_step": 73
+    },
+    {
+      "id": "r65-moving-sham0-mild",
+      "pair": "sham0-mild",
+      "plant": "sham0",
+      "route": {
+        "family": "blend-j",
+        "amp": [
+          [
+            6.64,
+            -7.16
+          ],
+          [
+            -3.34,
+            5.51
+          ],
+          [
+            0.84,
+            -0.71
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          4
+        ],
+        "hold": 0.51,
+        "duration": 3.49,
+        "anchor": [
+          -52.9,
+          58.4
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.16,
+              2.77
+            ],
+            [
+              2.43,
+              -1.62
+            ],
+            [
+              0.41,
+              -0.26
+            ]
+          ],
+          "freq": [
+            1,
+            2,
+            5
+          ],
+          "hold": 0.51,
+          "duration": 3.49
+        }
+      },
+      "noise": "mild",
+      "nuisance": [
+        0.96,
+        1.08,
+        0.044,
+        0.058
+      ],
+      "before": 0.0,
+      "after": 0.0,
+      "fr_after": [
+        0.044,
+        0.058
+      ],
+      "start_offset": [
+        -0.3382960431643117,
+        1.296782237259699
+      ],
+      "cal_seed": 1029866014,
+      "test_seed": 1017272756,
+      "tier": "moving",
+      "motion": "moving",
+      "event_step": 73
+    },
+    {
+      "id": "r65-moving-sham0-stress",
+      "pair": "sham0-stress",
+      "plant": "sham0",
+      "route": {
+        "family": "blend-j",
+        "amp": [
+          [
+            6.64,
+            -7.16
+          ],
+          [
+            -3.34,
+            5.51
+          ],
+          [
+            0.84,
+            -0.71
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          4
+        ],
+        "hold": 0.51,
+        "duration": 3.49,
+        "anchor": [
+          -52.9,
+          58.4
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.16,
+              2.77
+            ],
+            [
+              2.43,
+              -1.62
+            ],
+            [
+              0.41,
+              -0.26
+            ]
+          ],
+          "freq": [
+            1,
+            2,
+            5
+          ],
+          "hold": 0.51,
+          "duration": 3.49
+        }
+      },
+      "noise": "stress",
+      "nuisance": [
+        0.96,
+        1.08,
+        0.044,
+        0.058
+      ],
+      "before": 0.0,
+      "after": 0.0,
+      "fr_after": [
+        0.044,
+        0.058
+      ],
+      "start_offset": [
+        -0.8956575844487225,
+        0.7328044225119192
+      ],
+      "cal_seed": 955014057,
+      "test_seed": 1574630332,
+      "tier": "moving",
+      "motion": "moving",
+      "event_step": 73
+    },
+    {
+      "id": "r65-moving-shamL-mild",
+      "pair": "shamL-mild",
+      "plant": "shamL",
+      "route": {
+        "family": "blend-i",
+        "amp": [
+          [
+            7.35,
+            -6.14
+          ],
+          [
+            5.61,
+            -4.78
+          ],
+          [
+            0.82,
+            -0.63
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          5
+        ],
+        "hold": 0.5,
+        "duration": 3.5,
+        "anchor": [
+          -47.4,
+          64.7
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.53,
+              3.54
+            ],
+            [
+              3.22,
+              -2.16
+            ],
+            [
+              0.52,
+              -0.3
+            ]
+          ],
+          "freq": [
+            1,
+            3,
+            4
+          ],
+          "hold": 0.5,
+          "duration": 3.5
+        }
+      },
+      "noise": "mild",
+      "nuisance": [
+        1.13,
+        0.91,
+        0.059,
+        0.046
+      ],
+      "before": 0.284,
+      "after": 0.284,
+      "fr_after": [
+        0.059,
+        0.046
+      ],
+      "start_offset": [
+        0.46296962899350036,
+        0.21184068668566547
+      ],
+      "cal_seed": 914251284,
+      "test_seed": 551315560,
+      "tier": "moving",
+      "motion": "moving",
+      "event_step": 75
+    },
+    {
+      "id": "r65-moving-shamL-stress",
+      "pair": "shamL-stress",
+      "plant": "shamL",
+      "route": {
+        "family": "blend-i",
+        "amp": [
+          [
+            7.35,
+            -6.14
+          ],
+          [
+            5.61,
+            -4.78
+          ],
+          [
+            0.82,
+            -0.63
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          5
+        ],
+        "hold": 0.5,
+        "duration": 3.5,
+        "anchor": [
+          -47.4,
+          64.7
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.53,
+              3.54
+            ],
+            [
+              3.22,
+              -2.16
+            ],
+            [
+              0.52,
+              -0.3
+            ]
+          ],
+          "freq": [
+            1,
+            3,
+            4
+          ],
+          "hold": 0.5,
+          "duration": 3.5
+        }
+      },
+      "noise": "stress",
+      "nuisance": [
+        1.13,
+        0.91,
+        0.059,
+        0.046
+      ],
+      "before": 0.284,
+      "after": 0.284,
+      "fr_after": [
+        0.059,
+        0.046
+      ],
+      "start_offset": [
+        0.03881220127504159,
+        0.7708053181040391
+      ],
+      "cal_seed": 1450572554,
+      "test_seed": 1402375693,
+      "tier": "moving",
+      "motion": "moving",
+      "event_step": 75
+    },
+    {
+      "id": "r65-moving-tipDown-mild",
+      "pair": "tipDown-mild",
+      "plant": "tipDown",
+      "route": {
+        "family": "blend-i",
+        "amp": [
+          [
+            7.35,
+            -6.14
+          ],
+          [
+            5.61,
+            -4.78
+          ],
+          [
+            0.82,
+            -0.63
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          5
+        ],
+        "hold": 0.5,
+        "duration": 3.5,
+        "anchor": [
+          -47.4,
+          64.7
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.53,
+              3.54
+            ],
+            [
+              3.22,
+              -2.16
+            ],
+            [
+              0.52,
+              -0.3
+            ]
+          ],
+          "freq": [
+            1,
+            3,
+            4
+          ],
+          "hold": 0.5,
+          "duration": 3.5
+        }
+      },
+      "noise": "mild",
+      "nuisance": [
+        1.09,
+        0.92,
+        0.058,
+        0.044
+      ],
+      "before": 0.432,
+      "after": 0.158,
+      "fr_after": [
+        0.058,
+        0.044
+      ],
+      "start_offset": [
+        1.2069806292845364,
+        0.6742890726007011
+      ],
+      "cal_seed": 894876244,
+      "test_seed": 452141738,
+      "tier": "moving",
+      "motion": "moving",
+      "event_step": 75
+    },
+    {
+      "id": "r65-moving-tipDown-stress",
+      "pair": "tipDown-stress",
+      "plant": "tipDown",
+      "route": {
+        "family": "blend-i",
+        "amp": [
+          [
+            7.35,
+            -6.14
+          ],
+          [
+            5.61,
+            -4.78
+          ],
+          [
+            0.82,
+            -0.63
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          5
+        ],
+        "hold": 0.5,
+        "duration": 3.5,
+        "anchor": [
+          -47.4,
+          64.7
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.53,
+              3.54
+            ],
+            [
+              3.22,
+              -2.16
+            ],
+            [
+              0.52,
+              -0.3
+            ]
+          ],
+          "freq": [
+            1,
+            3,
+            4
+          ],
+          "hold": 0.5,
+          "duration": 3.5
+        }
+      },
+      "noise": "stress",
+      "nuisance": [
+        1.09,
+        0.92,
+        0.058,
+        0.044
+      ],
+      "before": 0.432,
+      "after": 0.158,
+      "fr_after": [
+        0.058,
+        0.044
+      ],
+      "start_offset": [
+        -0.23900466136243637,
+        -0.20518749950006576
+      ],
+      "cal_seed": 685249096,
+      "test_seed": 1079658592,
+      "tier": "moving",
+      "motion": "moving",
+      "event_step": 75
+    },
+    {
+      "id": "r65-moving-tipUp-mild",
+      "pair": "tipUp-mild",
+      "plant": "tipUp",
+      "route": {
+        "family": "blend-j",
+        "amp": [
+          [
+            6.64,
+            -7.16
+          ],
+          [
+            -3.34,
+            5.51
+          ],
+          [
+            0.84,
+            -0.71
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          4
+        ],
+        "hold": 0.51,
+        "duration": 3.49,
+        "anchor": [
+          -52.9,
+          58.4
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.16,
+              2.77
+            ],
+            [
+              2.43,
+              -1.62
+            ],
+            [
+              0.41,
+              -0.26
+            ]
+          ],
+          "freq": [
+            1,
+            2,
+            5
+          ],
+          "hold": 0.51,
+          "duration": 3.49
+        }
+      },
+      "noise": "mild",
+      "nuisance": [
+        1.05,
+        0.96,
+        0.043,
+        0.056
+      ],
+      "before": 0.094,
+      "after": 0.343,
+      "fr_after": [
+        0.043,
+        0.056
+      ],
+      "start_offset": [
+        -0.9777597826474964,
+        1.09949670418263
+      ],
+      "cal_seed": 1775597330,
+      "test_seed": 780593005,
+      "tier": "moving",
+      "motion": "moving",
+      "event_step": 73
+    },
+    {
+      "id": "r65-moving-tipUp-stress",
+      "pair": "tipUp-stress",
+      "plant": "tipUp",
+      "route": {
+        "family": "blend-j",
+        "amp": [
+          [
+            6.64,
+            -7.16
+          ],
+          [
+            -3.34,
+            5.51
+          ],
+          [
+            0.84,
+            -0.71
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          4
+        ],
+        "hold": 0.51,
+        "duration": 3.49,
+        "anchor": [
+          -52.9,
+          58.4
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.16,
+              2.77
+            ],
+            [
+              2.43,
+              -1.62
+            ],
+            [
+              0.41,
+              -0.26
+            ]
+          ],
+          "freq": [
+            1,
+            2,
+            5
+          ],
+          "hold": 0.51,
+          "duration": 3.49
+        }
+      },
+      "noise": "stress",
+      "nuisance": [
+        1.05,
+        0.96,
+        0.043,
+        0.056
+      ],
+      "before": 0.094,
+      "after": 0.343,
+      "fr_after": [
+        0.043,
+        0.056
+      ],
+      "start_offset": [
+        0.7689218997942231,
+        -0.500646917117276
+      ],
+      "cal_seed": 1250273489,
+      "test_seed": 817431971,
+      "tier": "moving",
+      "motion": "moving",
+      "event_step": 73
+    },
+    {
+      "id": "r65-moving-viscDown-mild",
+      "pair": "viscDown-mild",
+      "plant": "viscDown",
+      "route": {
+        "family": "blend-i",
+        "amp": [
+          [
+            7.35,
+            -6.14
+          ],
+          [
+            5.61,
+            -4.78
+          ],
+          [
+            0.82,
+            -0.63
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          5
+        ],
+        "hold": 0.5,
+        "duration": 3.5,
+        "anchor": [
+          -47.4,
+          64.7
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.53,
+              3.54
+            ],
+            [
+              3.22,
+              -2.16
+            ],
+            [
+              0.52,
+              -0.3
+            ]
+          ],
+          "freq": [
+            1,
+            3,
+            4
+          ],
+          "hold": 0.5,
+          "duration": 3.5
+        }
+      },
+      "noise": "mild",
+      "nuisance": [
+        1.1,
+        0.93,
+        0.079,
+        0.084
+      ],
+      "before": 0.239,
+      "after": 0.239,
+      "fr_after": [
+        0.031,
+        0.034
+      ],
+      "start_offset": [
+        0.7457342363028581,
+        -1.152810361424192
+      ],
+      "cal_seed": 309319468,
+      "test_seed": 715365819,
+      "tier": "moving",
+      "motion": "moving",
+      "event_step": 75
+    },
+    {
+      "id": "r65-moving-viscDown-stress",
+      "pair": "viscDown-stress",
+      "plant": "viscDown",
+      "route": {
+        "family": "blend-i",
+        "amp": [
+          [
+            7.35,
+            -6.14
+          ],
+          [
+            5.61,
+            -4.78
+          ],
+          [
+            0.82,
+            -0.63
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          5
+        ],
+        "hold": 0.5,
+        "duration": 3.5,
+        "anchor": [
+          -47.4,
+          64.7
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.53,
+              3.54
+            ],
+            [
+              3.22,
+              -2.16
+            ],
+            [
+              0.52,
+              -0.3
+            ]
+          ],
+          "freq": [
+            1,
+            3,
+            4
+          ],
+          "hold": 0.5,
+          "duration": 3.5
+        }
+      },
+      "noise": "stress",
+      "nuisance": [
+        1.1,
+        0.93,
+        0.079,
+        0.084
+      ],
+      "before": 0.239,
+      "after": 0.239,
+      "fr_after": [
+        0.031,
+        0.034
+      ],
+      "start_offset": [
+        -0.4503987441525815,
+        -0.8143146465786111
+      ],
+      "cal_seed": 491830539,
+      "test_seed": 1489887868,
+      "tier": "moving",
+      "motion": "moving",
+      "event_step": 75
+    },
+    {
+      "id": "r65-moving-viscUp-mild",
+      "pair": "viscUp-mild",
+      "plant": "viscUp",
+      "route": {
+        "family": "blend-j",
+        "amp": [
+          [
+            6.64,
+            -7.16
+          ],
+          [
+            -3.34,
+            5.51
+          ],
+          [
+            0.84,
+            -0.71
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          4
+        ],
+        "hold": 0.51,
+        "duration": 3.49,
+        "anchor": [
+          -52.9,
+          58.4
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.16,
+              2.77
+            ],
+            [
+              2.43,
+              -1.62
+            ],
+            [
+              0.41,
+              -0.26
+            ]
+          ],
+          "freq": [
+            1,
+            2,
+            5
+          ],
+          "hold": 0.51,
+          "duration": 3.49
+        }
+      },
+      "noise": "mild",
+      "nuisance": [
+        0.94,
+        1.13,
+        0.032,
+        0.039
+      ],
+      "before": 0.261,
+      "after": 0.261,
+      "fr_after": [
+        0.086,
+        0.092
+      ],
+      "start_offset": [
+        -0.18669099553855428,
+        -0.744336605385086
+      ],
+      "cal_seed": 1708479843,
+      "test_seed": 1844611899,
+      "tier": "moving",
+      "motion": "moving",
+      "event_step": 73
+    },
+    {
+      "id": "r65-moving-viscUp-stress",
+      "pair": "viscUp-stress",
+      "plant": "viscUp",
+      "route": {
+        "family": "blend-j",
+        "amp": [
+          [
+            6.64,
+            -7.16
+          ],
+          [
+            -3.34,
+            5.51
+          ],
+          [
+            0.84,
+            -0.71
+          ]
+        ],
+        "freq": [
+          1,
+          2,
+          4
+        ],
+        "hold": 0.51,
+        "duration": 3.49,
+        "anchor": [
+          -52.9,
+          58.4
+        ],
+        "blend": {
+          "amp": [
+            [
+              -4.16,
+              2.77
+            ],
+            [
+              2.43,
+              -1.62
+            ],
+            [
+              0.41,
+              -0.26
+            ]
+          ],
+          "freq": [
+            1,
+            2,
+            5
+          ],
+          "hold": 0.51,
+          "duration": 3.49
+        }
+      },
+      "noise": "stress",
+      "nuisance": [
+        0.94,
+        1.13,
+        0.032,
+        0.039
+      ],
+      "before": 0.261,
+      "after": 0.261,
+      "fr_after": [
+        0.086,
+        0.092
+      ],
+      "start_offset": [
+        1.1804947678631594,
+        -1.1452923523829859
+      ],
+      "cal_seed": 1761133169,
+      "test_seed": 1019401863,
+      "tier": "moving",
+      "motion": "moving",
+      "event_step": 73
+    }
+  ],
+  "sha": {
+    "r65/r65.py": "9f135abf9beb85968a3b7b5cf0c8638909d83bbfa27ac8f5b21c4a654b8809be",
+    "r65/PROTOCOL.md": "15fce28a847498fa87bc6d1b65a2079739dac62a9144bbb025530a8b1e7b54cd",
+    "r60/r60.py": "7a204488455b2d0326301ec3d145dbcb3ca2cfdcbf085ee4df55e7435b70d48b",
+    "r59/r59.py": "ddae16460a8138600f912b67434d3de75cd14baebeace0324bd4ba66b58f556e",
+    "r58/r58.py": "d8e0fb514c40098e954f91b6a0056d338c3113d953f962fc4b20e206c807e331",
+    "r57/r57.py": "d1477f10b7b6760b86419c2c7b3062c865bfbcb6696283d4332f48d42bdc7d81",
+    "r56/r56.py": "6a6cd4d294fbec429360e1656adab23acc388d7016dc957ca20d6440bbb6e9e7",
+    "r55/r55.py": "575dfddd5304c12af4bf9f5ddb016cf8108270e57bafe479a8995f3c2c40462b",
+    "r54/r54.py": "24309327ecf104c4269e1873abbf0a843e3cf39dd550e90b4ad8334a510d0f6b",
+    "r50/r50.py": "f9eaf29e01200263d2c62c644bb223d8f86e1c0170b957f73e8991b2293a6ea6",
+    "r49/r49.py": "e5b438607531b557057cc206c7caa7faf136a300ec60df6ee007b02d4d499ed1",
+    "r44a-restored/active.py": "141fb3106a1f305e388a95e3a56c71c43a65f5ec471b80b01ecab29381433370",
+    "r44a-restored/r44.py": "56e856128334b2e50234d77f7b33cb997c1e59dd95ae3ec8b98e3f72bd65b98d",
+    "r44a-restored/identifier_source.py": "6db258c31c6d0727dee9d055e0295e771272fa8097f78ecb86bbc9c7651adc91",
+    "r42/pinned/configs/study.json": "56b1f9693a0bbd24c47f0234cd0f79931a19f02e796667c1d42e71e2777729b9",
+    "r57/run/lock.json": "ed3678777f6801f4fe5303a5aef1149b284d03203388af1fdd6d93eb1ea8ce85",
+    "r42/pinned/src/robot_arm_rl/__init__.py": "8d568f4e2a5f9fe0db363bcb8d3193627eef874750ad1b67defee570e2d7d40b",
+    "r42/pinned/src/robot_arm_rl/__main__.py": "0497bf04cf44a18835d266b13dcd90edd3ca0f70201932221ab0022c6da141d4",
+    "r42/pinned/src/robot_arm_rl/baseline.py": "da61cfbf28164d990623378235bca2aef4955dc01eacf120218407380b893492",
+    "r42/pinned/src/robot_arm_rl/config.py": "8ade55842c8b7048da369252a033d0464c8964a52f782629bd0ed1bf2c8ef512",
+    "r42/pinned/src/robot_arm_rl/controllers.py": "84af5a4a5ad9f7639b7ea65ba08065fda2db72bc17b26b16c315a87996459e70",
+    "r42/pinned/src/robot_arm_rl/dynamics.py": "a62f9d3e76e84995a8b817b070ef8d47d8a668bb29c6d9513b371611f7f2322c",
+    "r42/pinned/src/robot_arm_rl/env.py": "2361eb3891263882a2958ce2c5d7fa5dd1bb5378e3c0287143c6baeb55573815",
+    "r42/pinned/src/robot_arm_rl/evaluate.py": "59cdb2391b7dfaa58fe134721802d816293eaf54df373ed686a5bb7032c565f8",
+    "r42/pinned/src/robot_arm_rl/final_eval.py": "6eaae1b6bf7598e541492ddbd4c7f10d60ee03386ac83383d1383f051446cc73",
+    "r42/pinned/src/robot_arm_rl/final_verify.py": "4d6d49a425595ec89287714da0f54bf51188f0f0f110c2c017fb324d34ddf526",
+    "r42/pinned/src/robot_arm_rl/geometry.py": "6d71c631b617c59a7cbc96ca0cfa7d7c7a98e5a3f53d7f591908687fdbf09db7",
+    "r42/pinned/src/robot_arm_rl/metrics.py": "8f97ba28e6d3406fa7ded74693afec7ba302e45a802fd8cf39ac3781e2b050a5",
+    "r42/pinned/src/robot_arm_rl/plots.py": "9fc97d718591472da9f56d6af1d9c2929888cf0a951761447ba90aeafd4af6af",
+    "r42/pinned/src/robot_arm_rl/reference.py": "b701e1665b3d58feaa3ef5711f547e3175c99933279d95ed1e31b06d27ddb42d",
+    "r42/pinned/src/robot_arm_rl/scenarios.py": "22c1a900a72b0df82c59d7c481b6e55478e676ce4c5eb5601be1d6a9ff9d248d",
+    "r42/pinned/src/robot_arm_rl/train.py": "4972b235ffbc52bbe09324a3ed2e2e391dc21384ecc8fa753cb14b9a3dd8825c",
+    "r55/run/55101/8000.zip": "510b522e4228e32eb84d4ba8ee6d2406433cea4806b30757079977453ed11266",
+    "r55/run/55202/24000.zip": "d3e750ba12baf3fb56b1010ed70e8ac76d6e4f0bb495204be34e1ef8e55c80aa",
+    "r55/run/55303/24000.zip": "d85a33492c884d1778f96f415620ab315466b69ccf93fd398f1caa6d76c9caab",
+    "r55/run/55404/16000.zip": "034b32a82a3bfd164e0b1535d8ad42524edffca3fcfed2633d380caebee2f33e",
+    "r55/run/55505/16000.zip": "9fbdb0cdaf689cf2ce0e22c3ca9845241d37289df68bfe2b5daebea3a66ef58f"
+  },
+  "checkpoints": {
+    "55101": {
+      "file": "r55/run/55101/8000.zip",
+      "sha": "510b522e4228e32eb84d4ba8ee6d2406433cea4806b30757079977453ed11266",
+      "step": 8000
+    },
+    "55202": {
+      "file": "r55/run/55202/24000.zip",
+      "sha": "d3e750ba12baf3fb56b1010ed70e8ac76d6e4f0bb495204be34e1ef8e55c80aa",
+      "step": 24000
+    },
+    "55303": {
+      "file": "r55/run/55303/24000.zip",
+      "sha": "d85a33492c884d1778f96f415620ab315466b69ccf93fd398f1caa6d76c9caab",
+      "step": 24000
+    },
+    "55404": {
+      "file": "r55/run/55404/16000.zip",
+      "sha": "034b32a82a3bfd164e0b1535d8ad42524edffca3fcfed2633d380caebee2f33e",
+      "step": 16000
+    },
+    "55505": {
+      "file": "r55/run/55505/16000.zip",
+      "sha": "9fbdb0cdaf689cf2ce0e22c3ca9845241d37289df68bfe2b5daebea3a66ef58f",
+      "step": 16000
+    }
+  },
+  "limits": [
+    20.0,
+    8.0
+  ],
+  "asym": [
+    1.2,
+    0.6
+  ],
+  "integral_gain": 24,
+  "age": 0,
+  "window": 5,
+  "gain": 0.6
+}

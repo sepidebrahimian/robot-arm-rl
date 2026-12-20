@@ -1,0 +1,7 @@
+{
+  "R60_friction_sham_reference_exact_steps": 1200,
+  "withheld_positive_negative_model_torque_exact_fixtures": 2,
+  "no_future_samples_fixture": true,
+  "event_motion_fixture": 32,
+  "pure_viscous_native_fixture_states": 3
+}

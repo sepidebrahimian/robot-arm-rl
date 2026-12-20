@@ -1,0 +1,14 @@
+{
+  "lock_sha256": "372ee6499e77440bc254f627c7fdafd1c1ba26d38edd0e04a7abb21c5d291b3a",
+  "branch_rollouts": 256,
+  "completed": 256,
+  "test_commands": 51200,
+  "cal_commands": 3200,
+  "verified_native_integration_steps": 51200,
+  "independent_output_metrics_all_raw": true,
+  "independent_branch_command_replay": true,
+  "frozen_actor_vectorized_replay": true,
+  "exact_receipt_alignment_verified": true,
+  "full_RK4": true,
+  "independent_DOB_native_momentum_replay_and_common_residual_budget": true
+}
