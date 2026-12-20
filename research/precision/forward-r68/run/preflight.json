@@ -1,0 +1,5 @@
+{
+  "R66_fixed_steps": 1200,
+  "zero_residual_holds_previous": true,
+  "native_model_probe": true
+}
