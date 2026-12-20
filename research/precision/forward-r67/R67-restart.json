@@ -1,0 +1,41 @@
+{
+  "files": {
+    "r67.py": {
+      "sha256": "e4ee9c73be6b1bc1090b649f7f2e7e4175d59be75fa91159a3cef90154413e82",
+      "bytes": 8318
+    },
+    "numeric_replay.py": {
+      "sha256": "32ae4cd1733261401ff102208bbc9a961be5bfd89d0b22677005cb4af452f121",
+      "bytes": 2463
+    },
+    "run/lock.json": {
+      "sha256": "5feb1ca9dd16086aadc82c0dacda67af5e2c9395da8e10d9b8f3c7b5a0bca60a",
+      "bytes": 221059
+    },
+    "run/selection.json": {
+      "sha256": "9f4983652cc1dafdbda7bbe2c7abebfde02af4c45ddf3585a4840da9a18c0356",
+      "bytes": 1710
+    },
+    "numeric.log": {
+      "sha256": "7958a21432e66b9ae4a722b7cae81f2943ab458ce8463daaf4f4468873a61be7",
+      "bytes": 192
+    },
+    "holdout.log": {
+      "sha256": "76bef4d2687a828693ca52c15998fb131e0af6d8df8037d8b0078205324c6c61",
+      "bytes": 1557
+    },
+    "run/original-rest.jsonl.gz": {
+      "sha256": "516186f2bb4ca220b8938cc5e7edb738c813db194e407c734e18f63bd875f0f1",
+      "bytes": 11040216
+    },
+    "run/original-rest-scores.json": {
+      "sha256": "da1918daa586d3cd36012a87f2f356565c938a9361cd598a68cb8d2cba5ef47d",
+      "bytes": 492422
+    },
+    "run/interrupted-moving.jsonl.gz": {
+      "sha256": "6232866fbbd55529000ad906f905825377c5d15ecdbe389a27c3d6f888b11c25",
+      "bytes": 272515
+    }
+  },
+  "action": "Convert action to float64 before coefficient arithmetic; no gate, code lock, scenario, calibration or model changes."
+}

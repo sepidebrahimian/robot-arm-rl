@@ -1,0 +1,10 @@
+{
+  "exact_R65_R57_endpoint_steps": 800,
+  "expert_seed": 55101,
+  "split_counts": {
+    "train": 256,
+    "val": 32,
+    "test": 64
+  },
+  "exact_R66_diagonal_steps": 1200
+}
