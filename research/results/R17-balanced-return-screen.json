@@ -1,0 +1,431 @@
+{
+  "study": "R17 frozen friction-targeted development comparison",
+  "phase_gate_passed": {
+    "raw": false,
+    "balanced": false
+  },
+  "case_freeze": {
+    "cases": {
+      "train": "810193f2db52d8726f9aae8cf8142033e6a5ed4cbaa2ca260a17a05a2568f294",
+      "tune": "a7b0295247467fcf31b097b93a533f53b82fc87296145c2f0c75c23c49c3b673",
+      "screen": "6a231d734d3c019496a67c201c3bf940c600bace6e5dba20511bb29f71b93def"
+    },
+    "protocol": "3e9cf99cf65600bbbb7354a2107ed69f79c8c992298a4fb7c303bdef58af0f27",
+    "code": "4790f52811d80b2fa20fc6fcd4a9fcd02416d3cc787f5ac98758adc8b68468a7"
+  },
+  "initial_policies": {
+    "11": {
+      "model_sha256": "7ce013d454956123642a3669346eeb3f82e5515d0c61f8fee71bd78cce733938",
+      "fixed_training_scales_deg": [
+        1.3474342621031337,
+        0.3,
+        1.6892912588788458
+      ],
+      "selection": {
+        "raw": {
+          "round": 2,
+          "v": [
+            0.0010672753690641888,
+            0.00022714485207817243,
+            0.0006869495768121875,
+            0.0009823126525411023,
+            -0.0004461006877809665,
+            0.0016725660331540827
+          ],
+          "completion": 24,
+          "c_relative": {
+            "clean": 1.384617956924441,
+            "mild": 1.3749532742793777
+          },
+          "rmse_deg": 0.3406939700432402,
+          "eligible": false
+        },
+        "balanced": {
+          "round": 0,
+          "v": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "completion": 24,
+          "c_relative": {
+            "clean": 1.4327566600211354,
+            "mild": 1.4207470340131614
+          },
+          "rmse_deg": 0.33389774058025046,
+          "eligible": false
+        }
+      }
+    },
+    "22": {
+      "model_sha256": "58edcb137550bfb8955537fa32b0bec838894f853ad4c0038fd77fbb4993919f",
+      "fixed_training_scales_deg": [
+        1.3474342621031337,
+        0.3,
+        1.6892912588788458
+      ],
+      "selection": {
+        "raw": {
+          "round": 1,
+          "v": [
+            7.631543179488302e-06,
+            0.00030318379989848295,
+            -0.0024909795862560493,
+            0.004915158484997515,
+            0.004128591762669292,
+            0.00021663051226737326
+          ],
+          "completion": 24,
+          "c_relative": {
+            "clean": 1.3826627433974055,
+            "mild": 1.384544896723711
+          },
+          "rmse_deg": 0.379418787126932,
+          "eligible": false
+        },
+        "balanced": {
+          "round": 5,
+          "v": [
+            0.0021422615118224814,
+            0.00040109047095143496,
+            -0.005142077976548434,
+            0.0062496023410350664,
+            0.015260840413109537,
+            0.015383493561892449
+          ],
+          "completion": 24,
+          "c_relative": {
+            "clean": 1.251303070986134,
+            "mild": 1.2271459218338965
+          },
+          "rmse_deg": 0.3612040284714293,
+          "eligible": false
+        }
+      }
+    },
+    "33": {
+      "model_sha256": "93e391074ee058bbd6d3abc9e045515ffccd190713a05c9acbba05d651aff556",
+      "fixed_training_scales_deg": [
+        1.3474342621031337,
+        0.3,
+        1.6892912588788458
+      ],
+      "selection": {
+        "raw": {
+          "round": 6,
+          "v": [
+            -0.0027402278236924966,
+            0.0025319872547340857,
+            0.00994630153289608,
+            0.001264456104193389,
+            0.006508207342091467,
+            0.011743699028338257
+          ],
+          "completion": 24,
+          "c_relative": {
+            "clean": 1.2974503869363445,
+            "mild": 1.3033429812823618
+          },
+          "rmse_deg": 0.31712291421203287,
+          "eligible": false
+        },
+        "balanced": {
+          "round": 6,
+          "v": [
+            -0.0034894578375710026,
+            0.002197241763039765,
+            0.010021808355810628,
+            0.0010750486648696245,
+            0.005765004358251869,
+            0.010727784515906776
+          ],
+          "completion": 24,
+          "c_relative": {
+            "clean": 1.2798043205638068,
+            "mild": 1.2840132906842288
+          },
+          "rmse_deg": 0.3149089031976193,
+          "eligible": false
+        }
+      }
+    }
+  },
+  "classical": {
+    "clean": {
+      "completed": 36,
+      "attempted": 36,
+      "rmse_deg": 1.1315896622965174,
+      "stratum_rmse_deg": {
+        "B": 1.3597893887371082,
+        "C": 0.20189476666339057,
+        "D": 1.833084831489053
+      }
+    },
+    "mild": {
+      "completed": 36,
+      "attempted": 36,
+      "rmse_deg": 1.1305952562531394,
+      "stratum_rmse_deg": {
+        "B": 1.3572851462416216,
+        "C": 0.20188191242223683,
+        "D": 1.8326187100955595
+      }
+    }
+  },
+  "screen": {
+    "clean": {
+      "11": {
+        "imitation": {
+          "completed": 36,
+          "attempted": 36,
+          "rmse_deg": 0.31005217233752774,
+          "stratum_reduction_pct": {
+            "B": 77.30180726656518,
+            "C": -40.81807668661308,
+            "D": 81.60452982593233
+          },
+          "reduction_pct": 72.600300032055,
+          "vs_imitation_pct": 0.0,
+          "claim_gate": false
+        },
+        "raw": {
+          "completed": 36,
+          "attempted": 36,
+          "rmse_deg": 0.32068913298507545,
+          "stratum_reduction_pct": {
+            "B": 75.7247675184584,
+            "C": -36.85926307225606,
+            "D": 80.59753331469773
+          },
+          "reduction_pct": 71.66029845710598,
+          "vs_imitation_pct": -3.430700248720764,
+          "claim_gate": false
+        },
+        "balanced": {
+          "completed": 36,
+          "attempted": 36,
+          "rmse_deg": 0.31005217233752774,
+          "stratum_reduction_pct": {
+            "B": 77.30180726656518,
+            "C": -40.81807668661308,
+            "D": 81.60452982593233
+          },
+          "reduction_pct": 72.600300032055,
+          "vs_imitation_pct": 0.0,
+          "claim_gate": false
+        }
+      },
+      "22": {
+        "imitation": {
+          "completed": 36,
+          "attempted": 36,
+          "rmse_deg": 0.5188013182105699,
+          "stratum_reduction_pct": {
+            "B": 57.65669576335186,
+            "C": -75.96252440500335,
+            "D": 65.88455384191865
+          },
+          "reduction_pct": 54.15287577321246,
+          "vs_imitation_pct": 0.0,
+          "claim_gate": false
+        },
+        "raw": {
+          "completed": 36,
+          "attempted": 36,
+          "rmse_deg": 0.3542265704933061,
+          "stratum_reduction_pct": {
+            "B": 72.55978194779604,
+            "C": -35.090528230512355,
+            "D": 77.26183620941282
+          },
+          "reduction_pct": 68.69655297359142,
+          "vs_imitation_pct": 31.722114408827807,
+          "claim_gate": false
+        },
+        "balanced": {
+          "completed": 36,
+          "attempted": 36,
+          "rmse_deg": 0.33855017783914965,
+          "stratum_reduction_pct": {
+            "B": 74.4283547293362,
+            "C": -23.297928849121785,
+            "D": 77.1424681687874
+          },
+          "reduction_pct": 70.08189548567674,
+          "vs_imitation_pct": 34.74377069687018,
+          "claim_gate": false
+        }
+      },
+      "33": {
+        "imitation": {
+          "completed": 36,
+          "attempted": 36,
+          "rmse_deg": 0.3469152441573587,
+          "stratum_reduction_pct": {
+            "B": 78.27087285737818,
+            "C": -81.76572508819531,
+            "D": 79.36266373044083
+          },
+          "reduction_pct": 69.34266406664517,
+          "vs_imitation_pct": 0.0,
+          "claim_gate": false
+        },
+        "raw": {
+          "completed": 36,
+          "attempted": 36,
+          "rmse_deg": 0.27927938356101595,
+          "stratum_reduction_pct": {
+            "B": 79.73376138987406,
+            "C": -28.25683231134535,
+            "D": 83.45323953200922
+          },
+          "reduction_pct": 75.31973003409828,
+          "vs_imitation_pct": 19.496364525758203,
+          "claim_gate": false
+        },
+        "balanced": {
+          "completed": 36,
+          "attempted": 36,
+          "rmse_deg": 0.2782424154355041,
+          "stratum_reduction_pct": {
+            "B": 79.56184444851795,
+            "C": -26.195136799066667,
+            "D": 83.52340308017781
+          },
+          "reduction_pct": 75.41136821002571,
+          "vs_imitation_pct": 19.795275612248687,
+          "claim_gate": false
+        }
+      }
+    },
+    "mild": {
+      "11": {
+        "imitation": {
+          "completed": 36,
+          "attempted": 36,
+          "rmse_deg": 0.30880289170052033,
+          "stratum_reduction_pct": {
+            "B": 77.4812847388678,
+            "C": -38.1944097861213,
+            "D": 81.3504042866013
+          },
+          "reduction_pct": 72.68669844556825,
+          "vs_imitation_pct": 0.0,
+          "claim_gate": false
+        },
+        "raw": {
+          "completed": 36,
+          "attempted": 36,
+          "rmse_deg": 0.31983215285823896,
+          "stratum_reduction_pct": {
+            "B": 75.87925575663188,
+            "C": -34.679927170810984,
+            "D": 80.3442600912626
+          },
+          "reduction_pct": 71.7111715187819,
+          "vs_imitation_pct": -3.5716184835519194,
+          "claim_gate": false
+        },
+        "balanced": {
+          "completed": 36,
+          "attempted": 36,
+          "rmse_deg": 0.30880289170052033,
+          "stratum_reduction_pct": {
+            "B": 77.4812847388678,
+            "C": -38.1944097861213,
+            "D": 81.3504042866013
+          },
+          "reduction_pct": 72.68669844556825,
+          "vs_imitation_pct": 0.0,
+          "claim_gate": false
+        }
+      },
+      "22": {
+        "imitation": {
+          "completed": 36,
+          "attempted": 36,
+          "rmse_deg": 0.5239519358213375,
+          "stratum_reduction_pct": {
+            "B": 57.695497381451766,
+            "C": -79.71945526858151,
+            "D": 65.35875136258336
+          },
+          "reduction_pct": 53.65698441387896,
+          "vs_imitation_pct": 0.0,
+          "claim_gate": false
+        },
+        "raw": {
+          "completed": 36,
+          "attempted": 36,
+          "rmse_deg": 0.35673540553240163,
+          "stratum_reduction_pct": {
+            "B": 72.47677458826969,
+            "C": -35.26766921728151,
+            "D": 76.88790327856738
+          },
+          "reduction_pct": 68.44711636995152,
+          "vs_imitation_pct": 31.91447895441216,
+          "claim_gate": false
+        },
+        "balanced": {
+          "completed": 36,
+          "attempted": 36,
+          "rmse_deg": 0.3406866644226995,
+          "stratum_reduction_pct": {
+            "B": 74.48687026141796,
+            "C": -24.176878677378856,
+            "D": 76.8045904375454
+          },
+          "reduction_pct": 69.86661119101494,
+          "vs_imitation_pct": 34.97749676434627,
+          "claim_gate": false
+        }
+      },
+      "33": {
+        "imitation": {
+          "completed": 36,
+          "attempted": 36,
+          "rmse_deg": 0.34813630321833144,
+          "stratum_reduction_pct": {
+            "B": 78.4656226083046,
+            "C": -82.88395807323086,
+            "D": 79.10550788329493
+          },
+          "reduction_pct": 69.20769821977883,
+          "vs_imitation_pct": 0.0,
+          "claim_gate": false
+        },
+        "raw": {
+          "completed": 36,
+          "attempted": 36,
+          "rmse_deg": 0.2770314503698014,
+          "stratum_reduction_pct": {
+            "B": 80.1061341579109,
+            "C": -27.639888123139556,
+            "D": 83.44467312302648
+          },
+          "reduction_pct": 75.49685010284757,
+          "vs_imitation_pct": 20.42442922246378,
+          "claim_gate": false
+        },
+        "balanced": {
+          "completed": 36,
+          "attempted": 36,
+          "rmse_deg": 0.2755077438526331,
+          "stratum_reduction_pct": {
+            "B": 79.97656826535639,
+            "C": -25.498652845377066,
+            "D": 83.55418479757617
+          },
+          "reduction_pct": 75.63162039387267,
+          "vs_imitation_pct": 20.862104495936407,
+          "claim_gate": false
+        }
+      }
+    }
+  },
+  "execution_sha256": "1afd20d8ff6852a760719d3ae948c2fad227acf6930feb981dbcf8939a82a4df"
+}
