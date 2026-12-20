@@ -1,0 +1,2 @@
+# R69 replay
+Extract paths into the same project root; verify SHA manifests independently. Use existing env/bin/python pinned Python plus dependencies. No training. `bash r69/launch.sh r69 preflight` if needed; `bash r69/launch.sh r69 test`, `bash r69/launch.sh audit`, `bash r69/launch.sh report`. Preserve existing files before replay. Both new factors and original score are bound in lock. True state/parameters only used offline by the simulator/auditor. Only reference command preview (not measurements, true loads or event knowledge) is allowed.

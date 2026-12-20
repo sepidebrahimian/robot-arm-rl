@@ -1,0 +1,14 @@
+[
+  {
+    "name": "R69-raw-rest.zip",
+    "sha256": "b4cb38fe2167bb12587ce0e69c0f28c9a9d713ed5c9ad64f52c6dbd7b193e4a5",
+    "bytes": 9559520,
+    "files": 2
+  },
+  {
+    "name": "R69-raw-moving.zip",
+    "sha256": "860b099aeafebb1937f872a122119b1b0d2b30d8b7659ee3f564db4dfbfb8567",
+    "bytes": 9580242,
+    "files": 2
+  }
+]

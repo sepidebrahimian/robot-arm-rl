@@ -1,0 +1,6 @@
+{
+  "R68_nominal_exact_steps": 200,
+  "zero_offset_exact": true,
+  "tip_bounds": true,
+  "factorial_pick_fixture": true
+}
