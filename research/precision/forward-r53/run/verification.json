@@ -1,0 +1,14 @@
+{
+  "lock_sha256": "247353bb32072ac94ef8330c07db4fdd43b413a1ae8a34cfb5fecc03f55ab94d",
+  "branch_rollouts": 96,
+  "completed": 96,
+  "raw_commands": {
+    "cal": 4800,
+    "prefix": 1728,
+    "fork": 12288
+  },
+  "independent_closed_loop_state_replay": true,
+  "independent_branch_command_replay": true,
+  "complete_common_estimator_history_rebuilt_sha256": true,
+  "tail_and_final_metrics_rebuilt": true
+}

@@ -1,0 +1,654 @@
+{
+  "sha": {
+    "r53/r53.py": "8d1a22b1bb7db87133d0b073f880a4e7c9120596a29da9b49a008049bfb30f92",
+    "r53/PROTOCOL.md": "5a60f47308fb64ab48dfecc2e98149ae8eb427aa7d9606caa2e2dee317021d41",
+    "r52/r52.py": "ebe6bcf198c77ff34f89635cd03181bf20871440e2a44db815b94c661dfefef4",
+    "r49/r49.py": "e5b438607531b557057cc206c7caa7faf136a300ec60df6ee007b02d4d499ed1",
+    "r44a-restored/active.py": "141fb3106a1f305e388a95e3a56c71c43a65f5ec471b80b01ecab29381433370",
+    "r44a-restored/r44.py": "56e856128334b2e50234d77f7b33cb997c1e59dd95ae3ec8b98e3f72bd65b98d",
+    "r44a-restored/identifier_source.py": "6db258c31c6d0727dee9d055e0295e771272fa8097f78ecb86bbc9c7651adc91",
+    "r42/pinned/configs/study.json": "56b1f9693a0bbd24c47f0234cd0f79931a19f02e796667c1d42e71e2777729b9",
+    "r42/pinned/src/robot_arm_rl/__init__.py": "8d568f4e2a5f9fe0db363bcb8d3193627eef874750ad1b67defee570e2d7d40b",
+    "r42/pinned/src/robot_arm_rl/__main__.py": "0497bf04cf44a18835d266b13dcd90edd3ca0f70201932221ab0022c6da141d4",
+    "r42/pinned/src/robot_arm_rl/baseline.py": "da61cfbf28164d990623378235bca2aef4955dc01eacf120218407380b893492",
+    "r42/pinned/src/robot_arm_rl/config.py": "8ade55842c8b7048da369252a033d0464c8964a52f782629bd0ed1bf2c8ef512",
+    "r42/pinned/src/robot_arm_rl/controllers.py": "84af5a4a5ad9f7639b7ea65ba08065fda2db72bc17b26b16c315a87996459e70",
+    "r42/pinned/src/robot_arm_rl/dynamics.py": "a62f9d3e76e84995a8b817b070ef8d47d8a668bb29c6d9513b371611f7f2322c",
+    "r42/pinned/src/robot_arm_rl/env.py": "2361eb3891263882a2958ce2c5d7fa5dd1bb5378e3c0287143c6baeb55573815",
+    "r42/pinned/src/robot_arm_rl/evaluate.py": "59cdb2391b7dfaa58fe134721802d816293eaf54df373ed686a5bb7032c565f8",
+    "r42/pinned/src/robot_arm_rl/final_eval.py": "6eaae1b6bf7598e541492ddbd4c7f10d60ee03386ac83383d1383f051446cc73",
+    "r42/pinned/src/robot_arm_rl/final_verify.py": "4d6d49a425595ec89287714da0f54bf51188f0f0f110c2c017fb324d34ddf526",
+    "r42/pinned/src/robot_arm_rl/geometry.py": "6d71c631b617c59a7cbc96ca0cfa7d7c7a98e5a3f53d7f591908687fdbf09db7",
+    "r42/pinned/src/robot_arm_rl/metrics.py": "8f97ba28e6d3406fa7ded74693afec7ba302e45a802fd8cf39ac3781e2b050a5",
+    "r42/pinned/src/robot_arm_rl/plots.py": "9fc97d718591472da9f56d6af1d9c2929888cf0a951761447ba90aeafd4af6af",
+    "r42/pinned/src/robot_arm_rl/reference.py": "b701e1665b3d58feaa3ef5711f547e3175c99933279d95ed1e31b06d27ddb42d",
+    "r42/pinned/src/robot_arm_rl/scenarios.py": "22c1a900a72b0df82c59d7c481b6e55478e676ce4c5eb5601be1d6a9ff9d248d",
+    "r42/pinned/src/robot_arm_rl/train.py": "4972b235ffbc52bbe09324a3ed2e2e391dc21384ecc8fa753cb14b9a3dd8825c"
+  },
+  "cases": [
+    {
+      "id": "sham_zero-0-mild",
+      "plant": "sham_zero",
+      "nuisance": [
+        0.93,
+        1.14,
+        0.043,
+        0.059
+      ],
+      "before": 0.0,
+      "after": 0.0,
+      "noise": "mild",
+      "event_step": 34,
+      "fork_step": 64,
+      "route": "A",
+      "start_offset": [
+        1.2729881461901116,
+        -0.7322937545307173
+      ],
+      "cal_seed": 1757597383,
+      "test_seed": 341046536
+    },
+    {
+      "id": "sham_zero-0-stress",
+      "plant": "sham_zero",
+      "nuisance": [
+        0.93,
+        1.14,
+        0.043,
+        0.059
+      ],
+      "before": 0.0,
+      "after": 0.0,
+      "noise": "stress",
+      "event_step": 34,
+      "fork_step": 64,
+      "route": "A",
+      "start_offset": [
+        1.2729881461901116,
+        -0.7322937545307173
+      ],
+      "cal_seed": 333678337,
+      "test_seed": 147935754
+    },
+    {
+      "id": "sham_zero-1-mild",
+      "plant": "sham_zero",
+      "nuisance": [
+        0.93,
+        1.14,
+        0.043,
+        0.059
+      ],
+      "before": 0.0,
+      "after": 0.0,
+      "noise": "mild",
+      "event_step": 50,
+      "fork_step": 80,
+      "route": "B",
+      "start_offset": [
+        0.7316017916524353,
+        0.34288334949937394
+      ],
+      "cal_seed": 704043246,
+      "test_seed": 1296836317
+    },
+    {
+      "id": "sham_zero-1-stress",
+      "plant": "sham_zero",
+      "nuisance": [
+        0.93,
+        1.14,
+        0.043,
+        0.059
+      ],
+      "before": 0.0,
+      "after": 0.0,
+      "noise": "stress",
+      "event_step": 50,
+      "fork_step": 80,
+      "route": "B",
+      "start_offset": [
+        0.7316017916524353,
+        0.34288334949937394
+      ],
+      "cal_seed": 1210632482,
+      "test_seed": 1262602613
+    },
+    {
+      "id": "sham_tip-0-mild",
+      "plant": "sham_tip",
+      "nuisance": [
+        1.13,
+        0.92,
+        0.061,
+        0.041
+      ],
+      "before": 0.296,
+      "after": 0.296,
+      "noise": "mild",
+      "event_step": 34,
+      "fork_step": 64,
+      "route": "A",
+      "start_offset": [
+        1.2811959119511063,
+        0.30779340048418646
+      ],
+      "cal_seed": 303533153,
+      "test_seed": 612170135
+    },
+    {
+      "id": "sham_tip-0-stress",
+      "plant": "sham_tip",
+      "nuisance": [
+        1.13,
+        0.92,
+        0.061,
+        0.041
+      ],
+      "before": 0.296,
+      "after": 0.296,
+      "noise": "stress",
+      "event_step": 34,
+      "fork_step": 64,
+      "route": "A",
+      "start_offset": [
+        1.2811959119511063,
+        0.30779340048418646
+      ],
+      "cal_seed": 309776348,
+      "test_seed": 1842048560
+    },
+    {
+      "id": "sham_tip-1-mild",
+      "plant": "sham_tip",
+      "nuisance": [
+        1.13,
+        0.92,
+        0.061,
+        0.041
+      ],
+      "before": 0.296,
+      "after": 0.296,
+      "noise": "mild",
+      "event_step": 50,
+      "fork_step": 80,
+      "route": "B",
+      "start_offset": [
+        -0.7470521260831208,
+        -0.8334581768296652
+      ],
+      "cal_seed": 1444584944,
+      "test_seed": 1722299531
+    },
+    {
+      "id": "sham_tip-1-stress",
+      "plant": "sham_tip",
+      "nuisance": [
+        1.13,
+        0.92,
+        0.061,
+        0.041
+      ],
+      "before": 0.296,
+      "after": 0.296,
+      "noise": "stress",
+      "event_step": 50,
+      "fork_step": 80,
+      "route": "B",
+      "start_offset": [
+        -0.7470521260831208,
+        -0.8334581768296652
+      ],
+      "cal_seed": 1662167500,
+      "test_seed": 430565884
+    },
+    {
+      "id": "up_zero-0-mild",
+      "plant": "up_zero",
+      "nuisance": [
+        1.02,
+        1.08,
+        0.044,
+        0.058
+      ],
+      "before": 0.0,
+      "after": 0.367,
+      "noise": "mild",
+      "event_step": 34,
+      "fork_step": 64,
+      "route": "A",
+      "start_offset": [
+        -0.670694898149614,
+        0.5736440857557572
+      ],
+      "cal_seed": 703993486,
+      "test_seed": 1960968252
+    },
+    {
+      "id": "up_zero-0-stress",
+      "plant": "up_zero",
+      "nuisance": [
+        1.02,
+        1.08,
+        0.044,
+        0.058
+      ],
+      "before": 0.0,
+      "after": 0.367,
+      "noise": "stress",
+      "event_step": 34,
+      "fork_step": 64,
+      "route": "A",
+      "start_offset": [
+        -0.670694898149614,
+        0.5736440857557572
+      ],
+      "cal_seed": 299069107,
+      "test_seed": 717298410
+    },
+    {
+      "id": "up_zero-1-mild",
+      "plant": "up_zero",
+      "nuisance": [
+        1.02,
+        1.08,
+        0.044,
+        0.058
+      ],
+      "before": 0.0,
+      "after": 0.367,
+      "noise": "mild",
+      "event_step": 50,
+      "fork_step": 80,
+      "route": "B",
+      "start_offset": [
+        0.6331255259269157,
+        0.09603837572112028
+      ],
+      "cal_seed": 598645494,
+      "test_seed": 1065340597
+    },
+    {
+      "id": "up_zero-1-stress",
+      "plant": "up_zero",
+      "nuisance": [
+        1.02,
+        1.08,
+        0.044,
+        0.058
+      ],
+      "before": 0.0,
+      "after": 0.367,
+      "noise": "stress",
+      "event_step": 50,
+      "fork_step": 80,
+      "route": "B",
+      "start_offset": [
+        0.6331255259269157,
+        0.09603837572112028
+      ],
+      "cal_seed": 1296198736,
+      "test_seed": 303349277
+    },
+    {
+      "id": "up_tip-0-mild",
+      "plant": "up_tip",
+      "nuisance": [
+        0.94,
+        1.14,
+        0.052,
+        0.045
+      ],
+      "before": 0.164,
+      "after": 0.482,
+      "noise": "mild",
+      "event_step": 34,
+      "fork_step": 64,
+      "route": "A",
+      "start_offset": [
+        -1.1173535052246477,
+        0.41433244516500567
+      ],
+      "cal_seed": 587438035,
+      "test_seed": 971159117
+    },
+    {
+      "id": "up_tip-0-stress",
+      "plant": "up_tip",
+      "nuisance": [
+        0.94,
+        1.14,
+        0.052,
+        0.045
+      ],
+      "before": 0.164,
+      "after": 0.482,
+      "noise": "stress",
+      "event_step": 34,
+      "fork_step": 64,
+      "route": "A",
+      "start_offset": [
+        -1.1173535052246477,
+        0.41433244516500567
+      ],
+      "cal_seed": 145781916,
+      "test_seed": 1954981016
+    },
+    {
+      "id": "up_tip-1-mild",
+      "plant": "up_tip",
+      "nuisance": [
+        0.94,
+        1.14,
+        0.052,
+        0.045
+      ],
+      "before": 0.164,
+      "after": 0.482,
+      "noise": "mild",
+      "event_step": 50,
+      "fork_step": 80,
+      "route": "B",
+      "start_offset": [
+        -1.287950831913811,
+        -0.5601925333535736
+      ],
+      "cal_seed": 1840850793,
+      "test_seed": 1019842413
+    },
+    {
+      "id": "up_tip-1-stress",
+      "plant": "up_tip",
+      "nuisance": [
+        0.94,
+        1.14,
+        0.052,
+        0.045
+      ],
+      "before": 0.164,
+      "after": 0.482,
+      "noise": "stress",
+      "event_step": 50,
+      "fork_step": 80,
+      "route": "B",
+      "start_offset": [
+        -1.287950831913811,
+        -0.5601925333535736
+      ],
+      "cal_seed": 913889362,
+      "test_seed": 1688387133
+    },
+    {
+      "id": "down_tip-0-mild",
+      "plant": "down_tip",
+      "nuisance": [
+        1.11,
+        0.88,
+        0.059,
+        0.041
+      ],
+      "before": 0.498,
+      "after": 0.159,
+      "noise": "mild",
+      "event_step": 34,
+      "fork_step": 64,
+      "route": "A",
+      "start_offset": [
+        -0.43375805535367595,
+        -0.4225125005567283
+      ],
+      "cal_seed": 1408849727,
+      "test_seed": 1054209182
+    },
+    {
+      "id": "down_tip-0-stress",
+      "plant": "down_tip",
+      "nuisance": [
+        1.11,
+        0.88,
+        0.059,
+        0.041
+      ],
+      "before": 0.498,
+      "after": 0.159,
+      "noise": "stress",
+      "event_step": 34,
+      "fork_step": 64,
+      "route": "A",
+      "start_offset": [
+        -0.43375805535367595,
+        -0.4225125005567283
+      ],
+      "cal_seed": 1210469638,
+      "test_seed": 829896839
+    },
+    {
+      "id": "down_tip-1-mild",
+      "plant": "down_tip",
+      "nuisance": [
+        1.11,
+        0.88,
+        0.059,
+        0.041
+      ],
+      "before": 0.498,
+      "after": 0.159,
+      "noise": "mild",
+      "event_step": 50,
+      "fork_step": 80,
+      "route": "B",
+      "start_offset": [
+        1.203245811209469,
+        0.721848132265239
+      ],
+      "cal_seed": 1738391875,
+      "test_seed": 1017671040
+    },
+    {
+      "id": "down_tip-1-stress",
+      "plant": "down_tip",
+      "nuisance": [
+        1.11,
+        0.88,
+        0.059,
+        0.041
+      ],
+      "before": 0.498,
+      "after": 0.159,
+      "noise": "stress",
+      "event_step": 50,
+      "fork_step": 80,
+      "route": "B",
+      "start_offset": [
+        1.203245811209469,
+        0.721848132265239
+      ],
+      "cal_seed": 1979121842,
+      "test_seed": 784955254
+    },
+    {
+      "id": "down_zero-0-mild",
+      "plant": "down_zero",
+      "nuisance": [
+        0.94,
+        1.06,
+        0.051,
+        0.056
+      ],
+      "before": 0.379,
+      "after": 0.0,
+      "noise": "mild",
+      "event_step": 34,
+      "fork_step": 64,
+      "route": "A",
+      "start_offset": [
+        -1.2766841694020097,
+        0.9815870921261538
+      ],
+      "cal_seed": 842972643,
+      "test_seed": 1463168097
+    },
+    {
+      "id": "down_zero-0-stress",
+      "plant": "down_zero",
+      "nuisance": [
+        0.94,
+        1.06,
+        0.051,
+        0.056
+      ],
+      "before": 0.379,
+      "after": 0.0,
+      "noise": "stress",
+      "event_step": 34,
+      "fork_step": 64,
+      "route": "A",
+      "start_offset": [
+        -1.2766841694020097,
+        0.9815870921261538
+      ],
+      "cal_seed": 1702621332,
+      "test_seed": 1399321698
+    },
+    {
+      "id": "down_zero-1-mild",
+      "plant": "down_zero",
+      "nuisance": [
+        0.94,
+        1.06,
+        0.051,
+        0.056
+      ],
+      "before": 0.379,
+      "after": 0.0,
+      "noise": "mild",
+      "event_step": 50,
+      "fork_step": 80,
+      "route": "B",
+      "start_offset": [
+        -0.15073191245936135,
+        -0.19861489764033946
+      ],
+      "cal_seed": 1813761434,
+      "test_seed": 1863942543
+    },
+    {
+      "id": "down_zero-1-stress",
+      "plant": "down_zero",
+      "nuisance": [
+        0.94,
+        1.06,
+        0.051,
+        0.056
+      ],
+      "before": 0.379,
+      "after": 0.0,
+      "noise": "stress",
+      "event_step": 50,
+      "fork_step": 80,
+      "route": "B",
+      "start_offset": [
+        -0.15073191245936135,
+        -0.19861489764033946
+      ],
+      "cal_seed": 1484229683,
+      "test_seed": 360843930
+    }
+  ],
+  "routes": {
+    "A": {
+      "amp": [
+        [
+          8.33,
+          -5.27
+        ],
+        [
+          9.27,
+          -8.71
+        ],
+        [
+          -1.42,
+          1.05
+        ]
+      ],
+      "freq": [
+        1,
+        2,
+        3
+      ],
+      "hold": 1.16,
+      "duration": 2.84
+    },
+    "B": {
+      "amp": [
+        [
+          7.35,
+          -5.96
+        ],
+        [
+          10.28,
+          -8.12
+        ],
+        [
+          -1.44,
+          0.95
+        ]
+      ],
+      "freq": [
+        1,
+        2,
+        4
+      ],
+      "hold": 1.2,
+      "duration": 2.8
+    }
+  },
+  "cal": {
+    "amp": [
+      [
+        -4.7,
+        3.55
+      ],
+      [
+        13.84,
+        -11.2
+      ],
+      [
+        1.24,
+        -1.19
+      ]
+    ],
+    "freq": [
+      1,
+      2,
+      3
+    ],
+    "hold": 1.16,
+    "duration": 2.84
+  },
+  "anchor": [
+    -51.2,
+    63.8
+  ],
+  "arms": [
+    "E_E",
+    "T_E",
+    "E_T",
+    "T_T"
+  ],
+  "forgetting": 0.88,
+  "noise": {
+    "mild": [
+      0.0005,
+      0.0005,
+      0.005,
+      0.005
+    ],
+    "stress": [
+      0.002,
+      0.002,
+      0.025,
+      0.025
+    ]
+  }
+}
