@@ -1,0 +1,6 @@
+{
+  "bit_exact_zero_delay_R58_steps": 200,
+  "bit_exact_stale_R58_steps": 200,
+  "zero_age_three_predictor_alias_exact_steps": 600,
+  "event_motion_conditions_checked": 24
+}

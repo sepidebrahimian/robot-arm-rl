@@ -1,0 +1,17 @@
+{
+  "lock_sha256": "a82f1267897ad8c6b91e785decd731eab7879caa6653edf7ce7f324ec046b6b5",
+  "branch_rollouts": 96,
+  "completed": {
+    "cal": 24,
+    "test": 96
+  },
+  "raw_commands": {
+    "cal": 4800,
+    "test": 19200
+  },
+  "independent_closed_loop_state_replay": true,
+  "independent_branch_command_replay": true,
+  "exact_receipt_alignment_verified": true,
+  "truth_only_for_offline_prediction_error": true,
+  "saved_past_applied_torques_only_for_model_prediction": true
+}
