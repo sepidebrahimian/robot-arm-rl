@@ -1,0 +1,10 @@
+{
+  "exact_DOB_steps": 400,
+  "algebra_endpoints": 1536,
+  "expert_seed": 55101,
+  "split_counts": {
+    "train": 256,
+    "val": 32,
+    "test": 64
+  }
+}
