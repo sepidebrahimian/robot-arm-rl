@@ -1,0 +1,38 @@
+[
+  {
+    "name": "R64-raw-moving-00ms.zip",
+    "sha256": "dd2c2a9fb7a860935679b01e828873eded527f9a4e207d8790cf5730dc03b367",
+    "size": 11920777,
+    "files": 2
+  },
+  {
+    "name": "R64-raw-moving-20ms.zip",
+    "sha256": "867e28384afeffecfe648ca25814a3eccb25a12e77c54bdccfad31a5e6a7342a",
+    "size": 12454920,
+    "files": 2
+  },
+  {
+    "name": "R64-raw-moving-40ms.zip",
+    "sha256": "4de570b4fd0958f30d86318c5704ae66769b000da62914c43b8fba4d6944e63f",
+    "size": 12396496,
+    "files": 2
+  },
+  {
+    "name": "R64-raw-rest-00ms.zip",
+    "sha256": "2c69cb6250b4cf647df19b83375126ae94319df37374ef1ba89b6e95989b8531",
+    "size": 11905180,
+    "files": 2
+  },
+  {
+    "name": "R64-raw-rest-20ms.zip",
+    "sha256": "605ec34c4ca2beedaea73b329fafc5018b4e7f73f4175733c5b662f7928f1e14",
+    "size": 12441025,
+    "files": 2
+  },
+  {
+    "name": "R64-raw-rest-40ms.zip",
+    "sha256": "73297c5ca203d565ecc382442082b553e2ce341b287390b327f28a8d878b42fa",
+    "size": 12380178,
+    "files": 2
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "R60_exact_steps": {
+    "0": 1200,
+    "2": 1200
+  },
+  "R59_independent_20ms_steps": 200,
+  "raw_aligned_one_age_steps": 200,
+  "test_case_motion_fixture": 48
+}
