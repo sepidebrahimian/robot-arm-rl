@@ -1,0 +1,32 @@
+{
+  "identity.json": {
+    "sha256": "196bea1ad3455e1c3182e29b3eecaefb27564fb3ca611d8897ab3a3f89206fb9",
+    "bytes": 5883,
+    "origin": "frozen held-out evaluations",
+    "study_id": "direct-torque-v1"
+  },
+  "run.json": {
+    "sha256": "8a017c83d0030ebf53849cf632f375db7e5eac157f628db2c85a9c55531637d5",
+    "bytes": 6277,
+    "origin": "frozen held-out evaluations",
+    "study_id": "direct-torque-v1"
+  },
+  "episodes.csv": {
+    "sha256": "378a49d64d3e2b337e9b374ac34478d84e5d1057719aae08f3d79422897e7eee",
+    "bytes": 278076,
+    "origin": "frozen held-out evaluations",
+    "study_id": "direct-torque-v1"
+  },
+  "pairs.csv": {
+    "sha256": "acc14546b123c6176c8c8cfab10005fba6bb4b16cd841363495acf536376e4f9",
+    "bytes": 202568,
+    "origin": "frozen held-out evaluations",
+    "study_id": "direct-torque-v1"
+  },
+  "steps.jsonl.gz": {
+    "sha256": "1e5a636b1dfb642d2593075051dec18ae372a49f63efaf20344951a28b87d5c7",
+    "bytes": 40768548,
+    "origin": "frozen held-out evaluations",
+    "study_id": "direct-torque-v1"
+  }
+}

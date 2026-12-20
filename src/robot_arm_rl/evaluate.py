@@ -25,3 +25,8 @@ def run_episode(env, config_path, scenario, action_for, *, on_step=None):
                                    expected_count=expected, reason=info["end_reason"],
                                    limits_nm=env.limits_nm)
     raise RuntimeError("episode reached the decision count without an end flag")
+
+
+if __name__ == "__main__":
+    from robot_arm_rl.final_eval import main
+    main()
