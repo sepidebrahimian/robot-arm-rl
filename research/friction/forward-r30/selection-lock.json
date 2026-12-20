@@ -1,0 +1,32 @@
+{
+  "selected": null,
+  "freeze_sha256": "03bb936984d364cc5c64419bfb423b3739adadc1e1e99901d54e8360d3d76b2c",
+  "validation_sha256": {
+    "periodic": "ba981ae15f46973477976c530c77ebb6fa9b46dc7bf8a8c6af2ed5b176d90c53",
+    "harmonic": "60d72a365fea3a22a6a0496b267d4881b5ea10ae3c3733c34f4d9a616f5f04a1"
+  },
+  "gates": {
+    "ema20": {
+      "C_no_regression_and_effort": false,
+      "BD_no_regression": false,
+      "all_complete": true,
+      "nonalias_C": true,
+      "overall_effort_nm2_s": 266.9605407216481,
+      "eligible": false,
+      "overall_rmse_deg": 0.3054658927959366,
+      "C_passing_pairs": 8,
+      "BD_passing_pairs": 9
+    },
+    "ema60": {
+      "C_no_regression_and_effort": false,
+      "BD_no_regression": false,
+      "all_complete": true,
+      "nonalias_C": false,
+      "overall_effort_nm2_s": 266.99550802794994,
+      "eligible": false,
+      "overall_rmse_deg": 0.37549680236004673,
+      "C_passing_pairs": 1,
+      "BD_passing_pairs": 2
+    }
+  }
+}

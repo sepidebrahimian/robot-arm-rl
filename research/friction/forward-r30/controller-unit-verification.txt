@@ -1,0 +1,1 @@
+256 exact isolated derivative corrections, 256 identity checks when filtered v=raw v, and 256 initialization/causal recurrence checks.
