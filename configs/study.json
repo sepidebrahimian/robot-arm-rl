@@ -10,5 +10,7 @@
     "m1": 1.0, "m2": 1.0, "b1": 0.05, "b2": 0.05,
     "g": 9.81, "mp": 0.0
   },
+  "reference": {"a_deg": [-55, 70], "b_deg": [-15, 40], "period_s": 4.0},
+  "controller": {"kp": 64.0, "kd": 16.0, "limits_nm": [20.0, 8.0]},
   "method_ids": ["ct", "ddpg_nominal", "ddpg_randomized"]
 }

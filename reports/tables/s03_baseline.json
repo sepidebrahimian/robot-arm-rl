@@ -1,0 +1,44 @@
+{
+  "primary": {
+    "nominal": {
+      "states": 201,
+      "decisions": 200,
+      "rmse_deg": [
+        0.04324942298081448,
+        0.09551528851558481
+      ],
+      "effort_nm2_s": 288.72401543322155
+    },
+    "heavy_link2": {
+      "states": 201,
+      "decisions": 200,
+      "rmse_deg": [
+        1.215640603551409,
+        2.6257945973475385
+      ],
+      "effort_nm2_s": 384.59090476434983
+    }
+  },
+  "elbow_rmse_sweep_deg": [
+    {
+      "decision_ms": 40,
+      "nominal": 0.18143307278354204,
+      "heavy_link2": 2.6504346255688995
+    },
+    {
+      "decision_ms": 20,
+      "nominal": 0.0955152884316484,
+      "heavy_link2": 2.6257945973700916
+    },
+    {
+      "decision_ms": 10,
+      "nominal": 0.04895514594848325,
+      "heavy_link2": 2.6153079564434365
+    },
+    {
+      "decision_ms": 5,
+      "nominal": 0.024776702860084984,
+      "heavy_link2": 2.6106091452741933
+    }
+  ]
+}
