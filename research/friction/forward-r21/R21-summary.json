@@ -1,0 +1,553 @@
+{
+  "rollouts": 504,
+  "completions": 504,
+  "trace_samples": 100800,
+  "results": {
+    "primary-clean-ALL": {
+      "classic": 1.3109774370835012,
+      "adaptive": 0.23572215743336875,
+      "structured-nominal": 1.2391815980319831,
+      "structured-causal": 0.2041490054379473,
+      "hybrid": 0.2044360266514668
+    },
+    "primary-clean-B": {
+      "classic": 1.983714746222034,
+      "adaptive": 0.2674634818165303,
+      "structured-nominal": 1.9671787193874999,
+      "structured-causal": 0.24310543039416999,
+      "hybrid": 0.2436987119617395
+    },
+    "primary-clean-C": {
+      "classic": 0.2400921736105875,
+      "adaptive": 0.227448906010511,
+      "structured-nominal": 0.1972089173243996,
+      "structured-causal": 0.19588443816176296,
+      "hybrid": 0.19558582861011545
+    },
+    "primary-clean-D": {
+      "classic": 1.7091253914178823,
+      "adaptive": 0.21225408447306482,
+      "structured-nominal": 1.5531571573840495,
+      "structured-causal": 0.173457147757909,
+      "hybrid": 0.17402353938254542
+    },
+    "primary-mild-ALL": {
+      "classic": 1.3110844067162823,
+      "adaptive": 0.2370616765290975,
+      "structured-nominal": 1.2393454335749376,
+      "structured-causal": 0.20185005439694062,
+      "hybrid": 0.20211622073586502
+    },
+    "primary-mild-B": {
+      "classic": 1.9815664570967808,
+      "adaptive": 0.2694316290614945,
+      "structured-nominal": 1.9658045512757882,
+      "structured-causal": 0.23822889666363128,
+      "hybrid": 0.23885331595637463
+    },
+    "primary-mild-C": {
+      "classic": 0.24002869015916456,
+      "adaptive": 0.22706222763949951,
+      "structured-nominal": 0.19683939314481858,
+      "structured-causal": 0.19355476235801464,
+      "hybrid": 0.19339675227695396
+    },
+    "primary-mild-D": {
+      "classic": 1.7116580728929025,
+      "adaptive": 0.2146911728862984,
+      "structured-nominal": 1.5553923563042067,
+      "structured-causal": 0.173766504169176,
+      "hybrid": 0.1740985939742664
+    },
+    "transfer-clean-ALL": {
+      "classic": 1.4863649108476782,
+      "adaptive": 0.24038443874618684,
+      "structured-nominal": 1.254305715767137,
+      "structured-causal": 0.20327733741478968,
+      "hybrid": 0.20439051561070906
+    },
+    "transfer-clean-B": {
+      "classic": 2.515077435852217,
+      "adaptive": 0.2788765020372244,
+      "structured-nominal": 2.0126311987114827,
+      "structured-causal": 0.24265248988882235,
+      "hybrid": 0.24394819920483612
+    },
+    "transfer-clean-C": {
+      "classic": 0.2413228066593608,
+      "adaptive": 0.22460826154400876,
+      "structured-nominal": 0.19612801668274155,
+      "structured-causal": 0.19494477153506162,
+      "hybrid": 0.1951983161777592
+    },
+    "transfer-clean-D": {
+      "classic": 1.702694490031456,
+      "adaptive": 0.21766855265732737,
+      "structured-nominal": 1.5541579319071857,
+      "structured-causal": 0.17223475082048495,
+      "hybrid": 0.17402503144953196
+    },
+    "transfer-mild-ALL": {
+      "classic": 1.4873866903338027,
+      "adaptive": 0.24615758133449117,
+      "structured-nominal": 1.2552035210199677,
+      "structured-causal": 0.20463616189965372,
+      "hybrid": 0.20587606097413277
+    },
+    "transfer-mild-B": {
+      "classic": 2.513671237878974,
+      "adaptive": 0.2825949988825164,
+      "structured-nominal": 2.012176511918301,
+      "structured-causal": 0.24411611078255385,
+      "hybrid": 0.2454075077727865
+    },
+    "transfer-mild-C": {
+      "classic": 0.2423050168912263,
+      "adaptive": 0.2322968806217981,
+      "structured-nominal": 0.19762699339350423,
+      "structured-causal": 0.19850945234452594,
+      "hybrid": 0.19887687924522376
+    },
+    "transfer-mild-D": {
+      "classic": 1.7061838162312073,
+      "adaptive": 0.2235808644991591,
+      "structured-nominal": 1.5558070577480985,
+      "structured-causal": 0.1712829225718814,
+      "hybrid": 0.1733437959043879
+    },
+    "excite-clean-ALL": {
+      "classic": 1.0216394135505071,
+      "adaptive": 0.2207922300574271,
+      "structured-nominal": 1.2349044397919047,
+      "structured-causal": 0.20497328107025092,
+      "hybrid": 0.2051268619791273
+    },
+    "excite-clean-B": {
+      "classic": 1.7688676399272694,
+      "adaptive": 0.25768551289293884,
+      "structured-nominal": 1.9764849989225635,
+      "structured-causal": 0.24248428977195946,
+      "hybrid": 0.24282377018457327
+    },
+    "excite-clean-C": {
+      "classic": 0.21249764357833953,
+      "adaptive": 0.21033949554989495,
+      "structured-nominal": 0.196966058292526,
+      "structured-causal": 0.19699007809072894,
+      "hybrid": 0.19699685597103697
+    },
+    "excite-clean-D": {
+      "classic": 1.0835529571459124,
+      "adaptive": 0.19435168172944742,
+      "structured-nominal": 1.531262262160625,
+      "structured-causal": 0.17544547534806443,
+      "hybrid": 0.17555995978177155
+    },
+    "excite-mild-ALL": {
+      "classic": 1.0214470110640546,
+      "adaptive": 0.22277601929750435,
+      "structured-nominal": 1.2352655445811678,
+      "structured-causal": 0.21060419589328427,
+      "hybrid": 0.21073503066608865
+    },
+    "excite-mild-B": {
+      "classic": 1.7653634250119157,
+      "adaptive": 0.25507793813466323,
+      "structured-nominal": 1.9746695904268483,
+      "structured-causal": 0.24661770431295804,
+      "hybrid": 0.24694997011132833
+    },
+    "excite-mild-C": {
+      "classic": 0.2136917514312892,
+      "adaptive": 0.2144056467699772,
+      "structured-nominal": 0.19942562826773536,
+      "structured-causal": 0.20334860088427667,
+      "hybrid": 0.20335352346127733
+    },
+    "excite-mild-D": {
+      "classic": 1.0852858567489583,
+      "adaptive": 0.1988444729878725,
+      "structured-nominal": 1.5317014150489197,
+      "structured-causal": 0.1818462824826181,
+      "hybrid": 0.18190159842566025
+    }
+  },
+  "wins": {
+    "ALL-structured-nominal-vs-classic": [
+      4,
+      6
+    ],
+    "ALL-structured-nominal-vs-adaptive": [
+      0,
+      6
+    ],
+    "ALL-structured-nominal-vs-structured-causal": [
+      0,
+      6
+    ],
+    "ALL-structured-causal-vs-classic": [
+      6,
+      6
+    ],
+    "ALL-structured-causal-vs-adaptive": [
+      6,
+      6
+    ],
+    "ALL-structured-causal-vs-structured-causal": [
+      0,
+      6
+    ],
+    "ALL-hybrid-71-vs-classic": [
+      6,
+      6
+    ],
+    "ALL-hybrid-71-vs-adaptive": [
+      6,
+      6
+    ],
+    "ALL-hybrid-71-vs-structured-causal": [
+      0,
+      6
+    ],
+    "ALL-hybrid-72-vs-classic": [
+      6,
+      6
+    ],
+    "ALL-hybrid-72-vs-adaptive": [
+      6,
+      6
+    ],
+    "ALL-hybrid-72-vs-structured-causal": [
+      0,
+      6
+    ],
+    "ALL-hybrid-73-vs-classic": [
+      6,
+      6
+    ],
+    "ALL-hybrid-73-vs-adaptive": [
+      6,
+      6
+    ],
+    "ALL-hybrid-73-vs-structured-causal": [
+      0,
+      6
+    ],
+    "C-structured-nominal-vs-classic": [
+      6,
+      6
+    ],
+    "C-structured-nominal-vs-adaptive": [
+      6,
+      6
+    ],
+    "C-structured-nominal-vs-structured-causal": [
+      3,
+      6
+    ],
+    "C-structured-causal-vs-classic": [
+      6,
+      6
+    ],
+    "C-structured-causal-vs-adaptive": [
+      6,
+      6
+    ],
+    "C-structured-causal-vs-structured-causal": [
+      0,
+      6
+    ],
+    "C-hybrid-71-vs-classic": [
+      6,
+      6
+    ],
+    "C-hybrid-71-vs-adaptive": [
+      6,
+      6
+    ],
+    "C-hybrid-71-vs-structured-causal": [
+      4,
+      6
+    ],
+    "C-hybrid-72-vs-classic": [
+      6,
+      6
+    ],
+    "C-hybrid-72-vs-adaptive": [
+      6,
+      6
+    ],
+    "C-hybrid-72-vs-structured-causal": [
+      1,
+      6
+    ],
+    "C-hybrid-73-vs-classic": [
+      6,
+      6
+    ],
+    "C-hybrid-73-vs-adaptive": [
+      6,
+      6
+    ],
+    "C-hybrid-73-vs-structured-causal": [
+      2,
+      6
+    ]
+  },
+  "gates": [
+    {
+      "path": "primary",
+      "noise": "clean",
+      "method": "structured-nominal",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": false
+    },
+    {
+      "path": "primary",
+      "noise": "clean",
+      "method": "structured-causal",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": true
+    },
+    {
+      "path": "primary",
+      "noise": "clean",
+      "method": "hybrid-71",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": true
+    },
+    {
+      "path": "primary",
+      "noise": "clean",
+      "method": "hybrid-72",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": true
+    },
+    {
+      "path": "primary",
+      "noise": "clean",
+      "method": "hybrid-73",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": true
+    },
+    {
+      "path": "primary",
+      "noise": "mild",
+      "method": "structured-nominal",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": false
+    },
+    {
+      "path": "primary",
+      "noise": "mild",
+      "method": "structured-causal",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": true
+    },
+    {
+      "path": "primary",
+      "noise": "mild",
+      "method": "hybrid-71",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": true
+    },
+    {
+      "path": "primary",
+      "noise": "mild",
+      "method": "hybrid-72",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": true
+    },
+    {
+      "path": "primary",
+      "noise": "mild",
+      "method": "hybrid-73",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": true
+    },
+    {
+      "path": "transfer",
+      "noise": "clean",
+      "method": "structured-nominal",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": false
+    },
+    {
+      "path": "transfer",
+      "noise": "clean",
+      "method": "structured-causal",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": true
+    },
+    {
+      "path": "transfer",
+      "noise": "clean",
+      "method": "hybrid-71",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": true
+    },
+    {
+      "path": "transfer",
+      "noise": "clean",
+      "method": "hybrid-72",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": true
+    },
+    {
+      "path": "transfer",
+      "noise": "clean",
+      "method": "hybrid-73",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": true
+    },
+    {
+      "path": "transfer",
+      "noise": "mild",
+      "method": "structured-nominal",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": false
+    },
+    {
+      "path": "transfer",
+      "noise": "mild",
+      "method": "structured-causal",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": true
+    },
+    {
+      "path": "transfer",
+      "noise": "mild",
+      "method": "hybrid-71",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": true
+    },
+    {
+      "path": "transfer",
+      "noise": "mild",
+      "method": "hybrid-72",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": true
+    },
+    {
+      "path": "transfer",
+      "noise": "mild",
+      "method": "hybrid-73",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": true
+    },
+    {
+      "path": "excite",
+      "noise": "clean",
+      "method": "structured-nominal",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": false
+    },
+    {
+      "path": "excite",
+      "noise": "clean",
+      "method": "structured-causal",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": true
+    },
+    {
+      "path": "excite",
+      "noise": "clean",
+      "method": "hybrid-71",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": true
+    },
+    {
+      "path": "excite",
+      "noise": "clean",
+      "method": "hybrid-72",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": true
+    },
+    {
+      "path": "excite",
+      "noise": "clean",
+      "method": "hybrid-73",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": true
+    },
+    {
+      "path": "excite",
+      "noise": "mild",
+      "method": "structured-nominal",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": false
+    },
+    {
+      "path": "excite",
+      "noise": "mild",
+      "method": "structured-causal",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": true
+    },
+    {
+      "path": "excite",
+      "noise": "mild",
+      "method": "hybrid-71",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": true
+    },
+    {
+      "path": "excite",
+      "noise": "mild",
+      "method": "hybrid-72",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": true
+    },
+    {
+      "path": "excite",
+      "noise": "mild",
+      "method": "hybrid-73",
+      "C_rmse_no_regression": true,
+      "C_effort_max_5pct": true,
+      "B_and_D_no_regression": true
+    }
+  ],
+  "C_claim_gate": {
+    "structured-nominal": true,
+    "structured-causal": true,
+    "hybrid-71": true,
+    "hybrid-72": true,
+    "hybrid-73": true
+  },
+  "broad_claim_gate": {
+    "structured-nominal": false,
+    "structured-causal": true,
+    "hybrid-71": true,
+    "hybrid-72": true,
+    "hybrid-73": true
+  }
+}
