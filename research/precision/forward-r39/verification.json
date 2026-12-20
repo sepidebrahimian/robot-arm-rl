@@ -1,0 +1,8 @@
+{
+  "rollouts": 288,
+  "decisions": 57600,
+  "paired_15_decision_prefixes": 144,
+  "replayed_vote_checks": 11520,
+  "native_controls_bit_exact": 400,
+  "independent_rmse_effort_contrasts": true
+}

@@ -1,0 +1,5 @@
+{
+  "bit_exact_decisions": 400,
+  "fixture": "separate, stress",
+  "locked": true
+}
