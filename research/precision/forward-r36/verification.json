@@ -1,0 +1,17 @@
+{
+  "trajectories": 24,
+  "windows": 48,
+  "probes": 432,
+  "probe_decisions": 4320,
+  "zero_exact": 480,
+  "incomplete": 0,
+  "both_joints_improved_at_selected": 0,
+  "checks": [
+    "window score",
+    "effort per joint",
+    "command caps/residual",
+    "shared noise all four channels",
+    "best eligible grid",
+    "bit exact unbroken zero continuation"
+  ]
+}

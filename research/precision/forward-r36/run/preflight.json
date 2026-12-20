@@ -1,0 +1,9 @@
+{
+  "exact_independent_fixture": 10,
+  "clone_mutation_isolated": true,
+  "bound_fixture_Nm": [
+    0.25,
+    -0.125
+  ],
+  "mild": true
+}
