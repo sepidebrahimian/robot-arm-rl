@@ -91,7 +91,7 @@ for path in routes:
 text+=['',f"مدل متنوع در گروه فقط اصطکاک در {pairs['C','primary'][0]} از ۱۸ مقایسه از شبکهٔ مسیر اصلی، در {pairs['C','classic'][0]} از ۱۸ از کنترل اسمی و در {pairs['C','adaptive'][0]} از ۱۸ از کنترل تطبیقی دقیق‌تر بود.",
 'این نتیجه بررسی امکان‌پذیری در شبیه‌ساز است؛ تکرار روی نمونه‌ها و خانواده‌های تازه و جدا کردن اثر مسیر از اثر نمونه‌گیری لازم است.']
 (p/'R19-گزارش-پوشش-مسیر.txt').write_text('\n'.join(text)+'\n')
-files=['R19_RUN.md','R19_PROTOCOL.md','r19.py','finish.py','freeze.json','frozen-cases.csv','R19-summary.csv','R19-summary.json','R19-گزارش-پوشش-مسیر.txt',*[f'{s}-{m}.pt' for s in seeds for m in ('primary','coverage')],*[f'lock-{s}.json' for s in seeds],*[f'{r}.{x}' for r in routes for x in ('csv.gz','json','log')],*[f'R19-coverage-precision.{x}' for x in ('png','svg','pdf')]]
+files=['NEXT_R20.md','R19_RUN.md','R19_PROTOCOL.md','r19.py','finish.py','freeze.json','frozen-cases.csv','R19-summary.csv','R19-summary.json','R19-گزارش-پوشش-مسیر.txt',*[f'{s}-{m}.pt' for s in seeds for m in ('primary','coverage')],*[f'lock-{s}.json' for s in seeds],*[f'{r}.{x}' for r in routes for x in ('csv.gz','json','log')],*[f'R19-coverage-precision.{x}' for x in ('png','svg','pdf')]]
 with zipfile.ZipFile(p/'R19-evidence.zip','w',zipfile.ZIP_DEFLATED) as z:
  for f in files:z.write(p/f,f)
  z.writestr('SHA256SUMS.txt',''.join(f'{hashlib.sha256((p/f).read_bytes()).hexdigest()}  {f}\n' for f in files))
