@@ -1,0 +1,47 @@
+[
+  {
+    "seed": 61101,
+    "initial_encodings_and_nuisance_exact_60": true,
+    "mix_age_counts_steps": {
+      "1": 20,
+      "0": 20,
+      "2": 20
+    }
+  },
+  {
+    "seed": 61202,
+    "initial_encodings_and_nuisance_exact_60": true,
+    "mix_age_counts_steps": {
+      "2": 20,
+      "1": 20,
+      "0": 20
+    }
+  },
+  {
+    "seed": 61303,
+    "initial_encodings_and_nuisance_exact_60": true,
+    "mix_age_counts_steps": {
+      "1": 20,
+      "2": 20,
+      "0": 20
+    }
+  },
+  {
+    "seed": 61404,
+    "initial_encodings_and_nuisance_exact_60": true,
+    "mix_age_counts_steps": {
+      "0": 20,
+      "1": 20,
+      "2": 20
+    }
+  },
+  {
+    "seed": 61505,
+    "initial_encodings_and_nuisance_exact_60": true,
+    "mix_age_counts_steps": {
+      "2": 20,
+      "0": 20,
+      "1": 20
+    }
+  }
+]
