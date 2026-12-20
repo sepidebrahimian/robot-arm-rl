@@ -27,5 +27,13 @@
       "F": [1.0, 1.0, 0.05, 0.05, 0.2]
     }
   },
+  "training": {
+    "study_id": "direct-torque-v1", "device": "cpu", "torch_threads": 1,
+    "policy": "MlpPolicy", "hidden_layers": [128, 128], "learning_rate": 0.0003,
+    "gamma": 0.99, "tau": 0.005, "buffer_size": 100000, "batch_size": 128,
+    "learning_starts": 5000, "train_frequency": 1, "gradient_steps": 1,
+    "exploration_std": 0.1, "pilot_timesteps": 10000, "full_timesteps": 100000,
+    "checkpoint_interval": 5000, "training_seeds": [11, 22, 33], "pilot_seed": 101
+  },
   "method_ids": ["ct", "ddpg_nominal", "ddpg_randomized"]
 }

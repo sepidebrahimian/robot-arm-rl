@@ -1,0 +1,222 @@
+{
+  "pilots": {
+    "nominal": {
+      "decisions": 10000,
+      "updates": 5000,
+      "ended_training_episodes": 558,
+      "physical_failures": 546,
+      "fit_warmup_s": 9.313156972000002,
+      "fit_per_1000_after_warmup_s": 8.433691273800013,
+      "validation_s": 1.3259254459999283,
+      "peak_memory_kib": 405436,
+      "disk_bytes": 1145068,
+      "max_abs_actor_change": 0.8969369530677795,
+      "max_abs_critic_change": 0.931077778339386,
+      "losses": {
+        "train/actor_loss": {
+          "samples": 145,
+          "last": -20.183818817138672
+        },
+        "train/critic_loss": {
+          "samples": 145,
+          "last": 7.288589954376221
+        }
+      },
+      "audited_replay_types": [
+        "continuation",
+        "failure",
+        "timeout"
+      ],
+      "replay_evidence": {
+        "continuation": {
+          "slot": 0,
+          "logged_action": [
+            1.0,
+            -0.36198878288269043
+          ],
+          "buffer_action": [
+            1.0,
+            -0.36198875308036804
+          ],
+          "logged_reward": 0.8402842879295349,
+          "buffer_reward": 0.8402842879295349,
+          "sampled_done": 0.0,
+          "next_observation_max_abs_error": 0.0
+        },
+        "failure": {
+          "slot": 5,
+          "logged_action": [
+            0.734994649887085,
+            0.21244120597839355
+          ],
+          "buffer_action": [
+            0.734994649887085,
+            0.21244123578071594
+          ],
+          "logged_reward": -9.75493335723877,
+          "buffer_reward": -9.75493335723877,
+          "sampled_done": 1.0,
+          "next_observation_max_abs_error": 0.0
+        },
+        "timeout": {
+          "slot": 5752,
+          "logged_action": [
+            0.07003295421600342,
+            0.20756995677947998
+          ],
+          "buffer_action": [
+            0.07003293186426163,
+            0.20756995677947998
+          ],
+          "logged_reward": 0.05874725058674812,
+          "buffer_reward": 0.05874725058674812,
+          "sampled_done": 0.0,
+          "next_observation_max_abs_error": 0.0
+        }
+      },
+      "checkpoint_failures_of_12": [
+        12,
+        12
+      ],
+      "selected_step": null,
+      "selected_validation_mean_deg": null,
+      "first_episode": {
+        "end_step": 6,
+        "duration_s": 0.10200000000000001,
+        "steps": 6,
+        "reason": "speed_limit",
+        "failure": true,
+        "reward": -6.290720075368881,
+        "prefix_rmse_deg": [
+          4.418949356485172,
+          11.250742475689316
+        ],
+        "near_limit_pct": 50.0
+      },
+      "last_episode": {
+        "end_step": 9958,
+        "duration_s": 2.17,
+        "steps": 109,
+        "reason": "angle_limit",
+        "failure": true,
+        "reward": 15.13377810001839,
+        "prefix_rmse_deg": [
+          39.356481319410165,
+          71.30291784197792
+        ],
+        "near_limit_pct": 33.02752293577982
+      },
+      "estimated_full_run_s": 823.7730824430006
+    },
+    "randomized": {
+      "decisions": 10000,
+      "updates": 5000,
+      "ended_training_episodes": 532,
+      "physical_failures": 521,
+      "fit_warmup_s": 10.638843551999912,
+      "fit_per_1000_after_warmup_s": 11.207913018599992,
+      "validation_s": 3.873153805000129,
+      "peak_memory_kib": 405604,
+      "disk_bytes": 1142025,
+      "max_abs_actor_change": 0.7412336468696594,
+      "max_abs_critic_change": 1.1424086093902588,
+      "losses": {
+        "train/actor_loss": {
+          "samples": 124,
+          "last": -21.260337829589844
+        },
+        "train/critic_loss": {
+          "samples": 124,
+          "last": 9.142729759216309
+        }
+      },
+      "audited_replay_types": [
+        "continuation",
+        "failure",
+        "timeout"
+      ],
+      "replay_evidence": {
+        "continuation": {
+          "slot": 0,
+          "logged_action": [
+            1.0,
+            -0.36198878288269043
+          ],
+          "buffer_action": [
+            1.0,
+            -0.36198875308036804
+          ],
+          "logged_reward": 0.7860319018363953,
+          "buffer_reward": 0.7860319018363953,
+          "sampled_done": 0.0,
+          "next_observation_max_abs_error": 0.0
+        },
+        "failure": {
+          "slot": 4,
+          "logged_action": [
+            1.0,
+            -0.4227088689804077
+          ],
+          "buffer_action": [
+            1.0,
+            -0.4227088689804077
+          ],
+          "logged_reward": -9.785091400146484,
+          "buffer_reward": -9.785091400146484,
+          "sampled_done": 1.0,
+          "next_observation_max_abs_error": 0.0
+        },
+        "timeout": {
+          "slot": 5677,
+          "logged_action": [
+            -0.1412522792816162,
+            0.5955946445465088
+          ],
+          "buffer_action": [
+            -0.1412523090839386,
+            0.595594584941864
+          ],
+          "logged_reward": 0.04289466142654419,
+          "buffer_reward": 0.04289466142654419,
+          "sampled_done": 0.0,
+          "next_observation_max_abs_error": 0.0
+        }
+      },
+      "checkpoint_failures_of_12": [
+        12,
+        6
+      ],
+      "selected_step": 10000,
+      "selected_validation_mean_deg": 33.39349212064608,
+      "first_episode": {
+        "end_step": 5,
+        "duration_s": 0.096,
+        "steps": 5,
+        "reason": "speed_limit",
+        "failure": true,
+        "reward": -6.860877215862274,
+        "prefix_rmse_deg": [
+          4.639306616318787,
+          10.739530245850501
+        ],
+        "near_limit_pct": 60.0
+      },
+      "last_episode": {
+        "end_step": 9931,
+        "duration_s": 1.16,
+        "steps": 58,
+        "reason": "speed_limit",
+        "failure": true,
+        "reward": -4.362040944353794,
+        "prefix_rmse_deg": [
+          26.960404881344456,
+          56.38505206580724
+        ],
+        "near_limit_pct": 5.172413793103448
+      },
+      "estimated_full_run_s": 1114.1221183690004
+    }
+  },
+  "classical_validation_completions": 12,
+  "estimated_six_run_s": 5813.685602436002
+}
