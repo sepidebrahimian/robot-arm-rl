@@ -63,6 +63,69 @@
       "model_sha256": "ec1d8b47e21e23bb12c605a01111b4ba77e4ef0397f2fc988e4fb53654781404",
       "validation_failures": 0,
       "mean_complete_joint_score_deg": 19.1568333077114
+    },
+    {
+      "group": "randomized",
+      "seed": 11,
+      "status": "selected",
+      "code_commit": "5816dff5d1587aed437b20f759c294c290b6c805",
+      "study_commit": "1693ffed66ab8309e860b0b061a33b892d5dc477",
+      "config_sha256": "56b1f9693a0bbd24c47f0234cd0f79931a19f02e796667c1d42e71e2777729b9",
+      "validation_sha256": "cca51fbe7cc5bf97977200bef368eb25f6e1776dcfe3612722d3caa2468c37fa",
+      "dependencies": {
+        "numpy": "2.2.6",
+        "gymnasium": "1.2.1",
+        "stable_baselines3": "2.7.1",
+        "torch": "2.8.0+cpu"
+      },
+      "python": "3.12.16",
+      "selected_step": 30000,
+      "path": "reports/models/randomized/seed-11-30000.zip",
+      "model_sha256": "56550dd390292da173d0287a6c273692292b702181f8c54d3984e813219b83fb",
+      "validation_failures": 0,
+      "mean_complete_joint_score_deg": 23.99985072406582
+    },
+    {
+      "group": "randomized",
+      "seed": 22,
+      "status": "selected",
+      "code_commit": "5816dff5d1587aed437b20f759c294c290b6c805",
+      "study_commit": "1693ffed66ab8309e860b0b061a33b892d5dc477",
+      "config_sha256": "56b1f9693a0bbd24c47f0234cd0f79931a19f02e796667c1d42e71e2777729b9",
+      "validation_sha256": "cca51fbe7cc5bf97977200bef368eb25f6e1776dcfe3612722d3caa2468c37fa",
+      "dependencies": {
+        "numpy": "2.2.6",
+        "gymnasium": "1.2.1",
+        "stable_baselines3": "2.7.1",
+        "torch": "2.8.0+cpu"
+      },
+      "python": "3.12.16",
+      "selected_step": 20000,
+      "path": "reports/models/randomized/seed-22-20000.zip",
+      "model_sha256": "ed0c7d4719f13c96087f37fa57db31352fbc222b8d022090857b30d566781cf6",
+      "validation_failures": 0,
+      "mean_complete_joint_score_deg": 11.411678289061989
+    },
+    {
+      "group": "randomized",
+      "seed": 33,
+      "status": "selected",
+      "code_commit": "5816dff5d1587aed437b20f759c294c290b6c805",
+      "study_commit": "1693ffed66ab8309e860b0b061a33b892d5dc477",
+      "config_sha256": "56b1f9693a0bbd24c47f0234cd0f79931a19f02e796667c1d42e71e2777729b9",
+      "validation_sha256": "cca51fbe7cc5bf97977200bef368eb25f6e1776dcfe3612722d3caa2468c37fa",
+      "dependencies": {
+        "numpy": "2.2.6",
+        "gymnasium": "1.2.1",
+        "stable_baselines3": "2.7.1",
+        "torch": "2.8.0+cpu"
+      },
+      "python": "3.12.16",
+      "selected_step": 20000,
+      "path": "reports/models/randomized/seed-33-20000.zip",
+      "model_sha256": "442b0f9d41dca7fd22aae548b6bc152fc087445743fd6dda3c19bc3eb46273b8",
+      "validation_failures": 0,
+      "mean_complete_joint_score_deg": 19.272482401099357
     }
   ]
 }
