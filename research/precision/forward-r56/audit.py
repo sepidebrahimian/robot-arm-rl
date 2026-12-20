@@ -1,0 +1,70 @@
+"""Independent R56 arithmetic, causal/noise assertions, trace/metric completeness."""
+from pathlib import Path
+import gzip,json,hashlib
+import numpy as np
+P=Path(__file__).parent;D=P/'run'
+def js(p):return json.loads(Path(p).read_text())
+L=js(D/'lock.json');limit=np.array([20.,8.])
+assert all(hashlib.sha256((P.parent/f).read_bytes()).hexdigest()==v for f,v in L['sha'].items())
+old=js(P.parent/'r55/run/lock.json')
+assert not ({c['test_seed'] for s in old['splits'].values() for c in s}&{c['test_seed'] for c in L['cases']})
+assert len({c['test_seed'] for c in L['cases']})==len(L['cases'])==36
+assert js(D/'preflight.json')=={'exact_r55_raw_episodes':15,'exact_r55_raw_native_steps':3000,'fresh_event_at_rest':36}
+fits=js(D/'fits.json'); out=js(D/'scores.json')
+def key(o):return (o.get('id',o.get('case',{}).get('id')),o['arm'],o['seed'])
+lookup={key(r):r for r in out};assert len(lookup)==len(out)==612
+def inertia(q2, m1, m2, payload):
+ # Uniform links both .50 m: I_cm + m L²/4 = m/12 ; independent analytic expression.
+ j2=m2/12+payload/4
+ a=(m2/8+payload/4)*np.cos(q2)
+ out=np.zeros((len(q2),2,2))
+ out[:,0,0]=m1/12+(m2+payload)/4+j2+2*a;out[:,0,1]=out[:,1,0]=j2+a;out[:,1,1]=j2
+ return out
+def solve(a,b):return np.linalg.solve(a,b[:,:,None])[:,:,0]
+def close(a,b,tol=1e-10):assert np.allclose(a,b,rtol=0,atol=tol),(a,b)
+done=set();decisions=0
+for ln in gzip.open(D/'traces.jsonl.gz','rt'):
+ r=json.loads(ln);k=key(r);assert k not in done;done.add(k);s=lookup[k];c=s['case'];t=r['tr'];steps=len(t);decisions+=steps;mode=k[1]
+ def field(f):return np.array([a[f] for a in t])
+ z=field('z_pre'); ep=field('measured_error2'); eb=field('integral_before'); ea=field('integral_after')
+ delta=field('delta');req=field('request');alpha=field('scale');raw=field('raw');base=field('base');u=field('u')
+ d=c['event_step']; ev=r['ev']; assert ev['before']==c['before'] and ev['after']==c['after'] and ev['k']==d and ev['z']==t[d]['z_pre']
+ assert not any(ev['ref_qdot']) and not any(ev['ref_qddot'])
+ close(z[0],r['x']);close(z[1:],field('z')[:-1])
+ nh=np.random.default_rng(c['test_seed']).normal(size=(201,4))*({'mild':[.0005,.0005,.005,.005],'stress':[.002,.002,.025,.025]}[c['noise']])
+ Y=z+nh[:steps];close(Y[:,:2],field('q_meas'))
+ post=field('post'); links=fits[c['id']]['fit'];close(post[:,:2],np.repeat([links],steps,axis=0))
+ tip=np.r_[0.,post[:-1,4]]
+ est=inertia(Y[:,1],*links,tip);close(est,field('inertia_hat'))
+ true=inertia(z[:,1],*c['nuisance'][:2],np.where(np.arange(steps)<d,c['before'],c['after']))
+ desired=solve(est,np.c_[np.zeros(steps),delta]);close(desired,field('a_original_hat'))
+ close(u,np.clip(raw,-limit,limit));actual=u-np.clip(base,-limit,limit);close(actual,field('actual'))
+ pred=solve(est,actual);close(pred,field('a_delta_hat'));close(solve(true,actual),field('a_delta_true'))
+ assert max(abs(delta))<=.60+1e-12
+ if mode in ('map','half'):
+  expected=est[:,:,1]*desired[:,1,None] if mode=='map' else np.c_[np.zeros(steps),.5*delta]
+  close(req,expected)
+  a=np.clip(base,-limit,limit);ab=abs(expected)
+  ax=np.minimum(1.,np.min(np.divide(.60,ab,out=np.ones_like(ab),where=ab>0),axis=1))
+  rx=np.minimum(1.,np.min(np.divide(np.where(expected>=0,limit-a,limit+a),ab,out=np.ones_like(ab),where=ab>0),axis=1))
+  close(ax,field('res_limit_scaling'));close(rx,field('headroom_scaling'));close(np.minimum(ax,rx),alpha)
+  close(a+alpha[:,None]*expected,raw)
+  assert float(np.max(abs(actual)))<=.60+1e-10
+  if mode=='map':close(pred[:,0],0.);close(pred[:,1],alpha*desired[:,1])
+  aw=actual[:,1]
+ else:
+  close(req,np.c_[np.zeros(steps),delta]);close(raw,base+req);close(alpha,1.)
+  aw=delta
+ if mode=='zero':close(delta,0.)
+ if mode=='integral':close(delta,np.clip(24*eb,-.60,.60))
+ close(eb[1:],ea[:-1]);assert eb[0]==0.
+ hold=(((raw[:,1]>=8)|(aw>=.6-1e-10))&(ep>0)) | (((raw[:,1]<=-8)|(aw<=-.6+1e-10))&(ep<0))
+ close(np.where(hold,eb,np.clip(eb+.02*ep,-.2,.2)),ea)
+ sc=s['score'];assert sc['steps']==steps;assert sc['complete']==(steps==200 and t[-1]['trunc'] and not t[-1]['term'])
+ tt=field('t')-d*.02; ang=np.rad2deg(field('q')); good=np.max(abs(ang),axis=1)<=.75+1e-12
+ late=(tt>1+1e-9)&(tt<=2.4+1e-9);end=(tt>=2.2-1e-10)&(tt<=2.4+1e-10)
+ if np.any(late):close(np.sqrt(np.mean(ang[late]**2,axis=0)),sc['late'])
+ close(np.sum(field('dt')[:,None]*u**2,axis=0),sc['effort'])
+ assert sc['sustained']==(np.sum(end)==11 and all(good[end]))
+assert set(lookup)==done
+print('AUDITED',len(done),'episodes',decisions,'native decisions',len(L['checkpoints']),'frozen policies')

@@ -1,0 +1,6 @@
+ACTOR 55101 batch_max 2.8610229491077277e-07 scalar_exact_checks 0
+ACTOR 55202 batch_max 1.007318496726306e-06 scalar_exact_checks 135
+ACTOR 55303 batch_max 5.379319191062271e-07 scalar_exact_checks 42
+ACTOR 55404 batch_max 1.0654330253601074e-06 scalar_exact_checks 89
+ACTOR 55505 batch_max 5.096197128462432e-07 scalar_exact_checks 28
+REPLAYED 34 fresh native episodes exactly; 108000 learned decisions independently verified via batched frozen actors; largest numeric delta 1.0654330253601074e-06
