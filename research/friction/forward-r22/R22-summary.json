@@ -1,0 +1,1463 @@
+{
+  "rollouts": 972,
+  "completions": 972,
+  "trace_samples": 194400,
+  "C_claim_gate": false,
+  "broad_claim_gate": false,
+  "paired": [
+    {
+      "path": "slow-holdout",
+      "noise": "clean",
+      "stratum": "B",
+      "comparator": "classic",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 2.9594912931040582,
+      "rmse_pct_reduction": 88.99372420736466,
+      "delta95_deg": [
+        2.5204849343833655,
+        3.416766572965605
+      ],
+      "effort_ratio": 0.9936622125841649
+    },
+    {
+      "path": "slow-holdout",
+      "noise": "clean",
+      "stratum": "B",
+      "comparator": "adaptive",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 0.06708307674965762,
+      "rmse_pct_reduction": 15.489143407188449,
+      "delta95_deg": [
+        0.02207783071266115,
+        0.11402936068214876
+      ],
+      "effort_ratio": 0.9998627646505343
+    },
+    {
+      "path": "slow-holdout",
+      "noise": "clean",
+      "stratum": "C",
+      "comparator": "classic",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 0.050153529069966805,
+      "rmse_pct_reduction": 20.480878407518922,
+      "delta95_deg": [
+        0.022024805091162652,
+        0.07977498188652248
+      ],
+      "effort_ratio": 1.0001331697930231
+    },
+    {
+      "path": "slow-holdout",
+      "noise": "clean",
+      "stratum": "C",
+      "comparator": "adaptive",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 0.027752055133464727,
+      "rmse_pct_reduction": 12.47405024906346,
+      "delta95_deg": [
+        0.01168835269273658,
+        0.04539501732381945
+      ],
+      "effort_ratio": 0.9998652853682322
+    },
+    {
+      "path": "slow-holdout",
+      "noise": "clean",
+      "stratum": "D",
+      "comparator": "classic",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 2.2387755587846057,
+      "rmse_pct_reduction": 87.78691436056178,
+      "delta95_deg": [
+        1.6308531042528829,
+        3.2376155744101127
+      ],
+      "effort_ratio": 0.9929761319593295
+    },
+    {
+      "path": "slow-holdout",
+      "noise": "clean",
+      "stratum": "D",
+      "comparator": "adaptive",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 0.04371922150988439,
+      "rmse_pct_reduction": 12.308962615171243,
+      "delta95_deg": [
+        0.0315933508853498,
+        0.053798163937661264
+      ],
+      "effort_ratio": 0.9995537872768566
+    },
+    {
+      "path": "slow-holdout",
+      "noise": "mild",
+      "stratum": "B",
+      "comparator": "classic",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 2.958151594761724,
+      "rmse_pct_reduction": 88.9589856928598,
+      "delta95_deg": [
+        2.519431532502881,
+        3.4125839413675174
+      ],
+      "effort_ratio": 0.9939922308662018
+    },
+    {
+      "path": "slow-holdout",
+      "noise": "mild",
+      "stratum": "B",
+      "comparator": "adaptive",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 0.06970908761881843,
+      "rmse_pct_reduction": 15.957003817604328,
+      "delta95_deg": [
+        0.025958754116242638,
+        0.11345942112139422
+      ],
+      "effort_ratio": 1.0001262760156533
+    },
+    {
+      "path": "slow-holdout",
+      "noise": "mild",
+      "stratum": "C",
+      "comparator": "classic",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 0.04848651598694781,
+      "rmse_pct_reduction": 19.702809556620814,
+      "delta95_deg": [
+        0.02015604709761763,
+        0.07902298243902156
+      ],
+      "effort_ratio": 1.000174586816745
+    },
+    {
+      "path": "slow-holdout",
+      "noise": "mild",
+      "stratum": "C",
+      "comparator": "adaptive",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 0.03139668761096447,
+      "rmse_pct_reduction": 13.71037257032339,
+      "delta95_deg": [
+        0.015886225430325397,
+        0.04902760635843265
+      ],
+      "effort_ratio": 0.9998488308444454
+    },
+    {
+      "path": "slow-holdout",
+      "noise": "mild",
+      "stratum": "D",
+      "comparator": "classic",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 2.2356433392289303,
+      "rmse_pct_reduction": 87.68562506748093,
+      "delta95_deg": [
+        1.6359358393364405,
+        3.230927286578428
+      ],
+      "effort_ratio": 0.9956511511967029
+    },
+    {
+      "path": "slow-holdout",
+      "noise": "mild",
+      "stratum": "D",
+      "comparator": "adaptive",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 0.04486682280867336,
+      "rmse_pct_reduction": 12.503447322575811,
+      "delta95_deg": [
+        0.032578297575109764,
+        0.054046047525059454
+      ],
+      "effort_ratio": 1.0022048123044798
+    },
+    {
+      "path": "slow-holdout",
+      "noise": "stress",
+      "stratum": "B",
+      "comparator": "classic",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 2.9319465317797166,
+      "rmse_pct_reduction": 88.15362231244373,
+      "delta95_deg": [
+        2.484166993202691,
+        3.367924048553394
+      ],
+      "effort_ratio": 1.0063166709508518
+    },
+    {
+      "path": "slow-holdout",
+      "noise": "stress",
+      "stratum": "B",
+      "comparator": "adaptive",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 0.14018987390629314,
+      "rmse_pct_reduction": 26.243220629830418,
+      "delta95_deg": [
+        0.07635950847470167,
+        0.1815383664533761
+      ],
+      "effort_ratio": 1.0110370553772445
+    },
+    {
+      "path": "slow-holdout",
+      "noise": "stress",
+      "stratum": "C",
+      "comparator": "classic",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 0.0047170017204142085,
+      "rmse_pct_reduction": 1.8206885182269643,
+      "delta95_deg": [
+        -0.025324343269273453,
+        0.03867761267747439
+      ],
+      "effort_ratio": 1.0015543398917959
+    },
+    {
+      "path": "slow-holdout",
+      "noise": "stress",
+      "stratum": "C",
+      "comparator": "adaptive",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 0.142621474422889,
+      "rmse_pct_reduction": 35.9263991126218,
+      "delta95_deg": [
+        0.11307194014589352,
+        0.17701582257845536
+      ],
+      "effort_ratio": 0.9997406337895458
+    },
+    {
+      "path": "slow-holdout",
+      "noise": "stress",
+      "stratum": "D",
+      "comparator": "classic",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 2.1915076334838037,
+      "rmse_pct_reduction": 85.95647727756605,
+      "delta95_deg": [
+        1.6009679106301118,
+        3.1791748464062266
+      ],
+      "effort_ratio": 1.0226486077400245
+    },
+    {
+      "path": "slow-holdout",
+      "noise": "stress",
+      "stratum": "D",
+      "comparator": "adaptive",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 0.11718016505441387,
+      "rmse_pct_reduction": 24.657698911923347,
+      "delta95_deg": [
+        0.059032051289062804,
+        0.1737128815068851
+      ],
+      "effort_ratio": 1.0279270868151797
+    },
+    {
+      "path": "multi-holdout",
+      "noise": "clean",
+      "stratum": "B",
+      "comparator": "classic",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 2.3644289867344868,
+      "rmse_pct_reduction": 86.57083708304837,
+      "delta95_deg": [
+        2.028829407523704,
+        2.756674368271843
+      ],
+      "effort_ratio": 0.9922821374569294
+    },
+    {
+      "path": "multi-holdout",
+      "noise": "clean",
+      "stratum": "B",
+      "comparator": "adaptive",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 0.08374630784142716,
+      "rmse_pct_reduction": 18.588621244676535,
+      "delta95_deg": [
+        0.03271252826901367,
+        0.13323455846594884
+      ],
+      "effort_ratio": 0.9998237580862347
+    },
+    {
+      "path": "multi-holdout",
+      "noise": "clean",
+      "stratum": "C",
+      "comparator": "classic",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": -0.0026320332865058774,
+      "rmse_pct_reduction": -1.3713910700415282,
+      "delta95_deg": [
+        -0.009934834255871662,
+        0.007117133554321274
+      ],
+      "effort_ratio": 0.9999853107308155
+    },
+    {
+      "path": "multi-holdout",
+      "noise": "clean",
+      "stratum": "C",
+      "comparator": "adaptive",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": -0.0033021753674330246,
+      "rmse_pct_reduction": -1.7265897271726205,
+      "delta95_deg": [
+        -0.010527699954801066,
+        0.0057243954903514116
+      ],
+      "effort_ratio": 0.9999424239555197
+    },
+    {
+      "path": "multi-holdout",
+      "noise": "clean",
+      "stratum": "D",
+      "comparator": "classic",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 2.0063017736026665,
+      "rmse_pct_reduction": 86.58605243692962,
+      "delta95_deg": [
+        1.561214216220831,
+        2.7071823911794453
+      ],
+      "effort_ratio": 0.9915113168809531
+    },
+    {
+      "path": "multi-holdout",
+      "noise": "clean",
+      "stratum": "D",
+      "comparator": "adaptive",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 0.0317998616330329,
+      "rmse_pct_reduction": 9.281461237860759,
+      "delta95_deg": [
+        0.015770292556201784,
+        0.04809192096312747
+      ],
+      "effort_ratio": 0.9996257413211121
+    },
+    {
+      "path": "multi-holdout",
+      "noise": "mild",
+      "stratum": "B",
+      "comparator": "classic",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 2.3644648121973666,
+      "rmse_pct_reduction": 86.56024655620429,
+      "delta95_deg": [
+        2.0193216367068243,
+        2.7484812221800343
+      ],
+      "effort_ratio": 0.9923071898696862
+    },
+    {
+      "path": "multi-holdout",
+      "noise": "mild",
+      "stratum": "B",
+      "comparator": "adaptive",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 0.08445000706371875,
+      "rmse_pct_reduction": 18.701503828284693,
+      "delta95_deg": [
+        0.031151899091962552,
+        0.134465760346144
+      ],
+      "effort_ratio": 0.9998162217282036
+    },
+    {
+      "path": "multi-holdout",
+      "noise": "mild",
+      "stratum": "C",
+      "comparator": "classic",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": -0.0036530613007234834,
+      "rmse_pct_reduction": -1.8899566645199353,
+      "delta95_deg": [
+        -0.01106866178178022,
+        0.005667505356825964
+      ],
+      "effort_ratio": 0.9999947857549981
+    },
+    {
+      "path": "multi-holdout",
+      "noise": "mild",
+      "stratum": "C",
+      "comparator": "adaptive",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": -0.003323750145315557,
+      "rmse_pct_reduction": -1.716658718841668,
+      "delta95_deg": [
+        -0.01071061599084397,
+        0.005716506560577639
+      ],
+      "effort_ratio": 0.9998975578270114
+    },
+    {
+      "path": "multi-holdout",
+      "noise": "mild",
+      "stratum": "D",
+      "comparator": "classic",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 2.0029097709978125,
+      "rmse_pct_reduction": 86.47543580927383,
+      "delta95_deg": [
+        1.557847049703966,
+        2.7066994864804226
+      ],
+      "effort_ratio": 0.9915096274179064
+    },
+    {
+      "path": "multi-holdout",
+      "noise": "mild",
+      "stratum": "D",
+      "comparator": "adaptive",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 0.030677798602642452,
+      "rmse_pct_reduction": 8.919821429656638,
+      "delta95_deg": [
+        0.014347837615406167,
+        0.046976541879019486
+      ],
+      "effort_ratio": 0.9995610663041994
+    },
+    {
+      "path": "multi-holdout",
+      "noise": "stress",
+      "stratum": "B",
+      "comparator": "classic",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 2.349130073839999,
+      "rmse_pct_reduction": 85.90923682604914,
+      "delta95_deg": [
+        2.009327077244015,
+        2.7372572264947013
+      ],
+      "effort_ratio": 0.9926380730471766
+    },
+    {
+      "path": "multi-holdout",
+      "noise": "stress",
+      "stratum": "B",
+      "comparator": "adaptive",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 0.08745278695636793,
+      "rmse_pct_reduction": 18.498535499819706,
+      "delta95_deg": [
+        0.03166870956628969,
+        0.1331263061238539
+      ],
+      "effort_ratio": 0.999256526778799
+    },
+    {
+      "path": "multi-holdout",
+      "noise": "stress",
+      "stratum": "C",
+      "comparator": "classic",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": -0.027833761004621784,
+      "rmse_pct_reduction": -13.184206813844614,
+      "delta95_deg": [
+        -0.03669156954251366,
+        -0.018241311241465302
+      ],
+      "effort_ratio": 1.0002578297191926
+    },
+    {
+      "path": "multi-holdout",
+      "noise": "stress",
+      "stratum": "C",
+      "comparator": "adaptive",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 0.010503082440239038,
+      "rmse_pct_reduction": 4.210474836713923,
+      "delta95_deg": [
+        -0.0010145027047959907,
+        0.022854229600536163
+      ],
+      "effort_ratio": 0.9991368894754263
+    },
+    {
+      "path": "multi-holdout",
+      "noise": "stress",
+      "stratum": "D",
+      "comparator": "classic",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 1.970783498754959,
+      "rmse_pct_reduction": 85.13640864631735,
+      "delta95_deg": [
+        1.5354432506036944,
+        2.649901483747698
+      ],
+      "effort_ratio": 0.9917083668122127
+    },
+    {
+      "path": "multi-holdout",
+      "noise": "stress",
+      "stratum": "D",
+      "comparator": "adaptive",
+      "n_physical": 6,
+      "all_complete": true,
+      "rmse_delta_deg": 0.03327016417403898,
+      "rmse_pct_reduction": 8.81701170054809,
+      "delta95_deg": [
+        0.009514879280524302,
+        0.058705477422832504
+      ],
+      "effort_ratio": 0.998786920217373
+    }
+  ],
+  "summary": {
+    "slow-holdout-clean-ALL": {
+      "classic": {
+        "path": "slow-holdout",
+        "noise": "clean",
+        "stratum": "ALL",
+        "method": "classic",
+        "attempted": 54,
+        "completed": 54,
+        "rmse_deg": 2.040207913547624,
+        "effort_nm2_s": 287.40630410507197,
+        "peak_joint1_nm": 10.294671062995956,
+        "peak_joint2_nm": 3.149809825991495
+      },
+      "adaptive": {
+        "path": "slow-holdout",
+        "noise": "clean",
+        "stratum": "ALL",
+        "method": "adaptive",
+        "attempted": 54,
+        "completed": 54,
+        "rmse_deg": 0.33691923769241655,
+        "effort_nm2_s": 286.2101179264211,
+        "peak_joint1_nm": 10.221512183925153,
+        "peak_joint2_nm": 3.5715576652853196
+      },
+      "structured-causal": {
+        "path": "slow-holdout",
+        "noise": "clean",
+        "stratum": "ALL",
+        "method": "structured-causal",
+        "attempted": 54,
+        "completed": 54,
+        "rmse_deg": 0.29073445322808106,
+        "effort_nm2_s": 286.1417335495068,
+        "peak_joint1_nm": 10.21715480975219,
+        "peak_joint2_nm": 3.3941352656267423
+      }
+    },
+    "slow-holdout-clean-B": {
+      "classic": {
+        "path": "slow-holdout",
+        "noise": "clean",
+        "stratum": "B",
+        "method": "classic",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 3.325505612292542,
+        "effort_nm2_s": 286.75024585708854,
+        "peak_joint1_nm": 10.294671062995956,
+        "peak_joint2_nm": 3.1359170030972807
+      },
+      "adaptive": {
+        "path": "slow-holdout",
+        "noise": "clean",
+        "stratum": "B",
+        "method": "adaptive",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.4330973959381423,
+        "effort_nm2_s": 284.97199198831635,
+        "peak_joint1_nm": 10.221512183925153,
+        "peak_joint2_nm": 3.552178337858873
+      },
+      "structured-causal": {
+        "path": "slow-holdout",
+        "noise": "clean",
+        "stratum": "B",
+        "method": "structured-causal",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.3660143191884847,
+        "effort_nm2_s": 284.93288375740786,
+        "peak_joint1_nm": 10.21715480975219,
+        "peak_joint2_nm": 3.318822419412793
+      }
+    },
+    "slow-holdout-clean-C": {
+      "classic": {
+        "path": "slow-holdout",
+        "noise": "clean",
+        "stratum": "C",
+        "method": "classic",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.24487977552542123,
+        "effort_nm2_s": 288.62030014752133,
+        "peak_joint1_nm": 9.024423728855451,
+        "peak_joint2_nm": 2.7795760355082
+      },
+      "adaptive": {
+        "path": "slow-holdout",
+        "noise": "clean",
+        "stratum": "C",
+        "method": "adaptive",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.22247830158891915,
+        "effort_nm2_s": 288.6976274477281,
+        "peak_joint1_nm": 9.026971777183814,
+        "peak_joint2_nm": 2.7795760355082
+      },
+      "structured-causal": {
+        "path": "slow-holdout",
+        "noise": "clean",
+        "stratum": "C",
+        "method": "structured-causal",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.19472624645545444,
+        "effort_nm2_s": 288.6587356531542,
+        "peak_joint1_nm": 9.025058422357615,
+        "peak_joint2_nm": 2.59584795456176
+      }
+    },
+    "slow-holdout-clean-D": {
+      "classic": {
+        "path": "slow-holdout",
+        "noise": "clean",
+        "stratum": "D",
+        "method": "classic",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 2.5502383528249104,
+        "effort_nm2_s": 286.84836631060614,
+        "peak_joint1_nm": 10.22920600367636,
+        "peak_joint2_nm": 3.149809825991495
+      },
+      "adaptive": {
+        "path": "slow-holdout",
+        "noise": "clean",
+        "stratum": "D",
+        "method": "adaptive",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.3551820155501883,
+        "effort_nm2_s": 284.96073434321875,
+        "peak_joint1_nm": 10.129671762812574,
+        "peak_joint2_nm": 3.5715576652853196
+      },
+      "structured-causal": {
+        "path": "slow-holdout",
+        "noise": "clean",
+        "stratum": "D",
+        "method": "structured-causal",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.3114627940403039,
+        "effort_nm2_s": 284.8335812379585,
+        "peak_joint1_nm": 10.124190837799066,
+        "peak_joint2_nm": 3.3941352656267423
+      }
+    },
+    "slow-holdout-mild-ALL": {
+      "classic": {
+        "path": "slow-holdout",
+        "noise": "mild",
+        "stratum": "ALL",
+        "method": "classic",
+        "attempted": 54,
+        "completed": 54,
+        "rmse_deg": 2.0403332458477044,
+        "effort_nm2_s": 287.420357615376,
+        "peak_joint1_nm": 10.45334423714997,
+        "peak_joint2_nm": 3.1593801566469857
+      },
+      "adaptive": {
+        "path": "slow-holdout",
+        "noise": "mild",
+        "stratum": "ALL",
+        "method": "adaptive",
+        "attempted": 54,
+        "completed": 54,
+        "rmse_deg": 0.3415636285346564,
+        "effort_nm2_s": 286.240154889492,
+        "peak_joint1_nm": 10.402343442808768,
+        "peak_joint2_nm": 3.6067301085959156
+      },
+      "structured-causal": {
+        "path": "slow-holdout",
+        "noise": "mild",
+        "stratum": "ALL",
+        "method": "structured-causal",
+        "attempted": 54,
+        "completed": 54,
+        "rmse_deg": 0.2929060958551709,
+        "effort_nm2_s": 286.4470456545469,
+        "peak_joint1_nm": 12.352901625036019,
+        "peak_joint2_nm": 3.575120116686872
+      }
+    },
+    "slow-holdout-mild-B": {
+      "classic": {
+        "path": "slow-holdout",
+        "noise": "mild",
+        "stratum": "B",
+        "method": "classic",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 3.3252982503364543,
+        "effort_nm2_s": 286.76713547055226,
+        "peak_joint1_nm": 10.45334423714997,
+        "peak_joint2_nm": 3.1540129305947042
+      },
+      "adaptive": {
+        "path": "slow-holdout",
+        "noise": "mild",
+        "stratum": "B",
+        "method": "adaptive",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.43685574319354936,
+        "effort_nm2_s": 285.0083150110369,
+        "peak_joint1_nm": 10.402343442808768,
+        "peak_joint2_nm": 3.6067301085959156
+      },
+      "structured-causal": {
+        "path": "slow-holdout",
+        "noise": "mild",
+        "stratum": "B",
+        "method": "structured-causal",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.3671466555747308,
+        "effort_nm2_s": 285.04430472548455,
+        "peak_joint1_nm": 10.44278460690486,
+        "peak_joint2_nm": 3.3405717698462403
+      }
+    },
+    "slow-holdout-mild-C": {
+      "classic": {
+        "path": "slow-holdout",
+        "noise": "mild",
+        "stratum": "C",
+        "method": "classic",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.24608935008791524,
+        "effort_nm2_s": 288.63702130652604,
+        "peak_joint1_nm": 9.21350858070858,
+        "peak_joint2_nm": 2.7991270712608185
+      },
+      "adaptive": {
+        "path": "slow-holdout",
+        "noise": "mild",
+        "stratum": "C",
+        "method": "adaptive",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.22899952171193194,
+        "effort_nm2_s": 288.73106075590755,
+        "peak_joint1_nm": 9.211276957167101,
+        "peak_joint2_nm": 2.7991270712608185
+      },
+      "structured-causal": {
+        "path": "slow-holdout",
+        "noise": "mild",
+        "stratum": "C",
+        "method": "structured-causal",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.19760283410096743,
+        "effort_nm2_s": 288.6874135252707,
+        "peak_joint1_nm": 9.382663212019974,
+        "peak_joint2_nm": 2.6052392034050844
+      }
+    },
+    "slow-holdout-mild-D": {
+      "classic": {
+        "path": "slow-holdout",
+        "noise": "mild",
+        "stratum": "D",
+        "method": "classic",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 2.549612137118745,
+        "effort_nm2_s": 286.8569160690499,
+        "peak_joint1_nm": 10.368710415882349,
+        "peak_joint2_nm": 3.1593801566469857
+      },
+      "adaptive": {
+        "path": "slow-holdout",
+        "noise": "mild",
+        "stratum": "D",
+        "method": "adaptive",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.35883562069848773,
+        "effort_nm2_s": 284.98108890153134,
+        "peak_joint1_nm": 10.306504074314466,
+        "peak_joint2_nm": 3.6054783257999503
+      },
+      "structured-causal": {
+        "path": "slow-holdout",
+        "noise": "mild",
+        "stratum": "D",
+        "method": "structured-causal",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.31396879788981435,
+        "effort_nm2_s": 285.6094187128855,
+        "peak_joint1_nm": 12.352901625036019,
+        "peak_joint2_nm": 3.575120116686872
+      }
+    },
+    "slow-holdout-stress-ALL": {
+      "classic": {
+        "path": "slow-holdout",
+        "noise": "stress",
+        "stratum": "ALL",
+        "method": "classic",
+        "attempted": 54,
+        "completed": 54,
+        "rmse_deg": 2.0448613847967017,
+        "effort_nm2_s": 287.7434134266131,
+        "peak_joint1_nm": 11.113882632881428,
+        "peak_joint2_nm": 3.336960664398361
+      },
+      "adaptive": {
+        "path": "slow-holdout",
+        "noise": "stress",
+        "stratum": "ALL",
+        "method": "adaptive",
+        "attempted": 54,
+        "completed": 54,
+        "rmse_deg": 0.46880150026325534,
+        "effort_nm2_s": 286.9798199695199,
+        "peak_joint1_nm": 11.163262385881724,
+        "peak_joint2_nm": 3.82566508135955
+      },
+      "structured-causal": {
+        "path": "slow-holdout",
+        "noise": "stress",
+        "stratum": "ALL",
+        "method": "structured-causal",
+        "attempted": 54,
+        "completed": 54,
+        "rmse_deg": 0.33547099580205675,
+        "effort_nm2_s": 290.6655658605567,
+        "peak_joint1_nm": 20.0,
+        "peak_joint2_nm": 6.561240906771949
+      }
+    },
+    "slow-holdout-stress-B": {
+      "classic": {
+        "path": "slow-holdout",
+        "noise": "stress",
+        "stratum": "B",
+        "method": "classic",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 3.3259512823965305,
+        "effort_nm2_s": 287.1010945282031,
+        "peak_joint1_nm": 11.113882632881428,
+        "peak_joint2_nm": 3.3253428237789304
+      },
+      "adaptive": {
+        "path": "slow-holdout",
+        "noise": "stress",
+        "stratum": "B",
+        "method": "adaptive",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.534194624523107,
+        "effort_nm2_s": 285.7606614271575,
+        "peak_joint1_nm": 11.163262385881724,
+        "peak_joint2_nm": 3.82566508135955
+      },
+      "structured-causal": {
+        "path": "slow-holdout",
+        "noise": "stress",
+        "stratum": "B",
+        "method": "structured-causal",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.39400475061681395,
+        "effort_nm2_s": 288.9146176719671,
+        "peak_joint1_nm": 16.873253778064516,
+        "peak_joint2_nm": 5.162855514306542
+      }
+    },
+    "slow-holdout-stress-C": {
+      "classic": {
+        "path": "slow-holdout",
+        "noise": "stress",
+        "stratum": "C",
+        "method": "classic",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.25907790779104556,
+        "effort_nm2_s": 288.9689708841532,
+        "peak_joint1_nm": 9.993455854589145,
+        "peak_joint2_nm": 2.8944849164867583
+      },
+      "adaptive": {
+        "path": "slow-holdout",
+        "noise": "stress",
+        "stratum": "C",
+        "method": "adaptive",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.39698238049352036,
+        "effort_nm2_s": 289.49321164034495,
+        "peak_joint1_nm": 9.995478941625862,
+        "peak_joint2_nm": 2.8944849164867583
+      },
+      "structured-causal": {
+        "path": "slow-holdout",
+        "noise": "stress",
+        "stratum": "C",
+        "method": "structured-causal",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.25436090607063133,
+        "effort_nm2_s": 289.4181268830896,
+        "peak_joint1_nm": 10.778254701487612,
+        "peak_joint2_nm": 3.0468566213120445
+      }
+    },
+    "slow-holdout-stress-D": {
+      "classic": {
+        "path": "slow-holdout",
+        "noise": "stress",
+        "stratum": "D",
+        "method": "classic",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 2.5495549642025286,
+        "effort_nm2_s": 287.16017486748274,
+        "peak_joint1_nm": 11.001723527376068,
+        "peak_joint2_nm": 3.336960664398361
+      },
+      "adaptive": {
+        "path": "slow-holdout",
+        "noise": "stress",
+        "stratum": "D",
+        "method": "adaptive",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.475227495773139,
+        "effort_nm2_s": 285.68558684105744,
+        "peak_joint1_nm": 11.029652610696651,
+        "peak_joint2_nm": 3.741149725656975
+      },
+      "structured-causal": {
+        "path": "slow-holdout",
+        "noise": "stress",
+        "stratum": "D",
+        "method": "structured-causal",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.3580473307187251,
+        "effort_nm2_s": 293.6639530266132,
+        "peak_joint1_nm": 20.0,
+        "peak_joint2_nm": 6.561240906771949
+      }
+    },
+    "multi-holdout-clean-ALL": {
+      "classic": {
+        "path": "multi-holdout",
+        "noise": "clean",
+        "stratum": "ALL",
+        "method": "classic",
+        "attempted": 54,
+        "completed": 54,
+        "rmse_deg": 1.7467501623456418,
+        "effort_nm2_s": 247.02806048960463,
+        "peak_joint1_nm": 9.110680182680538,
+        "peak_joint2_nm": 3.196478112972893
+      },
+      "adaptive": {
+        "path": "multi-holdout",
+        "noise": "clean",
+        "stratum": "ALL",
+        "method": "adaptive",
+        "attempted": 54,
+        "completed": 54,
+        "rmse_deg": 0.32813191803110187,
+        "effort_nm2_s": 245.74367320128542,
+        "peak_joint1_nm": 9.280362763492988,
+        "peak_joint2_nm": 3.580978091713446
+      },
+      "structured-causal": {
+        "path": "multi-holdout",
+        "noise": "clean",
+        "stratum": "ALL",
+        "method": "structured-causal",
+        "attempted": 54,
+        "completed": 54,
+        "rmse_deg": 0.2907172533287594,
+        "effort_nm2_s": 245.6939982047963,
+        "peak_joint1_nm": 9.015178355135523,
+        "peak_joint2_nm": 3.3946272381729887
+      }
+    },
+    "multi-holdout-clean-B": {
+      "classic": {
+        "path": "multi-holdout",
+        "noise": "clean",
+        "stratum": "B",
+        "method": "classic",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 2.7312072591677303,
+        "effort_nm2_s": 246.5922734949894,
+        "peak_joint1_nm": 9.110680182680538,
+        "peak_joint2_nm": 3.181795892773403
+      },
+      "adaptive": {
+        "path": "multi-holdout",
+        "noise": "clean",
+        "stratum": "B",
+        "method": "adaptive",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.4505245802746703,
+        "effort_nm2_s": 244.73224030236275,
+        "peak_joint1_nm": 9.280362763492988,
+        "peak_joint2_nm": 3.5582215620577182
+      },
+      "structured-causal": {
+        "path": "multi-holdout",
+        "noise": "clean",
+        "stratum": "B",
+        "method": "structured-causal",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.36677827243324324,
+        "effort_nm2_s": 244.6891082239718,
+        "peak_joint1_nm": 9.015178355135523,
+        "peak_joint2_nm": 3.31977206285931
+      }
+    },
+    "multi-holdout-clean-C": {
+      "classic": {
+        "path": "multi-holdout",
+        "noise": "clean",
+        "stratum": "C",
+        "method": "classic",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.19192434193305452,
+        "effort_nm2_s": 247.64751609412178,
+        "peak_joint1_nm": 8.1294003642566,
+        "peak_joint2_nm": 2.820399741340402
+      },
+      "adaptive": {
+        "path": "multi-holdout",
+        "noise": "clean",
+        "stratum": "C",
+        "method": "adaptive",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.19125419985212738,
+        "effort_nm2_s": 247.65813750903615,
+        "peak_joint1_nm": 8.1294003642566,
+        "peak_joint2_nm": 2.820399741340402
+      },
+      "structured-causal": {
+        "path": "multi-holdout",
+        "noise": "clean",
+        "stratum": "C",
+        "method": "structured-causal",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.19455637521956037,
+        "effort_nm2_s": 247.64387833309502,
+        "peak_joint1_nm": 7.920399407133287,
+        "peak_joint2_nm": 2.6283655548219382
+      }
+    },
+    "multi-holdout-clean-D": {
+      "classic": {
+        "path": "multi-holdout",
+        "noise": "clean",
+        "stratum": "D",
+        "method": "classic",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 2.317118885936141,
+        "effort_nm2_s": 246.84439187970273,
+        "peak_joint1_nm": 9.077332652348808,
+        "peak_joint2_nm": 3.196478112972893
+      },
+      "adaptive": {
+        "path": "multi-holdout",
+        "noise": "clean",
+        "stratum": "D",
+        "method": "adaptive",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.34261697396650775,
+        "effort_nm2_s": 244.8406417924574,
+        "peak_joint1_nm": 9.08185472952203,
+        "peak_joint2_nm": 3.580978091713446
+      },
+      "structured-causal": {
+        "path": "multi-holdout",
+        "noise": "clean",
+        "stratum": "D",
+        "method": "structured-causal",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.31081711233347487,
+        "effort_nm2_s": 244.7490080573221,
+        "peak_joint1_nm": 8.948154096444537,
+        "peak_joint2_nm": 3.3946272381729887
+      }
+    },
+    "multi-holdout-mild-ALL": {
+      "classic": {
+        "path": "multi-holdout",
+        "noise": "mild",
+        "stratum": "ALL",
+        "method": "classic",
+        "attempted": 54,
+        "completed": 54,
+        "rmse_deg": 1.7470104238693152,
+        "effort_nm2_s": 247.04434731730382,
+        "peak_joint1_nm": 9.243609055899421,
+        "peak_joint2_nm": 3.2191910053474286
+      },
+      "adaptive": {
+        "path": "multi-holdout",
+        "noise": "mild",
+        "stratum": "ALL",
+        "method": "adaptive",
+        "attempted": 54,
+        "completed": 54,
+        "rmse_deg": 0.32970460174484517,
+        "effort_nm2_s": 245.7721848034161,
+        "peak_joint1_nm": 9.322525967280155,
+        "peak_joint2_nm": 3.6199930313235065
+      },
+      "structured-causal": {
+        "path": "multi-holdout",
+        "noise": "mild",
+        "stratum": "ALL",
+        "method": "structured-causal",
+        "attempted": 54,
+        "completed": 54,
+        "rmse_deg": 0.29243658323783006,
+        "effort_nm2_s": 245.7129053675542,
+        "peak_joint1_nm": 9.167111735061653,
+        "peak_joint2_nm": 3.4116649533119023
+      }
+    },
+    "multi-holdout-mild-B": {
+      "classic": {
+        "path": "multi-holdout",
+        "noise": "mild",
+        "stratum": "B",
+        "method": "classic",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 2.7315828065047154,
+        "effort_nm2_s": 246.6007745952426,
+        "peak_joint1_nm": 9.243609055899421,
+        "peak_joint2_nm": 3.2002549289925626
+      },
+      "adaptive": {
+        "path": "multi-holdout",
+        "noise": "mild",
+        "stratum": "B",
+        "method": "adaptive",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.4515680013710669,
+        "effort_nm2_s": 244.74870115161514,
+        "peak_joint1_nm": 9.322525967280155,
+        "peak_joint2_nm": 3.579560735334709
+      },
+      "structured-causal": {
+        "path": "multi-holdout",
+        "noise": "mild",
+        "stratum": "B",
+        "method": "structured-causal",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.36711799430734815,
+        "effort_nm2_s": 244.7037216582931,
+        "peak_joint1_nm": 9.167111735061653,
+        "peak_joint2_nm": 3.3518929405301088
+      }
+    },
+    "multi-holdout-mild-C": {
+      "classic": {
+        "path": "multi-holdout",
+        "noise": "mild",
+        "stratum": "C",
+        "method": "classic",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.19328809857401633,
+        "effort_nm2_s": 247.66659712641365,
+        "peak_joint1_nm": 8.163574346118363,
+        "peak_joint2_nm": 2.8301699940090383
+      },
+      "adaptive": {
+        "path": "multi-holdout",
+        "noise": "mild",
+        "stratum": "C",
+        "method": "adaptive",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.19361740972942423,
+        "effort_nm2_s": 247.6906797035553,
+        "peak_joint1_nm": 8.163574346118363,
+        "peak_joint2_nm": 2.8301699940090383
+      },
+      "structured-causal": {
+        "path": "multi-holdout",
+        "noise": "mild",
+        "stratum": "C",
+        "method": "structured-causal",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.1969411598747398,
+        "effort_nm2_s": 247.66530573209744,
+        "peak_joint1_nm": 8.099638543537173,
+        "peak_joint2_nm": 2.63682361226644
+      }
+    },
+    "multi-holdout-mild-D": {
+      "classic": {
+        "path": "multi-holdout",
+        "noise": "mild",
+        "stratum": "D",
+        "method": "classic",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 2.3161603665292145,
+        "effort_nm2_s": 246.86567023025523,
+        "peak_joint1_nm": 9.190229645029229,
+        "peak_joint2_nm": 3.2191910053474286
+      },
+      "adaptive": {
+        "path": "multi-holdout",
+        "noise": "mild",
+        "stratum": "D",
+        "method": "adaptive",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.3439283941340446,
+        "effort_nm2_s": 244.87717355507786,
+        "peak_joint1_nm": 9.201185691178368,
+        "peak_joint2_nm": 3.6199930313235065
+      },
+      "structured-causal": {
+        "path": "multi-holdout",
+        "noise": "mild",
+        "stratum": "D",
+        "method": "structured-causal",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.3132505955314021,
+        "effort_nm2_s": 244.7696887122721,
+        "peak_joint1_nm": 9.066242248476302,
+        "peak_joint2_nm": 3.4116649533119023
+      }
+    },
+    "multi-holdout-stress-ALL": {
+      "classic": {
+        "path": "multi-holdout",
+        "noise": "stress",
+        "stratum": "ALL",
+        "method": "classic",
+        "attempted": 54,
+        "completed": 54,
+        "rmse_deg": 1.7534669399320733,
+        "effort_nm2_s": 247.33955662863065,
+        "peak_joint1_nm": 9.811802144166766,
+        "peak_joint2_nm": 3.4087536470087305
+      },
+      "adaptive": {
+        "path": "multi-holdout",
+        "noise": "stress",
+        "stratum": "ALL",
+        "method": "adaptive",
+        "attempted": 54,
+        "completed": 54,
+        "rmse_deg": 0.3665156805921764,
+        "effort_nm2_s": 246.3033160624784,
+        "peak_joint1_nm": 9.838130317808446,
+        "peak_joint2_nm": 3.7709008098537415
+      },
+      "structured-causal": {
+        "path": "multi-holdout",
+        "noise": "stress",
+        "stratum": "ALL",
+        "method": "structured-causal",
+        "attempted": 54,
+        "completed": 54,
+        "rmse_deg": 0.3227736694019611,
+        "effort_nm2_s": 246.071877838247,
+        "peak_joint1_nm": 9.780566029405573,
+        "peak_joint2_nm": 3.477990673432502
+      }
+    },
+    "multi-holdout-stress-B": {
+      "classic": {
+        "path": "multi-holdout",
+        "noise": "stress",
+        "stratum": "B",
+        "method": "classic",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 2.7344324785431025,
+        "effort_nm2_s": 246.86901567269024,
+        "peak_joint1_nm": 9.811054227912773,
+        "peak_joint2_nm": 3.351900061085693
+      },
+      "adaptive": {
+        "path": "multi-holdout",
+        "noise": "stress",
+        "stratum": "B",
+        "method": "adaptive",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.472755191659471,
+        "effort_nm2_s": 245.23390885655778,
+        "peak_joint1_nm": 9.838130317808446,
+        "peak_joint2_nm": 3.66341302565214
+      },
+      "structured-causal": {
+        "path": "multi-holdout",
+        "noise": "stress",
+        "stratum": "B",
+        "method": "structured-causal",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.385302404703103,
+        "effort_nm2_s": 245.05158401239245,
+        "peak_joint1_nm": 9.780566029405573,
+        "peak_joint2_nm": 3.477990673432502
+      }
+    },
+    "multi-holdout-stress-C": {
+      "classic": {
+        "path": "multi-holdout",
+        "noise": "stress",
+        "stratum": "C",
+        "method": "classic",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.21111441437185136,
+        "effort_nm2_s": 247.96816104221014,
+        "peak_joint1_nm": 8.69631139021218,
+        "peak_joint2_nm": 2.8977249423063745
+      },
+      "adaptive": {
+        "path": "multi-holdout",
+        "noise": "stress",
+        "stratum": "C",
+        "method": "adaptive",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.24945125781671218,
+        "effort_nm2_s": 248.24635864837688,
+        "peak_joint1_nm": 8.701784458859432,
+        "peak_joint2_nm": 2.8977249423063745
+      },
+      "structured-causal": {
+        "path": "multi-holdout",
+        "noise": "stress",
+        "stratum": "C",
+        "method": "structured-causal",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.23894817537647312,
+        "effort_nm2_s": 248.03209460354037,
+        "peak_joint1_nm": 8.85495751686306,
+        "peak_joint2_nm": 2.7166882804767516
+      }
+    },
+    "multi-holdout-stress-D": {
+      "classic": {
+        "path": "multi-holdout",
+        "noise": "stress",
+        "stratum": "D",
+        "method": "classic",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 2.3148539268812662,
+        "effort_nm2_s": 247.18149317099156,
+        "peak_joint1_nm": 9.811802144166766,
+        "peak_joint2_nm": 3.4087536470087305
+      },
+      "adaptive": {
+        "path": "multi-holdout",
+        "noise": "stress",
+        "stratum": "D",
+        "method": "adaptive",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.3773405923003461,
+        "effort_nm2_s": 245.42968068250067,
+        "peak_joint1_nm": 9.79677082828968,
+        "peak_joint2_nm": 3.7709008098537415
+      },
+      "structured-causal": {
+        "path": "multi-holdout",
+        "noise": "stress",
+        "stratum": "D",
+        "method": "structured-causal",
+        "attempted": 18,
+        "completed": 18,
+        "rmse_deg": 0.34407042812630706,
+        "effort_nm2_s": 245.13195489880815,
+        "peak_joint1_nm": 9.656959145083862,
+        "peak_joint2_nm": 3.474617142526868
+      }
+    }
+  }
+}
