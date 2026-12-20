@@ -1,0 +1,650 @@
+{
+  "sha": {
+    "r48/r48.py": "ca44e19a6e16cf351d96e6cf3b22fb7f138d0799ca230101b156719eb20ec892",
+    "r48/PROTOCOL.md": "845ebb41a4e39c56a1b53a00e1cb6b57e2fa97f1bb98d975b590654d4c904ed9",
+    "r44a-restored/active.py": "141fb3106a1f305e388a95e3a56c71c43a65f5ec471b80b01ecab29381433370",
+    "r44a-restored/r44.py": "56e856128334b2e50234d77f7b33cb997c1e59dd95ae3ec8b98e3f72bd65b98d",
+    "r44a-restored/identifier_source.py": "6db258c31c6d0727dee9d055e0295e771272fa8097f78ecb86bbc9c7651adc91",
+    "r42/pinned/configs/study.json": "56b1f9693a0bbd24c47f0234cd0f79931a19f02e796667c1d42e71e2777729b9",
+    "r42/pinned/src/robot_arm_rl/__init__.py": "8d568f4e2a5f9fe0db363bcb8d3193627eef874750ad1b67defee570e2d7d40b",
+    "r42/pinned/src/robot_arm_rl/__main__.py": "0497bf04cf44a18835d266b13dcd90edd3ca0f70201932221ab0022c6da141d4",
+    "r42/pinned/src/robot_arm_rl/baseline.py": "da61cfbf28164d990623378235bca2aef4955dc01eacf120218407380b893492",
+    "r42/pinned/src/robot_arm_rl/config.py": "8ade55842c8b7048da369252a033d0464c8964a52f782629bd0ed1bf2c8ef512",
+    "r42/pinned/src/robot_arm_rl/controllers.py": "84af5a4a5ad9f7639b7ea65ba08065fda2db72bc17b26b16c315a87996459e70",
+    "r42/pinned/src/robot_arm_rl/dynamics.py": "a62f9d3e76e84995a8b817b070ef8d47d8a668bb29c6d9513b371611f7f2322c",
+    "r42/pinned/src/robot_arm_rl/env.py": "2361eb3891263882a2958ce2c5d7fa5dd1bb5378e3c0287143c6baeb55573815",
+    "r42/pinned/src/robot_arm_rl/evaluate.py": "59cdb2391b7dfaa58fe134721802d816293eaf54df373ed686a5bb7032c565f8",
+    "r42/pinned/src/robot_arm_rl/final_eval.py": "6eaae1b6bf7598e541492ddbd4c7f10d60ee03386ac83383d1383f051446cc73",
+    "r42/pinned/src/robot_arm_rl/final_verify.py": "4d6d49a425595ec89287714da0f54bf51188f0f0f110c2c017fb324d34ddf526",
+    "r42/pinned/src/robot_arm_rl/geometry.py": "6d71c631b617c59a7cbc96ca0cfa7d7c7a98e5a3f53d7f591908687fdbf09db7",
+    "r42/pinned/src/robot_arm_rl/metrics.py": "8f97ba28e6d3406fa7ded74693afec7ba302e45a802fd8cf39ac3781e2b050a5",
+    "r42/pinned/src/robot_arm_rl/plots.py": "9fc97d718591472da9f56d6af1d9c2929888cf0a951761447ba90aeafd4af6af",
+    "r42/pinned/src/robot_arm_rl/reference.py": "b701e1665b3d58feaa3ef5711f547e3175c99933279d95ed1e31b06d27ddb42d",
+    "r42/pinned/src/robot_arm_rl/scenarios.py": "22c1a900a72b0df82c59d7c481b6e55478e676ce4c5eb5601be1d6a9ff9d248d",
+    "r42/pinned/src/robot_arm_rl/train.py": "4972b235ffbc52bbe09324a3ed2e2e391dc21384ecc8fa753cb14b9a3dd8825c"
+  },
+  "cases": [
+    {
+      "id": "zero_nominal-0-mild",
+      "plant": "zero_nominal",
+      "truth": [
+        1.0,
+        1.0,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "offset": [
+        -0.36136717161386667,
+        -0.5065890121059998
+      ],
+      "noise": "mild",
+      "calibration_seed": 1722416446,
+      "slow_seed": 1513139821,
+      "fast_seed": 761710516
+    },
+    {
+      "id": "zero_nominal-0-stress",
+      "plant": "zero_nominal",
+      "truth": [
+        1.0,
+        1.0,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "offset": [
+        -0.14327974459516923,
+        -1.2657499740845988
+      ],
+      "noise": "stress",
+      "calibration_seed": 873306733,
+      "slow_seed": 245610204,
+      "fast_seed": 787094265
+    },
+    {
+      "id": "zero_nominal-1-mild",
+      "plant": "zero_nominal",
+      "truth": [
+        1.0,
+        1.0,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "offset": [
+        -1.054254935868876,
+        -1.0206820654031676
+      ],
+      "noise": "mild",
+      "calibration_seed": 805661395,
+      "slow_seed": 1271112815,
+      "fast_seed": 1505450188
+    },
+    {
+      "id": "zero_nominal-1-stress",
+      "plant": "zero_nominal",
+      "truth": [
+        1.0,
+        1.0,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "offset": [
+        -0.17839723601449142,
+        0.697422931214815
+      ],
+      "noise": "stress",
+      "calibration_seed": 1291560279,
+      "slow_seed": 387226399,
+      "fast_seed": 1347085700
+    },
+    {
+      "id": "zero_mass-0-mild",
+      "plant": "zero_mass",
+      "truth": [
+        1.11,
+        0.89,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "offset": [
+        -0.37091549819585934,
+        -1.0687879474986275
+      ],
+      "noise": "mild",
+      "calibration_seed": 1416563039,
+      "slow_seed": 1935641327,
+      "fast_seed": 1872669270
+    },
+    {
+      "id": "zero_mass-0-stress",
+      "plant": "zero_mass",
+      "truth": [
+        1.11,
+        0.89,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "offset": [
+        -1.104370561070111,
+        -1.0259177062282092
+      ],
+      "noise": "stress",
+      "calibration_seed": 1092080007,
+      "slow_seed": 1745307127,
+      "fast_seed": 955172824
+    },
+    {
+      "id": "zero_mass-1-mild",
+      "plant": "zero_mass",
+      "truth": [
+        1.11,
+        0.89,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "offset": [
+        -0.6353478597123012,
+        -1.0685119131021967
+      ],
+      "noise": "mild",
+      "calibration_seed": 990200156,
+      "slow_seed": 180430364,
+      "fast_seed": 1013559318
+    },
+    {
+      "id": "zero_mass-1-stress",
+      "plant": "zero_mass",
+      "truth": [
+        1.11,
+        0.89,
+        0.05,
+        0.05,
+        0.0
+      ],
+      "offset": [
+        0.3496775705542472,
+        -0.6861404633369996
+      ],
+      "noise": "stress",
+      "calibration_seed": 1694820227,
+      "slow_seed": 968011437,
+      "fast_seed": 1321405924
+    },
+    {
+      "id": "zero_friction-0-mild",
+      "plant": "zero_friction",
+      "truth": [
+        1.0,
+        1.0,
+        0.038,
+        0.066,
+        0.0
+      ],
+      "offset": [
+        0.9972427352256015,
+        0.875271272947532
+      ],
+      "noise": "mild",
+      "calibration_seed": 1112855861,
+      "slow_seed": 1481412536,
+      "fast_seed": 395575339
+    },
+    {
+      "id": "zero_friction-0-stress",
+      "plant": "zero_friction",
+      "truth": [
+        1.0,
+        1.0,
+        0.038,
+        0.066,
+        0.0
+      ],
+      "offset": [
+        -0.8803772362712234,
+        0.6951847002656475
+      ],
+      "noise": "stress",
+      "calibration_seed": 639268416,
+      "slow_seed": 1652993950,
+      "fast_seed": 398761922
+    },
+    {
+      "id": "zero_friction-1-mild",
+      "plant": "zero_friction",
+      "truth": [
+        1.0,
+        1.0,
+        0.038,
+        0.066,
+        0.0
+      ],
+      "offset": [
+        -0.9357709533788603,
+        -0.9753893516190837
+      ],
+      "noise": "mild",
+      "calibration_seed": 859262899,
+      "slow_seed": 1798779412,
+      "fast_seed": 1326921796
+    },
+    {
+      "id": "zero_friction-1-stress",
+      "plant": "zero_friction",
+      "truth": [
+        1.0,
+        1.0,
+        0.038,
+        0.066,
+        0.0
+      ],
+      "offset": [
+        -0.8755512131915335,
+        -1.1438214191509608
+      ],
+      "noise": "stress",
+      "calibration_seed": 1245613827,
+      "slow_seed": 1033097614,
+      "fast_seed": 796759685
+    },
+    {
+      "id": "tip_moderate-0-mild",
+      "plant": "tip_moderate",
+      "truth": [
+        1.0,
+        1.0,
+        0.05,
+        0.05,
+        0.241
+      ],
+      "offset": [
+        -0.636962975343173,
+        0.9671840784976384
+      ],
+      "noise": "mild",
+      "calibration_seed": 1867645301,
+      "slow_seed": 1994879134,
+      "fast_seed": 783369720
+    },
+    {
+      "id": "tip_moderate-0-stress",
+      "plant": "tip_moderate",
+      "truth": [
+        1.0,
+        1.0,
+        0.05,
+        0.05,
+        0.241
+      ],
+      "offset": [
+        -0.4104047754930784,
+        -0.8784966584605169
+      ],
+      "noise": "stress",
+      "calibration_seed": 1223936887,
+      "slow_seed": 1209425215,
+      "fast_seed": 805919374
+    },
+    {
+      "id": "tip_moderate-1-mild",
+      "plant": "tip_moderate",
+      "truth": [
+        1.0,
+        1.0,
+        0.05,
+        0.05,
+        0.241
+      ],
+      "offset": [
+        -0.5716388866984746,
+        -1.2949152141671227
+      ],
+      "noise": "mild",
+      "calibration_seed": 940717960,
+      "slow_seed": 1854151422,
+      "fast_seed": 1553287364
+    },
+    {
+      "id": "tip_moderate-1-stress",
+      "plant": "tip_moderate",
+      "truth": [
+        1.0,
+        1.0,
+        0.05,
+        0.05,
+        0.241
+      ],
+      "offset": [
+        0.48278810502423686,
+        1.1800838914984852
+      ],
+      "noise": "stress",
+      "calibration_seed": 1408377302,
+      "slow_seed": 216842541,
+      "fast_seed": 1219075415
+    },
+    {
+      "id": "tip_heavy-0-mild",
+      "plant": "tip_heavy",
+      "truth": [
+        1.0,
+        1.0,
+        0.045,
+        0.061,
+        0.469
+      ],
+      "offset": [
+        -0.22485289744933779,
+        0.12751979708687977
+      ],
+      "noise": "mild",
+      "calibration_seed": 999040808,
+      "slow_seed": 454850883,
+      "fast_seed": 1919159993
+    },
+    {
+      "id": "tip_heavy-0-stress",
+      "plant": "tip_heavy",
+      "truth": [
+        1.0,
+        1.0,
+        0.045,
+        0.061,
+        0.469
+      ],
+      "offset": [
+        1.2485643737113163,
+        0.5701315362006409
+      ],
+      "noise": "stress",
+      "calibration_seed": 980555759,
+      "slow_seed": 1569566007,
+      "fast_seed": 1553334760
+    },
+    {
+      "id": "tip_heavy-1-mild",
+      "plant": "tip_heavy",
+      "truth": [
+        1.0,
+        1.0,
+        0.045,
+        0.061,
+        0.469
+      ],
+      "offset": [
+        1.0866799663377804,
+        -0.20059700074804443
+      ],
+      "noise": "mild",
+      "calibration_seed": 338379728,
+      "slow_seed": 1190436589,
+      "fast_seed": 1449638302
+    },
+    {
+      "id": "tip_heavy-1-stress",
+      "plant": "tip_heavy",
+      "truth": [
+        1.0,
+        1.0,
+        0.045,
+        0.061,
+        0.469
+      ],
+      "offset": [
+        0.8828554052009874,
+        0.04237305410308245
+      ],
+      "noise": "stress",
+      "calibration_seed": 896834392,
+      "slow_seed": 1653381283,
+      "fast_seed": 1319375522
+    },
+    {
+      "id": "tip_mixed-0-mild",
+      "plant": "tip_mixed",
+      "truth": [
+        0.94,
+        1.08,
+        0.063,
+        0.041,
+        0.378
+      ],
+      "offset": [
+        0.7644959064013548,
+        -0.5138307994660308
+      ],
+      "noise": "mild",
+      "calibration_seed": 383747340,
+      "slow_seed": 1286734230,
+      "fast_seed": 902645469
+    },
+    {
+      "id": "tip_mixed-0-stress",
+      "plant": "tip_mixed",
+      "truth": [
+        0.94,
+        1.08,
+        0.063,
+        0.041,
+        0.378
+      ],
+      "offset": [
+        1.1764601103351067,
+        -0.5782338225860048
+      ],
+      "noise": "stress",
+      "calibration_seed": 677150173,
+      "slow_seed": 409892324,
+      "fast_seed": 1617878680
+    },
+    {
+      "id": "tip_mixed-1-mild",
+      "plant": "tip_mixed",
+      "truth": [
+        0.94,
+        1.08,
+        0.063,
+        0.041,
+        0.378
+      ],
+      "offset": [
+        1.2505804627347266,
+        0.6903061391522392
+      ],
+      "noise": "mild",
+      "calibration_seed": 1080820020,
+      "slow_seed": 641385023,
+      "fast_seed": 518890666
+    },
+    {
+      "id": "tip_mixed-1-stress",
+      "plant": "tip_mixed",
+      "truth": [
+        0.94,
+        1.08,
+        0.063,
+        0.041,
+        0.378
+      ],
+      "offset": [
+        -0.6641366443204701,
+        0.45316276292839563
+      ],
+      "noise": "stress",
+      "calibration_seed": 1608997862,
+      "slow_seed": 661693175,
+      "fast_seed": 407934505
+    }
+  ],
+  "routes": {
+    "calibration": {
+      "origin": [
+        -54.0,
+        69.0
+      ],
+      "amp": [
+        [
+          20.0,
+          -13.4
+        ],
+        [
+          -1.85,
+          2.1
+        ],
+        [
+          -0.65,
+          -0.48
+        ]
+      ],
+      "cycles": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          2.25,
+          2.75
+        ],
+        [
+          4.0,
+          3.55
+        ]
+      ],
+      "phase": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "slow": {
+      "origin": [
+        -53.4,
+        68.8
+      ],
+      "amp": [
+        [
+          17.4,
+          -12.1
+        ],
+        [
+          1.24,
+          -1.13
+        ]
+      ],
+      "cycles": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.55,
+          1.75
+        ]
+      ],
+      "phase": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "fast": {
+      "origin": [
+        -53.4,
+        68.8
+      ],
+      "amp": [
+        [
+          16.1,
+          -11.2
+        ],
+        [
+          2.78,
+          -2.62
+        ],
+        [
+          0.47,
+          -0.53
+        ]
+      ],
+      "cycles": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          3.6,
+          3.85
+        ],
+        [
+          4.85,
+          4.55
+        ]
+      ],
+      "phase": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  },
+  "arms": {
+    "G0D0": [
+      false,
+      false
+    ],
+    "G1D0": [
+      true,
+      false
+    ],
+    "G0D1": [
+      false,
+      true
+    ],
+    "G1D1": [
+      true,
+      true
+    ]
+  },
+  "noise": {
+    "mild": [
+      0.0005,
+      0.0005,
+      0.005,
+      0.005
+    ],
+    "stress": [
+      0.002,
+      0.002,
+      0.025,
+      0.025
+    ]
+  }
+}
