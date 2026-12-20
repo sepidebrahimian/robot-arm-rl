@@ -1,0 +1,6 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")"
+export PYTHONPATH=../r57:../r56:../r55:../r54:../r50:../r49:../r44a-restored:../r42/pinned/src
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+exec ../env/bin/python -u r58.py "$@"
