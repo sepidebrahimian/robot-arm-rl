@@ -1,0 +1,7 @@
+# R44 and R45: research-only experiments
+These scripts are frozen against the native 2R main commit `542e003f9c20b3b609e5ba94bce8a85df3c7e591` and the R42 helpers. Neither experiment changes the main simulator, policies, or published S09 protocol.
+
+- R44: compare R14, wider m2 bound, and explicit causal tip-payload estimation. Refer to its PROTOCOL and REPLAY. No truth goes to a controller. The archived full run includes 660 trajectories and the figure data.
+- R45: independently train paired DDPG models with identical nuisance streams except exposure to a discrete grid of tip payloads. Refer to its PROTOCOL and REPLAY. Results are exploratory at 20,000 decisions per arm, not a replication of the main 100k-decision study.
+
+The experiment scripts retain their original relative filesystem structure for compatibility with the hashes frozen before execution. Use the complete experiment evidence archives (in the owner's experiment diary) to recreate the documented topology; this branch is the compact source/reference copy and does not embed raw traces, weights, or binary figures. To reproduce using only the tracked source, put R44 under `r44_payload/` and R45 under `r45_ddpg/`; place the pinned main source/config under `r42/pinned`; copy `run_map.py` from research/precision/forward-r42 and `identifier_source.py` from research/context under `r42/`. Recreate each frozen lock with its documented freeze command for a new run, or copy the exact lock from the evidence archive to verify a recorded run. Do not mix test outcomes with checkpoint selection.
