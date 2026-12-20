@@ -1,0 +1,60 @@
+{
+  "episodes": 396,
+  "steps": 79200,
+  "by_method": {
+    "nominal": [
+      36,
+      7200
+    ],
+    "zero": [
+      36,
+      7200
+    ],
+    "31101-0.25": [
+      36,
+      7200
+    ],
+    "31101-0.50": [
+      36,
+      7200
+    ],
+    "31101-1.00": [
+      36,
+      7200
+    ],
+    "31202-0.25": [
+      36,
+      7200
+    ],
+    "31202-0.50": [
+      36,
+      7200
+    ],
+    "31202-1.00": [
+      36,
+      7200
+    ],
+    "31303-0.25": [
+      36,
+      7200
+    ],
+    "31303-0.50": [
+      36,
+      7200
+    ],
+    "31303-1.00": [
+      36,
+      7200
+    ]
+  },
+  "recomputed": [
+    "tracking",
+    "effort",
+    "scaled proposed correction",
+    "effective correction",
+    "final saturation",
+    "peak and direction",
+    "common measured-angle noise",
+    "end flags"
+  ]
+}

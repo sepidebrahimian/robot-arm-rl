@@ -1,0 +1,9 @@
+{
+  "zero_exact_decisions": 1200,
+  "distinct_fixture_sets": 6,
+  "model_hashes": {
+    "31101": "8b8eca0b3dc9ab8afc2398029bc083ab1da44ea31d51843565d848e1e02f536b",
+    "31202": "25ad8214289f7694a9ff12d481dac0526bbae73271dda8b2db887d9d8b754bb5",
+    "31303": "8d3a75274f417a00a1a3192a631987b87e7944c2352c9cd77e5ba4e608da791f"
+  }
+}
