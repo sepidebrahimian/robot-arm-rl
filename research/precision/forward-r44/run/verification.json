@@ -1,0 +1,7 @@
+{
+  "steps": 132000,
+  "rollouts": 660,
+  "completed": 660,
+  "checked_all_keys_torques_rmse_estimates": true,
+  "lock_sha256": "bc42b8ecff0bb537167bc6225e276e389ad8148285c72f09d1ea0f2a3e4de196"
+}
