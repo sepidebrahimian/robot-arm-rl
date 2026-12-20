@@ -1,0 +1,48 @@
+{
+  "steps": 95427,
+  "rollouts": 480,
+  "native_nominal_fixture_steps": 200,
+  "rmse_effort_noise_and_gates_recomputed": true,
+  "overall": {
+    "ct": {
+      "completed": 60,
+      "attempted": 60,
+      "aggregate_mean_rmse": 8.622053407153254
+    },
+    "adaptive": {
+      "completed": 60,
+      "attempted": 60,
+      "aggregate_mean_rmse": 2.453473781172449
+    },
+    "nominal11": {
+      "completed": 60,
+      "attempted": 60,
+      "aggregate_mean_rmse": 10.422818175515854
+    },
+    "nominal22": {
+      "completed": 60,
+      "attempted": 60,
+      "aggregate_mean_rmse": 24.84647400179962
+    },
+    "nominal33": {
+      "completed": 59,
+      "attempted": 60,
+      "aggregate_mean_rmse": 35.783222579392515
+    },
+    "randomized11": {
+      "completed": 35,
+      "attempted": 60,
+      "aggregate_mean_rmse": 34.08644045010844
+    },
+    "randomized22": {
+      "completed": 60,
+      "attempted": 60,
+      "aggregate_mean_rmse": 27.577166110066962
+    },
+    "randomized33": {
+      "completed": 60,
+      "attempted": 60,
+      "aggregate_mean_rmse": 21.746399530567675
+    }
+  }
+}
