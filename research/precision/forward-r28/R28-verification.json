@@ -1,0 +1,87 @@
+{
+  "rollouts": 192,
+  "completed": 188,
+  "paired_training_starts_and_exact_initial_actors": true,
+  "raw_trace_metrics_verified": true,
+  "warmup_excluded": true,
+  "nomination_by_seed": {
+    "28101": false,
+    "28202": false,
+    "28303": false
+  },
+  "promote": false,
+  "failure_reasons": {
+    "classic": {},
+    "adaptive": {},
+    "28101-native": {
+      "angle_limit": 4
+    },
+    "28101-fixed": {},
+    "28202-native": {},
+    "28202-fixed": {},
+    "28303-native": {},
+    "28303-fixed": {}
+  },
+  "frozen_checkpoint_hashes": {
+    "28101-native": {
+      "pick": {
+        "step": 15000,
+        "count_complete": 12,
+        "mean_complete": 50.28366503792531,
+        "sha256": "8b47e120a747bf652cba157cd91ee2c8db36411c79d977f0161782ee4c54bc65"
+      },
+      "selection_eligible": true,
+      "initial_actor_sha256": "98ba509317a54d81445e0f931cf71da1533c17b3e972f3d7fef0f18fed8559f1"
+    },
+    "28101-fixed": {
+      "pick": {
+        "step": 10000,
+        "count_complete": 12,
+        "mean_complete": 35.23644302336266,
+        "sha256": "b5cda3d91a78f182d5dce12c27da92c0fa64b31de63fd35d030ce911765dd0d7"
+      },
+      "selection_eligible": true,
+      "initial_actor_sha256": "98ba509317a54d81445e0f931cf71da1533c17b3e972f3d7fef0f18fed8559f1"
+    },
+    "28202-native": {
+      "pick": {
+        "step": 15000,
+        "count_complete": 12,
+        "mean_complete": 27.01134099776208,
+        "sha256": "fb205470d48a0eaa6f1f06c97b375b1ba092db30918271e2627c7701777c4ea5"
+      },
+      "selection_eligible": true,
+      "initial_actor_sha256": "6632b2fa529361e5ec1970ae1e5b1f6352e3282161041505cbc4364eb3154ab3"
+    },
+    "28202-fixed": {
+      "pick": {
+        "step": 15000,
+        "count_complete": 12,
+        "mean_complete": 17.340354797923187,
+        "sha256": "3741712cec714c2d4f18593da2466bfb21698099e86439b53cb129bd3531b83e"
+      },
+      "selection_eligible": true,
+      "initial_actor_sha256": "6632b2fa529361e5ec1970ae1e5b1f6352e3282161041505cbc4364eb3154ab3"
+    },
+    "28303-native": {
+      "pick": {
+        "step": 10000,
+        "count_complete": 12,
+        "mean_complete": 16.63725417959821,
+        "sha256": "191fd59adb681a8b6a29c63268d367a82c4ce4dd458f0bab1a4e61a3b083c72a"
+      },
+      "selection_eligible": true,
+      "initial_actor_sha256": "59338658beb8a983cb46ff83bab33f20bb87cad87f737f83793de2b5aa1ff5a3"
+    },
+    "28303-fixed": {
+      "pick": {
+        "step": 10000,
+        "count_complete": 12,
+        "mean_complete": 23.057562414295727,
+        "sha256": "8bb5bc58ef5e4e0ca04fdbd99ce11dbd021802b791919dfd64964b8d51505d94"
+      },
+      "selection_eligible": true,
+      "initial_actor_sha256": "59338658beb8a983cb46ff83bab33f20bb87cad87f737f83793de2b5aa1ff5a3"
+    }
+  }
+}
