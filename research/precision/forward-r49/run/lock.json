@@ -1,0 +1,820 @@
+{
+  "sha": {
+    "r49/r49.py": "e5b438607531b557057cc206c7caa7faf136a300ec60df6ee007b02d4d499ed1",
+    "r49/PROTOCOL.md": "29143f9e5b6c79888c852f1ba25ff5546105b406d77a2ad680018f5c432a9e38",
+    "r44a-restored/active.py": "141fb3106a1f305e388a95e3a56c71c43a65f5ec471b80b01ecab29381433370",
+    "r44a-restored/r44.py": "56e856128334b2e50234d77f7b33cb997c1e59dd95ae3ec8b98e3f72bd65b98d",
+    "r44a-restored/identifier_source.py": "6db258c31c6d0727dee9d055e0295e771272fa8097f78ecb86bbc9c7651adc91",
+    "r42/pinned/configs/study.json": "56b1f9693a0bbd24c47f0234cd0f79931a19f02e796667c1d42e71e2777729b9",
+    "r42/pinned/src/robot_arm_rl/__init__.py": "8d568f4e2a5f9fe0db363bcb8d3193627eef874750ad1b67defee570e2d7d40b",
+    "r42/pinned/src/robot_arm_rl/__main__.py": "0497bf04cf44a18835d266b13dcd90edd3ca0f70201932221ab0022c6da141d4",
+    "r42/pinned/src/robot_arm_rl/baseline.py": "da61cfbf28164d990623378235bca2aef4955dc01eacf120218407380b893492",
+    "r42/pinned/src/robot_arm_rl/config.py": "8ade55842c8b7048da369252a033d0464c8964a52f782629bd0ed1bf2c8ef512",
+    "r42/pinned/src/robot_arm_rl/controllers.py": "84af5a4a5ad9f7639b7ea65ba08065fda2db72bc17b26b16c315a87996459e70",
+    "r42/pinned/src/robot_arm_rl/dynamics.py": "a62f9d3e76e84995a8b817b070ef8d47d8a668bb29c6d9513b371611f7f2322c",
+    "r42/pinned/src/robot_arm_rl/env.py": "2361eb3891263882a2958ce2c5d7fa5dd1bb5378e3c0287143c6baeb55573815",
+    "r42/pinned/src/robot_arm_rl/evaluate.py": "59cdb2391b7dfaa58fe134721802d816293eaf54df373ed686a5bb7032c565f8",
+    "r42/pinned/src/robot_arm_rl/final_eval.py": "6eaae1b6bf7598e541492ddbd4c7f10d60ee03386ac83383d1383f051446cc73",
+    "r42/pinned/src/robot_arm_rl/final_verify.py": "4d6d49a425595ec89287714da0f54bf51188f0f0f110c2c017fb324d34ddf526",
+    "r42/pinned/src/robot_arm_rl/geometry.py": "6d71c631b617c59a7cbc96ca0cfa7d7c7a98e5a3f53d7f591908687fdbf09db7",
+    "r42/pinned/src/robot_arm_rl/metrics.py": "8f97ba28e6d3406fa7ded74693afec7ba302e45a802fd8cf39ac3781e2b050a5",
+    "r42/pinned/src/robot_arm_rl/plots.py": "9fc97d718591472da9f56d6af1d9c2929888cf0a951761447ba90aeafd4af6af",
+    "r42/pinned/src/robot_arm_rl/reference.py": "b701e1665b3d58feaa3ef5711f547e3175c99933279d95ed1e31b06d27ddb42d",
+    "r42/pinned/src/robot_arm_rl/scenarios.py": "22c1a900a72b0df82c59d7c481b6e55478e676ce4c5eb5601be1d6a9ff9d248d",
+    "r42/pinned/src/robot_arm_rl/train.py": "4972b235ffbc52bbe09324a3ed2e2e391dc21384ecc8fa753cb14b9a3dd8825c"
+  },
+  "cases": [
+    {
+      "id": "none_zero-0-mild",
+      "plant": "none_zero",
+      "nuisance": [
+        1.1,
+        0.91,
+        0.042,
+        0.062
+      ],
+      "before": 0.0,
+      "after": 0.0,
+      "noise": "mild",
+      "event_step": 35,
+      "start_offset": [
+        -0.36990657201246924,
+        1.1363732699167446
+      ],
+      "cal_seed": 886138221,
+      "test_seed": 1918049345
+    },
+    {
+      "id": "none_zero-0-stress",
+      "plant": "none_zero",
+      "nuisance": [
+        1.1,
+        0.91,
+        0.042,
+        0.062
+      ],
+      "before": 0.0,
+      "after": 0.0,
+      "noise": "stress",
+      "event_step": 35,
+      "start_offset": [
+        -0.36990657201246924,
+        1.1363732699167446
+      ],
+      "cal_seed": 221197895,
+      "test_seed": 1973826183
+    },
+    {
+      "id": "none_zero-1-mild",
+      "plant": "none_zero",
+      "nuisance": [
+        1.1,
+        0.91,
+        0.042,
+        0.062
+      ],
+      "before": 0.0,
+      "after": 0.0,
+      "noise": "mild",
+      "event_step": 43,
+      "start_offset": [
+        -1.2532437994776793,
+        -0.21394820668465142
+      ],
+      "cal_seed": 1851221676,
+      "test_seed": 969566360
+    },
+    {
+      "id": "none_zero-1-stress",
+      "plant": "none_zero",
+      "nuisance": [
+        1.1,
+        0.91,
+        0.042,
+        0.062
+      ],
+      "before": 0.0,
+      "after": 0.0,
+      "noise": "stress",
+      "event_step": 43,
+      "start_offset": [
+        -1.2532437994776793,
+        -0.21394820668465142
+      ],
+      "cal_seed": 1850833045,
+      "test_seed": 105071298
+    },
+    {
+      "id": "none_zero-2-mild",
+      "plant": "none_zero",
+      "nuisance": [
+        1.1,
+        0.91,
+        0.042,
+        0.062
+      ],
+      "before": 0.0,
+      "after": 0.0,
+      "noise": "mild",
+      "event_step": 51,
+      "start_offset": [
+        1.1710071740213321,
+        0.02874920867427333
+      ],
+      "cal_seed": 1887890376,
+      "test_seed": 281022474
+    },
+    {
+      "id": "none_zero-2-stress",
+      "plant": "none_zero",
+      "nuisance": [
+        1.1,
+        0.91,
+        0.042,
+        0.062
+      ],
+      "before": 0.0,
+      "after": 0.0,
+      "noise": "stress",
+      "event_step": 51,
+      "start_offset": [
+        1.1710071740213321,
+        0.02874920867427333
+      ],
+      "cal_seed": 1574562137,
+      "test_seed": 1904235013
+    },
+    {
+      "id": "none_tip-0-mild",
+      "plant": "none_tip",
+      "nuisance": [
+        0.96,
+        1.05,
+        0.06,
+        0.042
+      ],
+      "before": 0.318,
+      "after": 0.318,
+      "noise": "mild",
+      "event_step": 35,
+      "start_offset": [
+        -0.05818399031990329,
+        0.025192998048765736
+      ],
+      "cal_seed": 1356119618,
+      "test_seed": 1258940944
+    },
+    {
+      "id": "none_tip-0-stress",
+      "plant": "none_tip",
+      "nuisance": [
+        0.96,
+        1.05,
+        0.06,
+        0.042
+      ],
+      "before": 0.318,
+      "after": 0.318,
+      "noise": "stress",
+      "event_step": 35,
+      "start_offset": [
+        -0.05818399031990329,
+        0.025192998048765736
+      ],
+      "cal_seed": 932697679,
+      "test_seed": 360409711
+    },
+    {
+      "id": "none_tip-1-mild",
+      "plant": "none_tip",
+      "nuisance": [
+        0.96,
+        1.05,
+        0.06,
+        0.042
+      ],
+      "before": 0.318,
+      "after": 0.318,
+      "noise": "mild",
+      "event_step": 43,
+      "start_offset": [
+        -0.9385406928915198,
+        -0.9920009618340515
+      ],
+      "cal_seed": 501989317,
+      "test_seed": 1657275412
+    },
+    {
+      "id": "none_tip-1-stress",
+      "plant": "none_tip",
+      "nuisance": [
+        0.96,
+        1.05,
+        0.06,
+        0.042
+      ],
+      "before": 0.318,
+      "after": 0.318,
+      "noise": "stress",
+      "event_step": 43,
+      "start_offset": [
+        -0.9385406928915198,
+        -0.9920009618340515
+      ],
+      "cal_seed": 157833939,
+      "test_seed": 1648275067
+    },
+    {
+      "id": "none_tip-2-mild",
+      "plant": "none_tip",
+      "nuisance": [
+        0.96,
+        1.05,
+        0.06,
+        0.042
+      ],
+      "before": 0.318,
+      "after": 0.318,
+      "noise": "mild",
+      "event_step": 51,
+      "start_offset": [
+        0.6272252894235857,
+        -0.6737050820778253
+      ],
+      "cal_seed": 1726129844,
+      "test_seed": 696026996
+    },
+    {
+      "id": "none_tip-2-stress",
+      "plant": "none_tip",
+      "nuisance": [
+        0.96,
+        1.05,
+        0.06,
+        0.042
+      ],
+      "before": 0.318,
+      "after": 0.318,
+      "noise": "stress",
+      "event_step": 51,
+      "start_offset": [
+        0.6272252894235857,
+        -0.6737050820778253
+      ],
+      "cal_seed": 1074536722,
+      "test_seed": 1887027127
+    },
+    {
+      "id": "up_zero-0-mild",
+      "plant": "up_zero",
+      "nuisance": [
+        1.04,
+        0.97,
+        0.046,
+        0.054
+      ],
+      "before": 0.0,
+      "after": 0.333,
+      "noise": "mild",
+      "event_step": 35,
+      "start_offset": [
+        0.3863227824484021,
+        0.8319384919045258
+      ],
+      "cal_seed": 221341989,
+      "test_seed": 925820651
+    },
+    {
+      "id": "up_zero-0-stress",
+      "plant": "up_zero",
+      "nuisance": [
+        1.04,
+        0.97,
+        0.046,
+        0.054
+      ],
+      "before": 0.0,
+      "after": 0.333,
+      "noise": "stress",
+      "event_step": 35,
+      "start_offset": [
+        0.3863227824484021,
+        0.8319384919045258
+      ],
+      "cal_seed": 372243823,
+      "test_seed": 1710576351
+    },
+    {
+      "id": "up_zero-1-mild",
+      "plant": "up_zero",
+      "nuisance": [
+        1.04,
+        0.97,
+        0.046,
+        0.054
+      ],
+      "before": 0.0,
+      "after": 0.333,
+      "noise": "mild",
+      "event_step": 43,
+      "start_offset": [
+        0.9007235352024361,
+        -1.1678204409723294
+      ],
+      "cal_seed": 1077282000,
+      "test_seed": 205871156
+    },
+    {
+      "id": "up_zero-1-stress",
+      "plant": "up_zero",
+      "nuisance": [
+        1.04,
+        0.97,
+        0.046,
+        0.054
+      ],
+      "before": 0.0,
+      "after": 0.333,
+      "noise": "stress",
+      "event_step": 43,
+      "start_offset": [
+        0.9007235352024361,
+        -1.1678204409723294
+      ],
+      "cal_seed": 968956747,
+      "test_seed": 1982644587
+    },
+    {
+      "id": "up_zero-2-mild",
+      "plant": "up_zero",
+      "nuisance": [
+        1.04,
+        0.97,
+        0.046,
+        0.054
+      ],
+      "before": 0.0,
+      "after": 0.333,
+      "noise": "mild",
+      "event_step": 51,
+      "start_offset": [
+        0.8805104241826485,
+        -0.2054408330406159
+      ],
+      "cal_seed": 845437870,
+      "test_seed": 1729035646
+    },
+    {
+      "id": "up_zero-2-stress",
+      "plant": "up_zero",
+      "nuisance": [
+        1.04,
+        0.97,
+        0.046,
+        0.054
+      ],
+      "before": 0.0,
+      "after": 0.333,
+      "noise": "stress",
+      "event_step": 51,
+      "start_offset": [
+        0.8805104241826485,
+        -0.2054408330406159
+      ],
+      "cal_seed": 1282582220,
+      "test_seed": 456281040
+    },
+    {
+      "id": "up_tip-0-mild",
+      "plant": "up_tip",
+      "nuisance": [
+        0.92,
+        1.11,
+        0.056,
+        0.039
+      ],
+      "before": 0.16,
+      "after": 0.452,
+      "noise": "mild",
+      "event_step": 35,
+      "start_offset": [
+        0.03519568439285936,
+        -0.18429939979269383
+      ],
+      "cal_seed": 1613200485,
+      "test_seed": 1132363501
+    },
+    {
+      "id": "up_tip-0-stress",
+      "plant": "up_tip",
+      "nuisance": [
+        0.92,
+        1.11,
+        0.056,
+        0.039
+      ],
+      "before": 0.16,
+      "after": 0.452,
+      "noise": "stress",
+      "event_step": 35,
+      "start_offset": [
+        0.03519568439285936,
+        -0.18429939979269383
+      ],
+      "cal_seed": 1897466032,
+      "test_seed": 1857095477
+    },
+    {
+      "id": "up_tip-1-mild",
+      "plant": "up_tip",
+      "nuisance": [
+        0.92,
+        1.11,
+        0.056,
+        0.039
+      ],
+      "before": 0.16,
+      "after": 0.452,
+      "noise": "mild",
+      "event_step": 43,
+      "start_offset": [
+        0.40925544671935365,
+        0.14001362136421158
+      ],
+      "cal_seed": 504683080,
+      "test_seed": 565890819
+    },
+    {
+      "id": "up_tip-1-stress",
+      "plant": "up_tip",
+      "nuisance": [
+        0.92,
+        1.11,
+        0.056,
+        0.039
+      ],
+      "before": 0.16,
+      "after": 0.452,
+      "noise": "stress",
+      "event_step": 43,
+      "start_offset": [
+        0.40925544671935365,
+        0.14001362136421158
+      ],
+      "cal_seed": 585080640,
+      "test_seed": 1337401055
+    },
+    {
+      "id": "up_tip-2-mild",
+      "plant": "up_tip",
+      "nuisance": [
+        0.92,
+        1.11,
+        0.056,
+        0.039
+      ],
+      "before": 0.16,
+      "after": 0.452,
+      "noise": "mild",
+      "event_step": 51,
+      "start_offset": [
+        -0.8482301526053089,
+        1.093522783708812
+      ],
+      "cal_seed": 718002497,
+      "test_seed": 1855415922
+    },
+    {
+      "id": "up_tip-2-stress",
+      "plant": "up_tip",
+      "nuisance": [
+        0.92,
+        1.11,
+        0.056,
+        0.039
+      ],
+      "before": 0.16,
+      "after": 0.452,
+      "noise": "stress",
+      "event_step": 51,
+      "start_offset": [
+        -0.8482301526053089,
+        1.093522783708812
+      ],
+      "cal_seed": 422416119,
+      "test_seed": 119296260
+    },
+    {
+      "id": "down_tip-0-mild",
+      "plant": "down_tip",
+      "nuisance": [
+        1.08,
+        0.96,
+        0.039,
+        0.061
+      ],
+      "before": 0.477,
+      "after": 0.178,
+      "noise": "mild",
+      "event_step": 35,
+      "start_offset": [
+        0.567730860081713,
+        1.1880001858797182
+      ],
+      "cal_seed": 1022851265,
+      "test_seed": 1591317724
+    },
+    {
+      "id": "down_tip-0-stress",
+      "plant": "down_tip",
+      "nuisance": [
+        1.08,
+        0.96,
+        0.039,
+        0.061
+      ],
+      "before": 0.477,
+      "after": 0.178,
+      "noise": "stress",
+      "event_step": 35,
+      "start_offset": [
+        0.567730860081713,
+        1.1880001858797182
+      ],
+      "cal_seed": 550195868,
+      "test_seed": 201288146
+    },
+    {
+      "id": "down_tip-1-mild",
+      "plant": "down_tip",
+      "nuisance": [
+        1.08,
+        0.96,
+        0.039,
+        0.061
+      ],
+      "before": 0.477,
+      "after": 0.178,
+      "noise": "mild",
+      "event_step": 43,
+      "start_offset": [
+        0.48440173348436844,
+        0.22787855875167518
+      ],
+      "cal_seed": 1884927849,
+      "test_seed": 1097922381
+    },
+    {
+      "id": "down_tip-1-stress",
+      "plant": "down_tip",
+      "nuisance": [
+        1.08,
+        0.96,
+        0.039,
+        0.061
+      ],
+      "before": 0.477,
+      "after": 0.178,
+      "noise": "stress",
+      "event_step": 43,
+      "start_offset": [
+        0.48440173348436844,
+        0.22787855875167518
+      ],
+      "cal_seed": 740611645,
+      "test_seed": 319091602
+    },
+    {
+      "id": "down_tip-2-mild",
+      "plant": "down_tip",
+      "nuisance": [
+        1.08,
+        0.96,
+        0.039,
+        0.061
+      ],
+      "before": 0.477,
+      "after": 0.178,
+      "noise": "mild",
+      "event_step": 51,
+      "start_offset": [
+        0.5380384364248867,
+        0.5587670642285085
+      ],
+      "cal_seed": 652281937,
+      "test_seed": 515082395
+    },
+    {
+      "id": "down_tip-2-stress",
+      "plant": "down_tip",
+      "nuisance": [
+        1.08,
+        0.96,
+        0.039,
+        0.061
+      ],
+      "before": 0.477,
+      "after": 0.178,
+      "noise": "stress",
+      "event_step": 51,
+      "start_offset": [
+        0.5380384364248867,
+        0.5587670642285085
+      ],
+      "cal_seed": 801109555,
+      "test_seed": 899687738
+    },
+    {
+      "id": "down_zero-0-mild",
+      "plant": "down_zero",
+      "nuisance": [
+        1.03,
+        0.96,
+        0.058,
+        0.04
+      ],
+      "before": 0.327,
+      "after": 0.0,
+      "noise": "mild",
+      "event_step": 35,
+      "start_offset": [
+        0.9747205862559534,
+        0.24601448111320012
+      ],
+      "cal_seed": 1712597270,
+      "test_seed": 805795756
+    },
+    {
+      "id": "down_zero-0-stress",
+      "plant": "down_zero",
+      "nuisance": [
+        1.03,
+        0.96,
+        0.058,
+        0.04
+      ],
+      "before": 0.327,
+      "after": 0.0,
+      "noise": "stress",
+      "event_step": 35,
+      "start_offset": [
+        0.9747205862559534,
+        0.24601448111320012
+      ],
+      "cal_seed": 1166547388,
+      "test_seed": 403591565
+    },
+    {
+      "id": "down_zero-1-mild",
+      "plant": "down_zero",
+      "nuisance": [
+        1.03,
+        0.96,
+        0.058,
+        0.04
+      ],
+      "before": 0.327,
+      "after": 0.0,
+      "noise": "mild",
+      "event_step": 43,
+      "start_offset": [
+        -0.3783785898939269,
+        1.1005843584690995
+      ],
+      "cal_seed": 1806013339,
+      "test_seed": 1280785359
+    },
+    {
+      "id": "down_zero-1-stress",
+      "plant": "down_zero",
+      "nuisance": [
+        1.03,
+        0.96,
+        0.058,
+        0.04
+      ],
+      "before": 0.327,
+      "after": 0.0,
+      "noise": "stress",
+      "event_step": 43,
+      "start_offset": [
+        -0.3783785898939269,
+        1.1005843584690995
+      ],
+      "cal_seed": 1303863436,
+      "test_seed": 477306479
+    },
+    {
+      "id": "down_zero-2-mild",
+      "plant": "down_zero",
+      "nuisance": [
+        1.03,
+        0.96,
+        0.058,
+        0.04
+      ],
+      "before": 0.327,
+      "after": 0.0,
+      "noise": "mild",
+      "event_step": 51,
+      "start_offset": [
+        -0.20828542115011506,
+        1.0001339542004695
+      ],
+      "cal_seed": 730256462,
+      "test_seed": 781855823
+    },
+    {
+      "id": "down_zero-2-stress",
+      "plant": "down_zero",
+      "nuisance": [
+        1.03,
+        0.96,
+        0.058,
+        0.04
+      ],
+      "before": 0.327,
+      "after": 0.0,
+      "noise": "stress",
+      "event_step": 51,
+      "start_offset": [
+        -0.20828542115011506,
+        1.0001339542004695
+      ],
+      "cal_seed": 388010376,
+      "test_seed": 1591442846
+    }
+  ],
+  "shapes": [
+    {
+      "amp": [
+        [
+          -5.3,
+          4.2
+        ],
+        [
+          15.0,
+          -12.0
+        ],
+        [
+          1.7,
+          -1.3
+        ]
+      ],
+      "freq": [
+        1,
+        2,
+        3
+      ],
+      "hold": 1.1,
+      "duration": 2.9
+    },
+    {
+      "amp": [
+        [
+          8.4,
+          -5.7
+        ],
+        [
+          10.5,
+          -8.4
+        ],
+        [
+          -1.95,
+          1.24
+        ]
+      ],
+      "freq": [
+        1,
+        2,
+        3
+      ],
+      "hold": 1.2,
+      "duration": 2.8
+    }
+  ],
+  "anchor": [
+    -48.7,
+    62.4
+  ],
+  "arms": [
+    "Frozen",
+    "Full",
+    "Forget"
+  ],
+  "noise": {
+    "mild": [
+      0.0005,
+      0.0005,
+      0.005,
+      0.005
+    ],
+    "stress": [
+      0.002,
+      0.002,
+      0.025,
+      0.025
+    ]
+  },
+  "forgetting": 0.88
+}
