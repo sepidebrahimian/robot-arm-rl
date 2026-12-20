@@ -1,0 +1,100 @@
+{
+  "rollouts": 192,
+  "decisions": 38400,
+  "raw_scores_independently_recomputed": true,
+  "matched_warmup_perturbations": 6000,
+  "paired": {
+    "40101-clean": {
+      "paired": 12,
+      "zero_complete": 12,
+      "gravity_complete": 12,
+      "paired_scores": [
+        20.553943341192166,
+        39.23952776432581
+      ]
+    },
+    "40101-mild": {
+      "paired": 12,
+      "zero_complete": 12,
+      "gravity_complete": 12,
+      "paired_scores": [
+        20.53995445691956,
+        39.32077995713089
+      ]
+    },
+    "40202-clean": {
+      "paired": 12,
+      "zero_complete": 12,
+      "gravity_complete": 12,
+      "paired_scores": [
+        26.655108088162773,
+        11.399141310417349
+      ]
+    },
+    "40202-mild": {
+      "paired": 12,
+      "zero_complete": 12,
+      "gravity_complete": 12,
+      "paired_scores": [
+        26.652044480963728,
+        11.392122077669336
+      ]
+    },
+    "40303-clean": {
+      "paired": 12,
+      "zero_complete": 12,
+      "gravity_complete": 12,
+      "paired_scores": [
+        30.965051207313042,
+        14.817806452377758
+      ]
+    },
+    "40303-mild": {
+      "paired": 12,
+      "zero_complete": 12,
+      "gravity_complete": 12,
+      "paired_scores": [
+        30.964437664126496,
+        14.81622559037786
+      ]
+    }
+  },
+  "warmup": {
+    "40101": {
+      "zero": {
+        "completed": 0,
+        "failed": 105,
+        "selected_steps": 10000
+      },
+      "gravity": {
+        "completed": 2,
+        "failed": 23,
+        "selected_steps": 6000
+      }
+    },
+    "40202": {
+      "zero": {
+        "completed": 0,
+        "failed": 111,
+        "selected_steps": 10000
+      },
+      "gravity": {
+        "completed": 0,
+        "failed": 26,
+        "selected_steps": 10000
+      }
+    },
+    "40303": {
+      "zero": {
+        "completed": 0,
+        "failed": 101,
+        "selected_steps": 10000
+      },
+      "gravity": {
+        "completed": 2,
+        "failed": 22,
+        "selected_steps": 10000
+      }
+    }
+  }
+}
