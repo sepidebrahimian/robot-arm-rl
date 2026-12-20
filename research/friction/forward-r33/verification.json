@@ -1,0 +1,18 @@
+{
+  "trajectory_count": 216,
+  "complete": 216,
+  "action_equalities": 43200,
+  "offline_exact_history_publications": 43416,
+  "planned": 216,
+  "physical_plants": 18,
+  "first_update_seconds": {
+    "ms100": 0.1,
+    "ms200": 0.2
+  },
+  "primary_passes": 4,
+  "primary_required": 4,
+  "guard_passes": 59,
+  "guard_required": 60,
+  "eligible": false,
+  "meaning": "offline only; no closed-loop followup run"
+}
