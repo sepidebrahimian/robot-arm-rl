@@ -1,0 +1,17 @@
+{
+  "lock_sha256": "88f0314ca389f88d96dae3876c0abdc1bddebf9db1d93eca145574aba33468ed",
+  "branch_rollouts": 96,
+  "completed": {
+    "cal": 24,
+    "test": 86
+  },
+  "raw_commands": {
+    "cal": 4800,
+    "test": 18516
+  },
+  "independent_closed_loop_state_replay": true,
+  "independent_branch_command_replay": true,
+  "exact_receipt_alignment_verified": true,
+  "truth_only_for_offline_prediction_error": true,
+  "five_distinct_timestamps_and_four_sample_fallback_replayed": true
+}

@@ -1,0 +1,7 @@
+{
+  "R59_exact_native_reference_steps": 200,
+  "R59_exact_measured_CV_steps": 200,
+  "distinct_timestamp_fallback_fixtures": 4,
+  "exact_linear_rate_fixtures": 6,
+  "event_motion_conditions_checked": 24
+}
