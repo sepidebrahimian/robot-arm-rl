@@ -1,0 +1,107 @@
+{
+  "checkers": [
+    "Gymnasium",
+    "Stable-Baselines3"
+  ],
+  "warnings": [
+    "WARN: A Box observation space minimum value is -infinity. This is probably too low.",
+    "WARN: A Box observation space maximum value is infinity. This is probably too high."
+  ],
+  "manual": {
+    "obs_before": [
+      -0.2222222238779068,
+      0.32777777314186096,
+      0.05000000074505806,
+      -0.028750000521540642,
+      0.02777777798473835,
+      -0.02222222276031971,
+      0.014831135980784893,
+      -0.01812335103750229,
+      2.6369262268020667e-17,
+      -1.9776947114605806e-17
+    ],
+    "obs_after": [
+      -0.21970607340335846,
+      0.3264255225658417,
+      0.04875572770833969,
+      -0.024247322231531143,
+      0.028751710429787636,
+      -0.023487525060772896,
+      0.015799498185515404,
+      -0.021705200895667076,
+      -0.013526814989745617,
+      0.010145111009478569
+    ],
+    "t_before_s": 1.0,
+    "t_after_s": 1.02,
+    "substeps": 10,
+    "next_angles_deg": [
+      -39.547092765692256,
+      58.75659298458492
+    ],
+    "error_deg": [
+      5.175307947254819,
+      -4.227754370756843
+    ],
+    "velocity_error_rad_s": [
+      0.1579949727615224,
+      -0.21705201418154105
+    ],
+    "reward": 0.9426369009876753,
+    "reward_terms": {
+      "E": 0.055524568357357335,
+      "V": 0.009009248534772264,
+      "U": 0.125
+    },
+    "torque_nm": [
+      8.0,
+      2.4
+    ],
+    "terminated": false,
+    "truncated": false
+  },
+  "ends": {
+    "failure_on_decision_1": {
+      "terminated": true,
+      "truncated": false,
+      "time_s": 0.002,
+      "end_reason": "angle_limit",
+      "substeps": 1,
+      "reward": -10.0
+    },
+    "failure_on_decision_200": {
+      "terminated": true,
+      "truncated": false,
+      "time_s": 3.982,
+      "end_reason": "angle_limit",
+      "substeps": 1,
+      "reward": -10.0
+    }
+  },
+  "baseline_replays": [
+    {
+      "m2_kg": 1.0,
+      "rmse_deg": [
+        0.04324942298081364,
+        0.09551528851558481
+      ],
+      "effort_nm2_s": 288.72401543322167,
+      "time_s": 4.0,
+      "end_reason": "time_limit",
+      "decisions": 200,
+      "physics_steps": 2000
+    },
+    {
+      "m2_kg": 1.2,
+      "rmse_deg": [
+        1.2156406035514098,
+        2.6257945973475385
+      ],
+      "effort_nm2_s": 384.59090476434983,
+      "time_s": 4.0,
+      "end_reason": "time_limit",
+      "decisions": 200,
+      "physics_steps": 2000
+    }
+  ]
+}
