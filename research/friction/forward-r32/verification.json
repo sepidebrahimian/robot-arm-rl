@@ -1,0 +1,11 @@
+{
+  "rollouts": 216,
+  "completed": 216,
+  "steps": 43200,
+  "windows": 8640,
+  "planned": 216,
+  "physical_plants": 18,
+  "action_equality": "bitwise with original R23 and R30 path at each decision",
+  "offline_checks": "applied caps, timing, matched normalized sensing, nominal start, estimate update cadence, recompute tracking from true states",
+  "covariance": "scaled measured Gram verified exactly during rollout"
+}
