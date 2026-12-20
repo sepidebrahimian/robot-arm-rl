@@ -1,0 +1,9 @@
+{
+  "raw_rollouts": 288,
+  "raw_decisions": 57600,
+  "causal_votes_rebuilt": 2880,
+  "active_decisions": 9585,
+  "paired_noise_exact": true,
+  "all_metrics_verified": true,
+  "confirmation_run": false
+}

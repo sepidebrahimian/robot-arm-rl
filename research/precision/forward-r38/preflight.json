@@ -1,0 +1,6 @@
+{
+  "bit_exact_400": true,
+  "no_open_before_15_decisions": true,
+  "votes_40": true,
+  "preserves_friction": true
+}
