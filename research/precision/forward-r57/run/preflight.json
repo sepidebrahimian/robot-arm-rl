@@ -1,0 +1,6 @@
+{
+  "exact_r56_sym_episodes": 10,
+  "exact_r56_sym_steps": 2000,
+  "algebra_cases": 512,
+  "fresh_event_at_rest": 48
+}
