@@ -1,0 +1,18 @@
+{
+  "lock_sha256": "94e9680e7aedba29700467bb33ae8a69f58a9fc5ad946405d6fefb2997dc7264",
+  "branch_rollouts": 48,
+  "completed": {
+    "cal": 48,
+    "probe": 24,
+    "test": 48
+  },
+  "raw_commands": {
+    "cal": 9600,
+    "probe": 4800,
+    "test": 9600
+  },
+  "independent_closed_loop_state_replay": true,
+  "independent_branch_command_replay": true,
+  "fresh_estimator_and_only_two_mass_carryover_verified": true,
+  "probe_torque_and_condition_rebuilt": true
+}
