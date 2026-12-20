@@ -1,0 +1,90 @@
+[
+  {
+    "seed": 11,
+    "synthetic_mse_before": 0.20412181317806244,
+    "synthetic_mse_after": 2.192821557400748e-05,
+    "critic_updates": 3000,
+    "actor_updates": 2500,
+    "classical": {
+      "n": 15,
+      "completed": 15,
+      "pairs": 15,
+      "joint_RMSE": 0.8827594294914974,
+      "classic_paired": 0.8827594294914974,
+      "improvement_pct": 0.0
+    },
+    "imitation": {
+      "n": 15,
+      "completed": 15,
+      "pairs": 15,
+      "joint_RMSE": 0.3063365518478516,
+      "classic_paired": 0.8827594294914974,
+      "improvement_pct": 65.29784428082372
+    },
+    "refined_RL": {
+      "n": 15,
+      "completed": 15,
+      "pairs": 15,
+      "joint_RMSE": 1.5822908768835224,
+      "classic_paired": 0.8827594294914974,
+      "improvement_pct": -79.24372417012655
+    },
+    "cases_sha256": "9a753a5a9f68bf1e7d6185f846d929fd594a9442ae270afeca5dd3f83de6568c",
+    "strata_improvement_pct": {
+      "imitation": {
+        "B": 70.767,
+        "C": -63.263,
+        "D": 75.693
+      },
+      "refined_RL": {
+        "B": -34.616,
+        "C": -994.634,
+        "D": -9.219
+      }
+    }
+  },
+  {
+    "seed": 22,
+    "synthetic_mse_before": 0.19036439061164856,
+    "synthetic_mse_after": 3.006769657076802e-05,
+    "critic_updates": 3000,
+    "actor_updates": 2500,
+    "classical": {
+      "n": 15,
+      "completed": 15,
+      "pairs": 15,
+      "joint_RMSE": 0.8827594294914974,
+      "classic_paired": 0.8827594294914974,
+      "improvement_pct": 0.0
+    },
+    "imitation": {
+      "n": 15,
+      "completed": 15,
+      "pairs": 15,
+      "joint_RMSE": 0.47863402996693527,
+      "classic_paired": 0.8827594294914974,
+      "improvement_pct": 45.779788470495696
+    },
+    "refined_RL": {
+      "n": 15,
+      "completed": 15,
+      "pairs": 15,
+      "joint_RMSE": 0.8489555341454142,
+      "classic_paired": 0.8827594294914974,
+      "improvement_pct": 3.8293440111487165
+    },
+    "cases_sha256": "9a753a5a9f68bf1e7d6185f846d929fd594a9442ae270afeca5dd3f83de6568c",
+    "strata_improvement_pct": {
+      "imitation": {
+        "B": 44.574,
+        "C": -106.634,
+        "D": 63.497
+      },
+      "refined_RL": {
+        "B": 28.576,
+        "C": -696.906,
+        "D": 64.039
+      }
+    }
+  }
+]

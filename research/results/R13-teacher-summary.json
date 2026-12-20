@@ -1,0 +1,188 @@
+{
+  "aggregate": [
+    {
+      "method": "ct",
+      "model_seed": null,
+      "attempted": 15,
+      "completed": 15,
+      "failures": 0,
+      "joint_score_deg": 1.3830848848736788,
+      "effort_nm2_s": 339.27923723738087,
+      "near_limit_pct": 0.0
+    },
+    {
+      "method": "teacher_actor",
+      "model_seed": 11,
+      "attempted": 15,
+      "completed": 15,
+      "failures": 0,
+      "joint_score_deg": 1.4922432070271474,
+      "effort_nm2_s": 337.0514184463335,
+      "near_limit_pct": 0.0
+    },
+    {
+      "method": "warm_ddpg",
+      "model_seed": 11,
+      "attempted": 15,
+      "completed": 0,
+      "failures": 15,
+      "joint_score_deg": null,
+      "effort_nm2_s": null,
+      "near_limit_pct": null
+    },
+    {
+      "method": "cold_ddpg",
+      "model_seed": 11,
+      "attempted": 15,
+      "completed": 2,
+      "failures": 13,
+      "joint_score_deg": 47.697220315579656,
+      "effort_nm2_s": 110.47178598240842,
+      "near_limit_pct": 0.0
+    },
+    {
+      "method": "teacher_actor",
+      "model_seed": 22,
+      "attempted": 15,
+      "completed": 15,
+      "failures": 0,
+      "joint_score_deg": 1.5593623352277648,
+      "effort_nm2_s": 336.8519087021126,
+      "near_limit_pct": 0.0
+    },
+    {
+      "method": "warm_ddpg",
+      "model_seed": 22,
+      "attempted": 15,
+      "completed": 15,
+      "failures": 0,
+      "joint_score_deg": 28.830761523409933,
+      "effort_nm2_s": 225.40844663395893,
+      "near_limit_pct": 0.0
+    },
+    {
+      "method": "cold_ddpg",
+      "model_seed": 22,
+      "attempted": 15,
+      "completed": 15,
+      "failures": 0,
+      "joint_score_deg": 47.40430898184769,
+      "effort_nm2_s": 46.29226786272392,
+      "near_limit_pct": 0.0
+    }
+  ],
+  "matched_complete_delta": [
+    {
+      "method": "teacher_actor",
+      "ref": "ct",
+      "model_seed": 11,
+      "shared_complete": 15,
+      "delta_joint_score_deg": 0.1091583221534687
+    },
+    {
+      "method": "teacher_actor",
+      "ref": "ct",
+      "model_seed": 22,
+      "shared_complete": 15,
+      "delta_joint_score_deg": 0.1762774503540861
+    },
+    {
+      "method": "warm_ddpg",
+      "ref": "teacher_actor",
+      "model_seed": 11,
+      "shared_complete": 0,
+      "delta_joint_score_deg": null
+    },
+    {
+      "method": "warm_ddpg",
+      "ref": "teacher_actor",
+      "model_seed": 22,
+      "shared_complete": 15,
+      "delta_joint_score_deg": 27.27139918818217
+    },
+    {
+      "method": "warm_ddpg",
+      "ref": "cold_ddpg",
+      "model_seed": 11,
+      "shared_complete": 0,
+      "delta_joint_score_deg": null
+    },
+    {
+      "method": "warm_ddpg",
+      "ref": "cold_ddpg",
+      "model_seed": 22,
+      "shared_complete": 15,
+      "delta_joint_score_deg": -18.573547458437755
+    },
+    {
+      "method": "warm_ddpg",
+      "ref": "ct",
+      "model_seed": 11,
+      "shared_complete": 0,
+      "delta_joint_score_deg": null
+    },
+    {
+      "method": "warm_ddpg",
+      "ref": "ct",
+      "model_seed": 22,
+      "shared_complete": 15,
+      "delta_joint_score_deg": 27.447676638536255
+    }
+  ],
+  "scope": "exploratory fixed probe only; not independent held-out confirmation",
+  "torque_limits_Nm": [
+    20,
+    8
+  ],
+  "online_DDPG_decisions_each": 4000,
+  "replay_warmup_each": 600,
+  "model_seeds": [
+    11,
+    22
+  ],
+  "wall_seconds": 157.773276142,
+  "config_sha256": "56b1f9693a0bbd24c47f0234cd0f79931a19f02e796667c1d42e71e2777729b9",
+  "probe_seed": 202601,
+  "raw_worker_evidence": [
+    {
+      "method": "warm_ddpg",
+      "seed": 11,
+      "action_source": "only direct actor with exploration noise during training",
+      "actual_gradient_updates": 3400,
+      "actor_max_abs_weight_change": 0.3006468117237091,
+      "critic_max_abs_weight_change": 0.3406310975551605,
+      "normalized_teacher_action_mse_before": 0.2304832488298416,
+      "normalized_teacher_action_mse_after": 0.00025633530458435416,
+      "teacher_samples": 12000,
+      "teacher_label_epochs": 30
+    },
+    {
+      "method": "cold_ddpg",
+      "seed": 11,
+      "action_source": "only direct actor with exploration noise during training",
+      "actual_gradient_updates": 3400,
+      "actor_max_abs_weight_change": 0.29974621534347534,
+      "critic_max_abs_weight_change": 0.315914511680603
+    },
+    {
+      "method": "warm_ddpg",
+      "seed": 22,
+      "action_source": "only direct actor with exploration noise during training",
+      "actual_gradient_updates": 3400,
+      "actor_max_abs_weight_change": 0.32029443979263306,
+      "critic_max_abs_weight_change": 0.31855684518814087,
+      "normalized_teacher_action_mse_before": 0.24246123433113098,
+      "normalized_teacher_action_mse_after": 0.0003011775261256844,
+      "teacher_samples": 12000,
+      "teacher_label_epochs": 30
+    },
+    {
+      "method": "cold_ddpg",
+      "seed": 22,
+      "action_source": "only direct actor with exploration noise during training",
+      "actual_gradient_updates": 3400,
+      "actor_max_abs_weight_change": 0.3217346668243408,
+      "critic_max_abs_weight_change": 0.3265734314918518
+    }
+  ]
+}
