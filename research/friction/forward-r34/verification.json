@@ -1,0 +1,31 @@
+{
+  "trajectory_count": 216,
+  "complete": 216,
+  "action_equalities": 43200,
+  "exact_publications": 43416,
+  "probe_count": 4104,
+  "exact_friction_component_identities": 4104,
+  "gates": {
+    "mass": {
+      "passed": 4,
+      "required": 4,
+      "observed": 4
+    },
+    "parameter_guard": {
+      "passed": 60,
+      "required": 60,
+      "observed": 60
+    },
+    "primary_probe": {
+      "passed": 0,
+      "required": 2,
+      "observed": 2
+    },
+    "probe_guard": {
+      "passed": 52,
+      "required": 52,
+      "observed": 52
+    }
+  },
+  "eligible": false
+}
