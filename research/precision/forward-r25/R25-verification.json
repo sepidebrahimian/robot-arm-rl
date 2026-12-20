@@ -1,0 +1,51 @@
+{
+  "rollouts": 192,
+  "completed": 175,
+  "paired_actor_initialization_verified": true,
+  "raw_trace_metrics_verified": true,
+  "failure_reasons": {
+    "classic": {},
+    "adaptive": {},
+    "101-ddpg": {
+      "speed_limit": 17
+    },
+    "101-td3": {},
+    "202-ddpg": {},
+    "202-td3": {},
+    "303-ddpg": {},
+    "303-td3": {}
+  },
+  "interrupted_arm_5000_tensors_and_tune_exact": true,
+  "frozen_checkpoint_hashes": {
+    "101-ddpg": {
+      "selected_step": 10000,
+      "selection_eligible": true,
+      "sha256": "7f382e2b390e2d78a63cc206c3c9d436d1ff6b8fa5f2ef7182b206e28a9eced1"
+    },
+    "101-td3": {
+      "selected_step": 10000,
+      "selection_eligible": true,
+      "sha256": "0a02e5dc18eec1c14a0f0c787b0cb4ee43f65f1aa072add4b1cf2aa354329a4a"
+    },
+    "202-ddpg": {
+      "selected_step": 10000,
+      "selection_eligible": true,
+      "sha256": "c160a86b1e674d280a739235219b9c2d93765d4226d6d0d924a504521e41e37b"
+    },
+    "202-td3": {
+      "selected_step": 10000,
+      "selection_eligible": true,
+      "sha256": "9e4b66951f9e230b1805a83f20ede04d9b3b34ee6d39fdf0dda8a6e0af2c19b7"
+    },
+    "303-ddpg": {
+      "selected_step": 10000,
+      "selection_eligible": true,
+      "sha256": "52edd04c12335b73a1354471b33ecd17403a638018658b953d756cdfdb6b196d"
+    },
+    "303-td3": {
+      "selected_step": 5000,
+      "selection_eligible": true,
+      "sha256": "52a4aa50f6ab92fd25c390ed119392bcd401789a74dad0e750de9c583aab7cdd"
+    }
+  }
+}
