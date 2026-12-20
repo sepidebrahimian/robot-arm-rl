@@ -1,0 +1,7 @@
+method,episodes,completed,angle_limit,speed_limit,failed,finished_steps,unfinished_steps
+45101-zero,572,64,10,498,508,19859,141
+45101-payload,506,65,11,430,441,19841,159
+45202-zero,574,45,42,487,529,19906,94
+45202-payload,552,28,61,463,524,19897,103
+45303-zero,581,62,33,486,519,19882,118
+45303-payload,512,53,30,429,459,19849,151
