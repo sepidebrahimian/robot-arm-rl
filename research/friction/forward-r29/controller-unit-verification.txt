@@ -1,0 +1,1 @@
+512 exact decomposition comparisons; 128 zero-friction-delta comparisons; clipping verified.

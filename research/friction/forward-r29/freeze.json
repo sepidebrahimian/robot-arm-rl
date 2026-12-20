@@ -1,0 +1,20 @@
+{
+  "validation-cases.csv": "83b9c35e1da6af993c9dd7b61008ba1e80ea93bffe8e6a8ee960a508d41b4e0b",
+  "confirmation-cases.csv": "9bcf4057f8cb6733bbe6952b92b336b30a22939d490b6276ae5d600e61ffa2de",
+  "R29_PROTOCOL.md": "d48cf1354df4d6b943976ae2a502658a894bf3579e3464f9d32c521161abf8b4",
+  "r29.py": "988ec231f37522dde3f1b521bbf0f269245c3d53d9f0230e2c55e7b113ee8afc",
+  "config": "56b1f9693a0bbd24c47f0234cd0f79931a19f02e796667c1d42e71e2777729b9",
+  "historical_case_sha256": {
+    "r23-recovery/R21-frozen-cases.csv": "e6a2863e40c921c59a273d123e5668bae9c030d4e01408301ec95e276f3d80f0",
+    "r23-recovery/R22-frozen-cases.csv": "fdc67f0ff3d36ec3b6c1159d24792ec062f1e20830cff86c8177bd2f19458280",
+    "forward-r23/validation-cases.csv": "5f372e646850f007c092c2041db0f2e53e22cf83093664a96ed0ddfb0802f604",
+    "forward-r23/confirmation-cases.csv": "4f855e25d4f4dd9c9d2794afb2164515f9e19c673facbcede98c4a9a6e1d58ef",
+    "forward-r26/validation-cases.csv": "44438be983e03bce7b804951097454299a9566513455496663f21dfe6480aee8",
+    "forward-r26/confirmation-cases.csv": "c27ad9f9d1790186add0fac809056c8eeaee0bd4dafffd5644f132e006c82a4d",
+    "r25/run/tune.csv": "4dece9ee3280c199acf51c7cbf9c0528b98dde1d236c7f56fbb908ad6afcf31f",
+    "r25/run/screen.csv": "7a3f6088d0b5b2a05cea342aea74c5e0369a30b57e08cc8fedfe5859cef758f5",
+    "r28/run/tune.csv": "fdedd0ec6e02bbda50094052a979d7b0620c6497d030e2822e3204b16d56fefa",
+    "r28/run/screen.csv": "16e50418035baf0b2ed401e8bd103fbcfd6cad1eab8281509ba9e51c6b1d6076"
+  },
+  "r23.py": "ece9109fc425863970e2e7ecf33f70edac4118b64fb780186320da3cf0012c1b"
+}
