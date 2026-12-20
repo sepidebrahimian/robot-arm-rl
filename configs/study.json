@@ -5,5 +5,6 @@
     "decision_period_s": 0.02,
     "episode_duration_s": 4.0
   },
+  "geometry": {"link_lengths_m": [0.5, 0.5]},
   "method_ids": ["ct", "ddpg_nominal", "ddpg_randomized"]
 }
