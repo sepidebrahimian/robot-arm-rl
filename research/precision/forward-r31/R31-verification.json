@@ -1,0 +1,31 @@
+{
+  "traces": {
+    "nominal": [
+      48,
+      9600
+    ],
+    "zero": [
+      48,
+      9600
+    ],
+    "31101": [
+      48,
+      9600
+    ],
+    "31202": [
+      48,
+      9600
+    ],
+    "31303": [
+      48,
+      9600
+    ]
+  },
+  "episodes": 240,
+  "transitions": 48000,
+  "exact_keys": true,
+  "command_cap_verification": true,
+  "error_and_effort_recomputed": true,
+  "reward_recomputed": true,
+  "angle_noise_reconstructed": true
+}
