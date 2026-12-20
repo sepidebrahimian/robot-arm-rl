@@ -1,0 +1,273 @@
+{
+  "rollouts": 792,
+  "completions": 792,
+  "trace_samples": 158400,
+  "results": {
+    "primary-clean-ALL": {
+      "classic": 0.9702329685133545,
+      "adaptive": 0.241884050487304,
+      "frozen": 0.655842729578386,
+      "synthetic": 0.811766102966585,
+      "visited": 0.7225383464085714
+    },
+    "primary-clean-C": {
+      "classic": 0.2259097846022442,
+      "adaptive": 0.22313591636004854,
+      "frozen": 0.5012477942446848,
+      "synthetic": 0.6002904968462544,
+      "visited": 0.4693112587135048
+    },
+    "primary-mild-ALL": {
+      "classic": 0.9709612892487022,
+      "adaptive": 0.24292358260136335,
+      "frozen": 0.682093772982247,
+      "synthetic": 0.8143273368154499,
+      "visited": 0.7333395676427737
+    },
+    "primary-mild-C": {
+      "classic": 0.22767760061806158,
+      "adaptive": 0.21965884732496532,
+      "frozen": 0.541268127009844,
+      "synthetic": 0.6100616304130558,
+      "visited": 0.4987628566029701
+    },
+    "transfer-clean-ALL": {
+      "classic": 1.04069043867123,
+      "adaptive": 0.24026405368603887,
+      "frozen": 0.9082574160786695,
+      "synthetic": 0.7502465177347025,
+      "visited": 0.737793109631118
+    },
+    "transfer-clean-C": {
+      "classic": 0.23859170291583137,
+      "adaptive": 0.22488649354996193,
+      "frozen": 0.7218985889592964,
+      "synthetic": 0.5176491099471218,
+      "visited": 0.501645348782889
+    },
+    "transfer-mild-ALL": {
+      "classic": 1.039099634308068,
+      "adaptive": 0.2427794810654986,
+      "frozen": 0.9102151372271131,
+      "synthetic": 0.7563483573750746,
+      "visited": 0.7361328473680272
+    },
+    "transfer-mild-C": {
+      "classic": 0.23927131886422973,
+      "adaptive": 0.22435630604970674,
+      "frozen": 0.7384181117350298,
+      "synthetic": 0.5169138494986582,
+      "visited": 0.4943192273478843
+    },
+    "excite-clean-ALL": {
+      "classic": 0.8563198298688945,
+      "adaptive": 0.23314263875404015,
+      "frozen": 0.8334497409543916,
+      "synthetic": 0.7744984939468648,
+      "visited": 0.7461248320031689
+    },
+    "excite-clean-C": {
+      "classic": 0.2167797014678026,
+      "adaptive": 0.21437804646581085,
+      "frozen": 0.6471861319732565,
+      "synthetic": 0.6377073914931745,
+      "visited": 0.6192786661443109
+    },
+    "excite-mild-ALL": {
+      "classic": 0.8555530012630328,
+      "adaptive": 0.2344636866734949,
+      "frozen": 0.8414288625603569,
+      "synthetic": 0.7761573240017822,
+      "visited": 0.7508657084431546
+    },
+    "excite-mild-C": {
+      "classic": 0.21700552714727078,
+      "adaptive": 0.2141387095849635,
+      "frozen": 0.6511222600111205,
+      "synthetic": 0.6363707722219766,
+      "visited": 0.6180542131372354
+    }
+  },
+  "wins": {
+    "ALL-frozen": [
+      7,
+      18
+    ],
+    "ALL-synthetic": [
+      14,
+      18
+    ],
+    "ALL-classic": [
+      18,
+      18
+    ],
+    "ALL-adaptive": [
+      0,
+      18
+    ],
+    "C-frozen": [
+      10,
+      18
+    ],
+    "C-synthetic": [
+      14,
+      18
+    ],
+    "C-classic": [
+      0,
+      18
+    ],
+    "C-adaptive": [
+      0,
+      18
+    ]
+  },
+  "gates": [
+    {
+      "path": "primary",
+      "noise": "clean",
+      "seed": 61,
+      "rmse_no_regression": false,
+      "effort_max_5pct": true,
+      "B_and_D_no_regression": false
+    },
+    {
+      "path": "primary",
+      "noise": "clean",
+      "seed": 62,
+      "rmse_no_regression": false,
+      "effort_max_5pct": true,
+      "B_and_D_no_regression": false
+    },
+    {
+      "path": "primary",
+      "noise": "clean",
+      "seed": 63,
+      "rmse_no_regression": false,
+      "effort_max_5pct": true,
+      "B_and_D_no_regression": false
+    },
+    {
+      "path": "primary",
+      "noise": "mild",
+      "seed": 61,
+      "rmse_no_regression": false,
+      "effort_max_5pct": true,
+      "B_and_D_no_regression": false
+    },
+    {
+      "path": "primary",
+      "noise": "mild",
+      "seed": 62,
+      "rmse_no_regression": false,
+      "effort_max_5pct": true,
+      "B_and_D_no_regression": false
+    },
+    {
+      "path": "primary",
+      "noise": "mild",
+      "seed": 63,
+      "rmse_no_regression": false,
+      "effort_max_5pct": true,
+      "B_and_D_no_regression": false
+    },
+    {
+      "path": "transfer",
+      "noise": "clean",
+      "seed": 61,
+      "rmse_no_regression": false,
+      "effort_max_5pct": true,
+      "B_and_D_no_regression": false
+    },
+    {
+      "path": "transfer",
+      "noise": "clean",
+      "seed": 62,
+      "rmse_no_regression": false,
+      "effort_max_5pct": true,
+      "B_and_D_no_regression": false
+    },
+    {
+      "path": "transfer",
+      "noise": "clean",
+      "seed": 63,
+      "rmse_no_regression": false,
+      "effort_max_5pct": true,
+      "B_and_D_no_regression": false
+    },
+    {
+      "path": "transfer",
+      "noise": "mild",
+      "seed": 61,
+      "rmse_no_regression": false,
+      "effort_max_5pct": true,
+      "B_and_D_no_regression": false
+    },
+    {
+      "path": "transfer",
+      "noise": "mild",
+      "seed": 62,
+      "rmse_no_regression": false,
+      "effort_max_5pct": true,
+      "B_and_D_no_regression": false
+    },
+    {
+      "path": "transfer",
+      "noise": "mild",
+      "seed": 63,
+      "rmse_no_regression": false,
+      "effort_max_5pct": true,
+      "B_and_D_no_regression": false
+    },
+    {
+      "path": "excite",
+      "noise": "clean",
+      "seed": 61,
+      "rmse_no_regression": false,
+      "effort_max_5pct": true,
+      "B_and_D_no_regression": false
+    },
+    {
+      "path": "excite",
+      "noise": "clean",
+      "seed": 62,
+      "rmse_no_regression": false,
+      "effort_max_5pct": true,
+      "B_and_D_no_regression": false
+    },
+    {
+      "path": "excite",
+      "noise": "clean",
+      "seed": 63,
+      "rmse_no_regression": false,
+      "effort_max_5pct": true,
+      "B_and_D_no_regression": false
+    },
+    {
+      "path": "excite",
+      "noise": "mild",
+      "seed": 61,
+      "rmse_no_regression": false,
+      "effort_max_5pct": true,
+      "B_and_D_no_regression": false
+    },
+    {
+      "path": "excite",
+      "noise": "mild",
+      "seed": 62,
+      "rmse_no_regression": false,
+      "effort_max_5pct": true,
+      "B_and_D_no_regression": false
+    },
+    {
+      "path": "excite",
+      "noise": "mild",
+      "seed": 63,
+      "rmse_no_regression": false,
+      "effort_max_5pct": true,
+      "B_and_D_no_regression": false
+    }
+  ],
+  "C_claim_gate": false,
+  "broad_claim_gate": false
+}
