@@ -1,0 +1,9 @@
+AUDIT cal 24
+AUDIT cal 48
+AUDIT cal 72
+AUDIT cal 96
+AUDIT test 24
+AUDIT test 48
+AUDIT test 72
+AUDIT test 96
+VERIFIED 192 passive unchanged-controller runs, 7680 causal knots, 38400 native decisions, 1904 physical substep cross-check points, threshold selection and all sealed outcomes
