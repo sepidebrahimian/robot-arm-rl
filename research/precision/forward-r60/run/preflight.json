@@ -1,0 +1,9 @@
+{
+  "exact_trace_steps": {
+    "guard": 600,
+    "stale": 600,
+    "native_cv": 400
+  },
+  "motion_cases_checked": 48,
+  "zero_age_CV_equals_identity": true
+}

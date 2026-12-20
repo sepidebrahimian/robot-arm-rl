@@ -1,0 +1,338 @@
+{
+  "r60-rest-dnN-0-mild": {
+    "fit": [
+      1.0135619767928428,
+      1.0467423827282034
+    ],
+    "complete": true
+  },
+  "r60-rest-dnN-0-stress": {
+    "fit": [
+      0.9562730727129458,
+      1.1049586749984601
+    ],
+    "complete": true
+  },
+  "r60-rest-dnN-1-mild": {
+    "fit": [
+      1.0006744779112942,
+      1.0413765684125753
+    ],
+    "complete": true
+  },
+  "r60-rest-dnN-1-stress": {
+    "fit": [
+      0.8688280047756063,
+      1.1907075754242864
+    ],
+    "complete": true
+  },
+  "r60-rest-dnW-0-mild": {
+    "fit": [
+      1.0596784969247746,
+      1.1574403799868525
+    ],
+    "complete": true
+  },
+  "r60-rest-dnW-0-stress": {
+    "fit": [
+      0.9430963894164796,
+      1.1725421073447433
+    ],
+    "complete": true
+  },
+  "r60-rest-dnW-1-mild": {
+    "fit": [
+      0.9421891428269832,
+      1.1732853674887431
+    ],
+    "complete": true
+  },
+  "r60-rest-dnW-1-stress": {
+    "fit": [
+      0.7257394072307295,
+      1.3606473260510643
+    ],
+    "complete": true
+  },
+  "r60-rest-sham0-0-mild": {
+    "fit": [
+      0.9580902308668433,
+      0.8942467679383578
+    ],
+    "complete": true
+  },
+  "r60-rest-sham0-0-stress": {
+    "fit": [
+      0.924842774019323,
+      1.0630181846981175
+    ],
+    "complete": true
+  },
+  "r60-rest-sham0-1-mild": {
+    "fit": [
+      1.111941893030447,
+      0.9490185648604814
+    ],
+    "complete": true
+  },
+  "r60-rest-sham0-1-stress": {
+    "fit": [
+      1.1385643829787953,
+      1.0590539505560013
+    ],
+    "complete": true
+  },
+  "r60-rest-shamL-0-mild": {
+    "fit": [
+      0.9309858017094756,
+      0.9553091518810956
+    ],
+    "complete": true
+  },
+  "r60-rest-shamL-0-stress": {
+    "fit": [
+      0.9598930327203873,
+      1.1492960873360298
+    ],
+    "complete": true
+  },
+  "r60-rest-shamL-1-mild": {
+    "fit": [
+      0.9240726268976677,
+      1.0380219845473835
+    ],
+    "complete": true
+  },
+  "r60-rest-shamL-1-stress": {
+    "fit": [
+      0.8106414622700459,
+      1.3031294407421812
+    ],
+    "complete": true
+  },
+  "r60-rest-upN-0-mild": {
+    "fit": [
+      1.080166736017605,
+      1.1021361183879799
+    ],
+    "complete": true
+  },
+  "r60-rest-upN-0-stress": {
+    "fit": [
+      0.9085666339798812,
+      1.0178107617043124
+    ],
+    "complete": true
+  },
+  "r60-rest-upN-1-mild": {
+    "fit": [
+      1.0287235829455421,
+      1.0215274071704155
+    ],
+    "complete": true
+  },
+  "r60-rest-upN-1-stress": {
+    "fit": [
+      0.8339055500111234,
+      1.0045919068822184
+    ],
+    "complete": true
+  },
+  "r60-rest-upW-0-mild": {
+    "fit": [
+      0.9394589345374668,
+      0.9424354604533132
+    ],
+    "complete": true
+  },
+  "r60-rest-upW-0-stress": {
+    "fit": [
+      0.9479551748729419,
+      0.8703818216944779
+    ],
+    "complete": true
+  },
+  "r60-rest-upW-1-mild": {
+    "fit": [
+      0.9675156817531945,
+      1.0517227209934192
+    ],
+    "complete": true
+  },
+  "r60-rest-upW-1-stress": {
+    "fit": [
+      0.9545217393641146,
+      1.1886843916681997
+    ],
+    "complete": true
+  },
+  "r60-moving-dnN-0-mild": {
+    "fit": [
+      1.0135619767928428,
+      1.0467423827282034
+    ],
+    "complete": true
+  },
+  "r60-moving-dnN-0-stress": {
+    "fit": [
+      0.9562730727129458,
+      1.1049586749984601
+    ],
+    "complete": true
+  },
+  "r60-moving-dnN-1-mild": {
+    "fit": [
+      1.0006744779112942,
+      1.0413765684125753
+    ],
+    "complete": true
+  },
+  "r60-moving-dnN-1-stress": {
+    "fit": [
+      0.8688280047756063,
+      1.1907075754242864
+    ],
+    "complete": true
+  },
+  "r60-moving-dnW-0-mild": {
+    "fit": [
+      1.0596784969247746,
+      1.1574403799868525
+    ],
+    "complete": true
+  },
+  "r60-moving-dnW-0-stress": {
+    "fit": [
+      0.9430963894164796,
+      1.1725421073447433
+    ],
+    "complete": true
+  },
+  "r60-moving-dnW-1-mild": {
+    "fit": [
+      0.9421891428269832,
+      1.1732853674887431
+    ],
+    "complete": true
+  },
+  "r60-moving-dnW-1-stress": {
+    "fit": [
+      0.7257394072307295,
+      1.3606473260510643
+    ],
+    "complete": true
+  },
+  "r60-moving-sham0-0-mild": {
+    "fit": [
+      0.9580902308668433,
+      0.8942467679383578
+    ],
+    "complete": true
+  },
+  "r60-moving-sham0-0-stress": {
+    "fit": [
+      0.924842774019323,
+      1.0630181846981175
+    ],
+    "complete": true
+  },
+  "r60-moving-sham0-1-mild": {
+    "fit": [
+      1.111941893030447,
+      0.9490185648604814
+    ],
+    "complete": true
+  },
+  "r60-moving-sham0-1-stress": {
+    "fit": [
+      1.1385643829787953,
+      1.0590539505560013
+    ],
+    "complete": true
+  },
+  "r60-moving-shamL-0-mild": {
+    "fit": [
+      0.9309858017094756,
+      0.9553091518810956
+    ],
+    "complete": true
+  },
+  "r60-moving-shamL-0-stress": {
+    "fit": [
+      0.9598930327203873,
+      1.1492960873360298
+    ],
+    "complete": true
+  },
+  "r60-moving-shamL-1-mild": {
+    "fit": [
+      0.9240726268976677,
+      1.0380219845473835
+    ],
+    "complete": true
+  },
+  "r60-moving-shamL-1-stress": {
+    "fit": [
+      0.8106414622700459,
+      1.3031294407421812
+    ],
+    "complete": true
+  },
+  "r60-moving-upN-0-mild": {
+    "fit": [
+      1.080166736017605,
+      1.1021361183879799
+    ],
+    "complete": true
+  },
+  "r60-moving-upN-0-stress": {
+    "fit": [
+      0.9085666339798812,
+      1.0178107617043124
+    ],
+    "complete": true
+  },
+  "r60-moving-upN-1-mild": {
+    "fit": [
+      1.0287235829455421,
+      1.0215274071704155
+    ],
+    "complete": true
+  },
+  "r60-moving-upN-1-stress": {
+    "fit": [
+      0.8339055500111234,
+      1.0045919068822184
+    ],
+    "complete": true
+  },
+  "r60-moving-upW-0-mild": {
+    "fit": [
+      0.9394589345374668,
+      0.9424354604533132
+    ],
+    "complete": true
+  },
+  "r60-moving-upW-0-stress": {
+    "fit": [
+      0.9479551748729419,
+      0.8703818216944779
+    ],
+    "complete": true
+  },
+  "r60-moving-upW-1-mild": {
+    "fit": [
+      0.9675156817531945,
+      1.0517227209934192
+    ],
+    "complete": true
+  },
+  "r60-moving-upW-1-stress": {
+    "fit": [
+      0.9545217393641146,
+      1.1886843916681997
+    ],
+    "complete": true
+  }
+}
