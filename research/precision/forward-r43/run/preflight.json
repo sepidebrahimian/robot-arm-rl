@@ -1,0 +1,11 @@
+{
+  "bit_exact_decisions": 400,
+  "original_caps": [
+    20.0,
+    8.0
+  ],
+  "hypothetical_caps": [
+    30.0,
+    12.0
+  ]
+}

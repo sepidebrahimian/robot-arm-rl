@@ -1,0 +1,12 @@
+{
+  "full_cap_pairs": 64,
+  "max_cap_change_angle_error_rad_and_torque_Nm": [
+    5.551115123125783e-16,
+    1.7763568394002505e-14
+  ],
+  "rollouts": 224,
+  "steps": 44639,
+  "true_arms": 64,
+  "original_fixture_bit_exact": 400,
+  "independent_gate_and_metrics": true
+}
