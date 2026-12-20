@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "timing": {
+    "physics_step_s": 0.002,
+    "decision_period_s": 0.02,
+    "episode_duration_s": 4.0
+  },
+  "method_ids": ["ct", "ddpg_nominal", "ddpg_randomized"]
+}
