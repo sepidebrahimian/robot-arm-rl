@@ -1,0 +1,19 @@
+{
+  "normed_parameter_rmse": {
+    "random_median": 1.575370775677479,
+    "optimized_median": 1.5554852108988548,
+    "paired_reduction_median_pct": 0.0
+  },
+  "holdout_torque_rmse_nm": {
+    "random_median": 0.01744887395872236,
+    "optimized_median": 0.01672198409204815,
+    "paired_reduction_median_pct": 0.0
+  },
+  "negative_estimate_counts": {
+    "random": 385,
+    "optimized": 364
+  },
+  "fits": 1440,
+  "mass_mismatch": 0.02,
+  "noise_sd_nm": 0.02
+}

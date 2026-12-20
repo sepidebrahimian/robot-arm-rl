@@ -1,0 +1,64 @@
+{
+  "pairs": 30,
+  "paired_condition_median_reduction_pct": 0.0,
+  "condition_count_improved": 5,
+  "condition_median": {
+    "random": 4.140425936619576,
+    "optimized": 4.078407429981484
+  },
+  "sigma_min_median": {
+    "random": 2.669111080884946,
+    "optimized": 2.6812750222543826
+  },
+  "peak_torque_nm": [
+    11.438326875012544,
+    3.5428270715464407
+  ],
+  "oracle_roundoff_max_nm": 8.881784197001252e-16,
+  "protocol_sha256": "66f319b75c1d96b068a5f5f8b2d43469ea4b9b0c9eeccf27cdcf673b1c4aebd8",
+  "frozen_dynamics_sha256": "a62f9d3e76e84995a8b817b070ef8d47d8a668bb29c6d9513b371611f7f2322c",
+  "recovery": {
+    "0.0": {
+      "parameter_rmse_norm": {
+        "random_median_pair_mean": 2.822342280151918e-15,
+        "optimized_median_pair_mean": 2.869940993001379e-15,
+        "median_paired_reduction_pct": null,
+        "pairs_improved": 2
+      },
+      "holdout_torque_rmse_nm": {
+        "random_median_pair_mean": 4.7783329721035045e-17,
+        "optimized_median_pair_mean": 4.6967684065629584e-17,
+        "median_paired_reduction_pct": null,
+        "pairs_improved": 3
+      }
+    },
+    "0.02": {
+      "parameter_rmse_norm": {
+        "random_median_pair_mean": 0.1422053785786791,
+        "optimized_median_pair_mean": 0.14019125446404712,
+        "median_paired_reduction_pct": 0.0,
+        "pairs_improved": 3
+      },
+      "holdout_torque_rmse_nm": {
+        "random_median_pair_mean": 0.0019133621728908972,
+        "optimized_median_pair_mean": 0.0019030420439708194,
+        "median_paired_reduction_pct": 0.0,
+        "pairs_improved": 1
+      }
+    },
+    "0.06": {
+      "parameter_rmse_norm": {
+        "random_median_pair_mean": 0.42661613573603685,
+        "optimized_median_pair_mean": 0.4205737633921406,
+        "median_paired_reduction_pct": 0.0,
+        "pairs_improved": 3
+      },
+      "holdout_torque_rmse_nm": {
+        "random_median_pair_mean": 0.005740086518672694,
+        "optimized_median_pair_mean": 0.005709126131912443,
+        "median_paired_reduction_pct": 0.0,
+        "pairs_improved": 1
+      }
+    }
+  }
+}
