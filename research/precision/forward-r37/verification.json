@@ -1,0 +1,9 @@
+{
+  "fixture_bit_exact_decisions": 800,
+  "raw_rollouts": 360,
+  "raw_decisions": 72000,
+  "noise_tapes_exact": true,
+  "all_causal_estimates_verified": true,
+  "score_effort_summaries_independently_recomputed": true,
+  "primary_gate_independently_recomputed": true
+}
