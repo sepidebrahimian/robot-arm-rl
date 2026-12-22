@@ -1,0 +1,7 @@
+# Restore original experiment inputs and data only outside the checkout.
+__pycache__/
+run/
+raw/
+*.zip
+*.npz
+*.npy
