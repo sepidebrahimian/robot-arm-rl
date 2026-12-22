@@ -1,0 +1,17 @@
+# Keep owner-local evidence outside the checkout.
+__pycache__/
+run/
+raw/
+raw-routes/
+*.zip
+*.npy
+*.npz
+bank95.py
+R95-durable-archive-manifest.json
+checkpoints/
+validation/
+*.pkl
+*.pt
+dev/
+metrics/
+archived-evidence/
