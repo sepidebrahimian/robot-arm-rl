@@ -148,7 +148,7 @@ S11. Do not mix checkpoints with the original frozen selections.
 - [Compact simulation defense reference](reports/defense-fa.md)
 - [Stage reports S00–S11](reports/stages)
 
-## Research branch: R74–R93
+## Research branch: R74–R94
 
 See the [source index and verified replay setup](research/precision/replay-r74-r85/README.md)
 for the separate research experiments. This directory is not the final-suite
@@ -162,3 +162,4 @@ for the separate research experiments. This directory is not the final-suite
 - [R91 causal velocity estimators and exact replay inputs](research/precision/forward-r91/README.md)
 - [R92 endpoint-error attribution and exact replay inputs](research/precision/forward-r92/README.md)
 - [R93 graded forgetting, matched-dose control and exact replay inputs](research/precision/forward-r93/README.md)
+- [R94 bounded DDPG residual and exact replay inputs](research/precision/forward-r94/README.md)
