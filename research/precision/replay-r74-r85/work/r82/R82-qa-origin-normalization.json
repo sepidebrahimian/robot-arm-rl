@@ -1,0 +1,10 @@
+{
+  "checks": "Keep all raw origins and times. Cold zero on both axes with invalid age and no real origin. Exact command, delivered torque, states, substep counts and all nonnegative packet origins.",
+  "development_or_test_opened": false,
+  "launcher_sha256": "547ace05f0bdda8d3a356577878bb0a0a6903f141c47bb2bc660ff41a7ad2a08",
+  "new_value": "Production R82 uses a single -1 origin sentinel for no accepted packet, never a fictional negative issued ID.",
+  "not_production_model_change": true,
+  "old_value": "R79 formula uses k-d, e.g. -2 then -1 for delay 2 before queue fills",
+  "preserved_frozen_sha": "9f9be8d400979fa375658cc7f0856e64e38c4a82619fa9ed53a8b12e075f833a",
+  "type": "QA-only comparison normalization"
+}

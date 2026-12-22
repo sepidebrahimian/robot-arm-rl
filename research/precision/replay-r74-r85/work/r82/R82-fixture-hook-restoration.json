@@ -1,0 +1,8 @@
+{
+  "fix": "Only under preflight, validate the exact old R79 hook and that both active observer scopes are closed, then restore original native hooks before normal R82 bind. No controller or simulator changed.",
+  "issue": "Returning from historical R79 wrapper hit the safety guard because its hooks were not restored in the frozen preflight finally block.",
+  "launcher_sha256": "c40dd2532344e82e5772f6d5a1a19c609f6e761b09aa2c244b1e0a73898bff82",
+  "parent_overlay_sha256": "38992b67885e9a14438bd8cd56e112c343302afa1d753c97f4077d0c18e11b32",
+  "scope": "Technical fixture retry of an unscored parity comparison only; all fixed-dev, selector-dev and holdout checks still unopened.",
+  "unchanged_runner_sha256": "36f15a9d2894bb2de2049a2751f4e2993c3e520ae58b668ef8fb7093a19c6092"
+}

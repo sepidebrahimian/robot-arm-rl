@@ -1,0 +1,15 @@
+{
+  "development_or_test_opened": false,
+  "files": {
+    "R82-fixture-shared-fit.zip": "d3d2b72c7d29a8b0a9dc6f3f2d822241a3eef5a2ac3d0c043808f60c15010b3f",
+    "launch_r82.py": "a34777918088e60972685a84fd0ff11f5b7eef2b5fbed90176f2d4d1aba96669"
+  },
+  "fix": "One checked import alias in separate launcher. All source, input, metric and original R82 frozen files remain exact.",
+  "fixture_fit_sha256": "08f0dd98c244acc95a8975ddc3f97504d53b4849b5858dd949adac439308f5aa",
+  "issue": "First technical rollout could not initialize: R71 ancestor has no r50 alias. R65 ancestor has the already frozen original R50 module.",
+  "launcher": "PYTHONDONTWRITEBYTECODE=1 env/bin/python r82/launch_r82.py <same stage arguments>",
+  "new_controller_steps_before_failure": 0,
+  "required_original_r50_module_sha256": "f9eaf29e01200263d2c62c644bb223d8f86e1c0170b957f73e8991b2293a6ea6",
+  "untouched_R82_frozen_manifest_sha256": "39dfac8e1d7527f7ba8acf9ab444973d69dfa9db6286a9d50392985f412a5850",
+  "untouched_R82_protocol_sha256": "9f9be8d400979fa375658cc7f0856e64e38c4a82619fa9ed53a8b12e075f833a"
+}

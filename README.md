@@ -147,3 +147,9 @@ S11. Do not mix checkpoints with the original frozen selections.
 - [Figures and tables](reports/analysis)
 - [Compact simulation defense reference](reports/defense-fa.md)
 - [Stage reports S00–S11](reports/stages)
+
+## Research branch: R74–R85
+
+See the [source index and verified replay setup](research/precision/replay-r74-r85/README.md)
+for the separate research experiments. This directory is not the final-suite
+`main` workflow described above.

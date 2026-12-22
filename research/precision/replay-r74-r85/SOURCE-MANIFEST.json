@@ -1,0 +1,589 @@
+{
+  "entries": {
+    "work/r74/R74-PROTOCOL.md": {
+      "archive": "R74-calibration-results.zip!R74-frozen.zip",
+      "member": "R74-PROTOCOL.md",
+      "sha256": "aafd3d7a660ac62ff1c8c52330f777afe03d111f5cd4c8ab3850110b8041cc5f"
+    },
+    "work/r74/r74.py": {
+      "archive": "R74-calibration-results.zip!R74-frozen.zip",
+      "member": "r74.py",
+      "sha256": "d03be5a1c82ba343f60e52f38a106c377ece4e1e9a1bfa2becd114a6c535c585"
+    },
+    "work/r75a/PROTOCOL.md": {
+      "archive": "R75A-results.zip!R75A-frozen.zip",
+      "member": "PROTOCOL.md",
+      "sha256": "f6ff56fa01e1257160cf56a1c7f6ddd0a0ec0d2770aceb9698c0b95c02556550"
+    },
+    "work/r75a/r75a.py": {
+      "archive": "R75A-results.zip!R75A-frozen.zip",
+      "member": "r75a.py",
+      "sha256": "3c7ad0bebe79483e94db71a905000e563c149255aaf6794a15fc38b662fd4b56"
+    },
+    "work/r76a/PROTOCOL.md": {
+      "archive": "R76A-results-audited.zip",
+      "member": "PROTOCOL.md",
+      "sha256": "c31230bbc17cbe6bc22323b38539b58fe9e03de24d5afedb9c5f44802af77ee7"
+    },
+    "work/r76a/r76a.py": {
+      "archive": "R76A-results-audited.zip",
+      "member": "r76a.py",
+      "sha256": "83d7ed41da0410eb1249ec50be2694bd473f515370a96e345278ecaca462b7e0"
+    },
+    "work/r76a/r76a_analyze.py": {
+      "archive": "R76A-results-audited.zip",
+      "member": "r76a_analyze.py",
+      "sha256": "f6b31fa53ace104c772dc1b36602b7b124989e27a04b396c34310d10b9c51379"
+    },
+    "work/r76b/PROTOCOL.md": {
+      "archive": "R76B-results-audited.zip",
+      "member": "PROTOCOL.md",
+      "sha256": "2d5d83a8a1c22cb6cba64f8eaf23692f0217d385fc7cfcf6ad9811e79bbe9844"
+    },
+    "work/r76b/analyze.py": {
+      "archive": "R76B-results-audited.zip",
+      "member": "analyze.py",
+      "sha256": "c9ceda1ee5fcffd8b77bf22b60e848c5fd4ca5de88cc2a42adcd7c611d97811c"
+    },
+    "work/r76b/r76b.py": {
+      "archive": "R76B-results-audited.zip",
+      "member": "r76b.py",
+      "sha256": "d902fe1318db0a4b797d27188b44525ad568c123d88da48896dd042170148ab0"
+    },
+    "work/r77a/PROTOCOL.md": {
+      "archive": "R77A-protocol-frozen(2).zip",
+      "member": "work/r77a/PROTOCOL.md",
+      "sha256": "b5d113e8ffba5762f93d5ddd8bf279f4a2ed43a91cb2d8c2eb74df3fe0bfe819"
+    },
+    "work/r77a/REPLAY.md": {
+      "archive": "R77A-protocol-frozen(2).zip",
+      "member": "work/r77a/REPLAY.md",
+      "sha256": "ca88e231afacb9d0d0674161880d19d4301648e6deb97db5017cf44b300a606c"
+    },
+    "work/r77a/experiment.py": {
+      "archive": "R77A-protocol-frozen(2).zip",
+      "member": "work/r77a/experiment.py",
+      "sha256": "c7725c83e661196f1d9b099a05f41587affaf008380ebc4db5d89075df790418"
+    },
+    "work/r77a/requirements.txt": {
+      "archive": "R77A-protocol-frozen(2).zip",
+      "member": "work/r77a/requirements.txt",
+      "sha256": "a2c2b8a5558ec07213d784f964c1ce2bd6d695ef5eeab5afd800aa01a7124e51"
+    },
+    "work/r77b/PROTOCOL.md": {
+      "archive": "R77B-protocol-frozen.zip",
+      "member": "work/r77b/PROTOCOL.md",
+      "sha256": "2cb6c0c4db4da29f2d24c420faf55a1664f4eed81db5f47eb393b02ab7ef5ec2"
+    },
+    "work/r77b/REPLAY.md": {
+      "archive": "R77B-protocol-frozen.zip",
+      "member": "work/r77b/REPLAY.md",
+      "sha256": "227cf66421eeaed11c4f60d3442745168b50b869df2f08ae831a769cdf91ef0a"
+    },
+    "work/r77b/audit_report.py": {
+      "archive": "R77B-protocol-frozen.zip",
+      "member": "work/r77b/audit_report.py",
+      "sha256": "e464c96bfa8f98c3242635725d92a0ccbc02e934347259c376157b1e7d1bfedd"
+    },
+    "work/r77b/experiment.py": {
+      "archive": "R77B-protocol-frozen.zip",
+      "member": "work/r77b/experiment.py",
+      "sha256": "97b194916e1e7aef85d411db756997a948311f3c78077a363e27c40b466f5dcf"
+    },
+    "work/r77b/model_utility.py": {
+      "archive": "R77B-protocol-frozen.zip",
+      "member": "work/r77b/model_utility.py",
+      "sha256": "b1e3d1b4d7386742c52929ee5f430d1b019a0f9628fd1fd3dd2ca22dc41cf29a"
+    },
+    "work/r77b/requirements.txt": {
+      "archive": "R77B-protocol-frozen.zip",
+      "member": "work/r77b/requirements.txt",
+      "sha256": "a2c2b8a5558ec07213d784f964c1ce2bd6d695ef5eeab5afd800aa01a7124e51"
+    },
+    "work/r77c/COMPATIBILITY.md": {
+      "archive": "R77C-trace-compatibility.zip",
+      "member": "COMPATIBILITY.md",
+      "sha256": "018f990f196671d8f59dee45701eedcbd2f393e7f6f452249036ebf7de971b25"
+    },
+    "work/r77c/PROTOCOL.md": {
+      "archive": "R77C-protocol-frozen.zip",
+      "member": "work/r77c/PROTOCOL.md",
+      "sha256": "339ab624ba457d338d65e9c7c4a64b7900e1cbe28b434f8c5a92b17d3b8ab0f5"
+    },
+    "work/r77c/REPLAY.md": {
+      "archive": "R77C-protocol-frozen.zip",
+      "member": "work/r77c/REPLAY.md",
+      "sha256": "77d34822fdcd048732b428f8c41da77c190241feff8e55c9e56ff6798f15e330"
+    },
+    "work/r77c/audit_report.py": {
+      "archive": "R77C-protocol-frozen.zip",
+      "member": "work/r77c/audit_report.py",
+      "sha256": "df5941f4539254d801dc388dd8192ca7dad68d4598a8dcc016af5905af564166"
+    },
+    "work/r77c/compat_trace_meta.py": {
+      "archive": "R77C-trace-compatibility.zip",
+      "member": "compat_trace_meta.py",
+      "sha256": "3e5cfd66b7da5feabe2aa9f57ac889974cca43b067df81d9a47ce80da41fbdf3"
+    },
+    "work/r77c/experiment.py": {
+      "archive": "R77C-protocol-frozen.zip",
+      "member": "work/r77c/experiment.py",
+      "sha256": "7ccee7b12f01271462716975ebcc64583f4c0a518c5f54cc1dc890a2df750b84"
+    },
+    "work/r77c/ref_and_cases.py": {
+      "archive": "R77C-protocol-frozen.zip",
+      "member": "work/r77c/ref_and_cases.py",
+      "sha256": "249b22f5907d21b3e293b3ffd0e8f7d0ffde6702c992e8eec081dbd602131bbe"
+    },
+    "work/r77c/requirements.txt": {
+      "archive": "R77C-protocol-frozen.zip",
+      "member": "work/r77c/requirements.txt",
+      "sha256": "a2c2b8a5558ec07213d784f964c1ce2bd6d695ef5eeab5afd800aa01a7124e51"
+    },
+    "work/r78a/PROTOCOL.md": {
+      "archive": "R78A-protocol-frozen.zip",
+      "member": "work/r78a/PROTOCOL.md",
+      "sha256": "9076e14227e2c057e60bea79078da48e1a55b2f914963385322e32fc6acdc276"
+    },
+    "work/r78a/REPLAY.md": {
+      "archive": "R78A-protocol-frozen.zip",
+      "member": "work/r78a/REPLAY.md",
+      "sha256": "9b578e36aa1e4151ad90acb1ebaf077674aca9c85ed23d03b1d6b065abc82cc9"
+    },
+    "work/r78a/audit_r78a.py": {
+      "archive": "R78A-protocol-frozen.zip",
+      "member": "work/r78a/audit_r78a.py",
+      "sha256": "7113df28070a85c52bde793ec1c0af07c6d3826429da78a512c8570f703fcf18"
+    },
+    "work/r78a/bank.py": {
+      "archive": "R78A-protocol-frozen.zip",
+      "member": "work/r78a/bank.py",
+      "sha256": "760280eeca27c66e9dac35ae007230f6ab224d6642167845b9ed5f357ce6192e"
+    },
+    "work/r78a/friction.py": {
+      "archive": "R78A-protocol-frozen.zip",
+      "member": "work/r78a/friction.py",
+      "sha256": "70ccf5c679c9f2d47d81ed8bf593de36fb9b01fd57d6364533124279163e5c62"
+    },
+    "work/r78a/requirements.txt": {
+      "archive": "R78A-protocol-frozen.zip",
+      "member": "work/r78a/requirements.txt",
+      "sha256": "a2c2b8a5558ec07213d784f964c1ce2bd6d695ef5eeab5afd800aa01a7124e51"
+    },
+    "work/r78a/run_r78a.py": {
+      "archive": "R78A-protocol-frozen.zip",
+      "member": "work/r78a/run_r78a.py",
+      "sha256": "2d83df9048259ee3dead54747a4010c782a22891f1de08f268e00bc5c39e828a"
+    },
+    "work/r78b/PROTOCOL.md": {
+      "archive": "R78B-protocol-frozen.zip",
+      "member": "work/r78b/PROTOCOL.md",
+      "sha256": "e0f053dffab8ff2e3424343ebb9b4673dbc18b34991215a595ae7ddbd20076a2"
+    },
+    "work/r78b/REPLAY.md": {
+      "archive": "R78B-protocol-frozen.zip",
+      "member": "work/r78b/REPLAY.md",
+      "sha256": "913079875a4cff6785943b1287baa41a7c148186d1d07b7cdf4a480f1af8a5e3"
+    },
+    "work/r78b/audit_r78b.py": {
+      "archive": "R78B-protocol-frozen.zip",
+      "member": "work/r78b/audit_r78b.py",
+      "sha256": "87edca6c9b57f15ae94b642a5dd52a02854a4c999b98d7150ae8ed5c5a24cd3c"
+    },
+    "work/r78b/bank_b.py": {
+      "archive": "R78B-protocol-frozen.zip",
+      "member": "work/r78b/bank_b.py",
+      "sha256": "d3475f211bb30dd4841a4f0bf0b9ddcfc588dac1460455d8b4a9d983ecec7ffa"
+    },
+    "work/r78b/deadzone.py": {
+      "archive": "R78B-protocol-frozen.zip",
+      "member": "work/r78b/deadzone.py",
+      "sha256": "5b567ffab8b31524f45b553a06dd7c1ce68837262d141b263d1c1eb260b1c339"
+    },
+    "work/r78b/requirements.txt": {
+      "archive": "R78B-protocol-frozen.zip",
+      "member": "work/r78b/requirements.txt",
+      "sha256": "a2c2b8a5558ec07213d784f964c1ce2bd6d695ef5eeab5afd800aa01a7124e51"
+    },
+    "work/r78b/run_r78b.py": {
+      "archive": "R78B-protocol-frozen.zip",
+      "member": "work/r78b/run_r78b.py",
+      "sha256": "b057792c4d595dd13c796d957e074dee9138b18b1e523c87de7781aaae48752e"
+    },
+    "work/r79/PROTOCOL.md": {
+      "archive": "R79-protocol-frozen.zip",
+      "member": "work/r79/PROTOCOL.md",
+      "sha256": "fad3fc07037256e2586b7a89419cb202930b1f78e589ee31713f56e78ee323a7"
+    },
+    "work/r79/R79-audit-compatibility.json": {
+      "archive": "R79-results-audited.zip",
+      "member": "R79-audit-compatibility.json",
+      "sha256": "f0f8beb6dfadb006f0d25e707d3c8df050b3a4d6ecbca12492a6f1e88937354b"
+    },
+    "work/r79/REPLAY.md": {
+      "archive": "R79-protocol-frozen.zip",
+      "member": "work/r79/REPLAY.md",
+      "sha256": "903520656952f28346857b8a5b0fd35719c0e885310883f27e1592b9ebe0b74f"
+    },
+    "work/r79/audit_r79.py": {
+      "archive": "R79-protocol-frozen.zip",
+      "member": "work/r79/audit_r79.py",
+      "sha256": "0f3d66176f0fbdef7fc5c57112ef51e27efac6499523b24e857d63023f152e49"
+    },
+    "work/r79/audit_r79_clock_exact.py": {
+      "archive": "R79-results-audited.zip",
+      "member": "audit_r79_clock_exact.py",
+      "sha256": "aa8b7fc65a2e95a93006395fbc6e308226e5487e28cbd2569f2b82002f3cb942"
+    },
+    "work/r79/bank.py": {
+      "archive": "R79-protocol-frozen.zip",
+      "member": "work/r79/bank.py",
+      "sha256": "27fe8a68fd791086296d53a09bf270dc4e15bd0179c6bcebc93ec218ca8e7bc6"
+    },
+    "work/r79/delay.py": {
+      "archive": "R79-protocol-frozen.zip",
+      "member": "work/r79/delay.py",
+      "sha256": "33ab4f6fa95a03b5c164af8d5281eb932b4385fd4cdc1aecadeed8f66cbf8559"
+    },
+    "work/r79/requirements.txt": {
+      "archive": "R79-protocol-frozen.zip",
+      "member": "work/r79/requirements.txt",
+      "sha256": "a2c2b8a5558ec07213d784f964c1ce2bd6d695ef5eeab5afd800aa01a7124e51"
+    },
+    "work/r79/run_r79.py": {
+      "archive": "R79-protocol-frozen.zip",
+      "member": "work/r79/run_r79.py",
+      "sha256": "2fa1ded8743048c92f8b6dc0ba10a3ca67b24614f6a9c1e0e752995a34342dc0"
+    },
+    "work/r80/PROTOCOL.md": {
+      "archive": "R80-protocol-frozen.zip",
+      "member": "work/r80/PROTOCOL.md",
+      "sha256": "9b36ba29813479dfee395ec6a6b966dac9488d8e8adf54f7a9e4d85b0c8f181b"
+    },
+    "work/r80/REPLAY.md": {
+      "archive": "R80-protocol-frozen.zip",
+      "member": "work/r80/REPLAY.md",
+      "sha256": "3d460f2b6aec022de79b6c49a47dde1bfb390dd5ddb86a030f4dc42351ea0e3e"
+    },
+    "work/r80/actuator.py": {
+      "archive": "R80-protocol-frozen.zip",
+      "member": "work/r80/actuator.py",
+      "sha256": "4566194f95cd5b3148924f80e1f87d8f72e40cc8c74127003cdece1c073a15fa"
+    },
+    "work/r80/audit_r80.py": {
+      "archive": "R80-protocol-frozen.zip",
+      "member": "work/r80/audit_r80.py",
+      "sha256": "74fc7827fe4bfb19b10eaa71e58e4e9286d12395e3af5830678911f31473d466"
+    },
+    "work/r80/bank.py": {
+      "archive": "R80-protocol-frozen.zip",
+      "member": "work/r80/bank.py",
+      "sha256": "6b5012a30d7f5892c10c376badba98eee44caa22b0580a23c678230066dec0b9"
+    },
+    "work/r80/requirements.txt": {
+      "archive": "R80-protocol-frozen.zip",
+      "member": "work/r80/requirements.txt",
+      "sha256": "a2c2b8a5558ec07213d784f964c1ce2bd6d695ef5eeab5afd800aa01a7124e51"
+    },
+    "work/r80/run_r80.py": {
+      "archive": "R80-protocol-frozen.zip",
+      "member": "work/r80/run_r80.py",
+      "sha256": "318c9e4de09155cac00c60f697c7b92b77007c6186cb13c07153250549da2bde"
+    },
+    "work/r81/PROTOCOL.md": {
+      "archive": "R81-protocol-frozen.zip",
+      "member": "work/r81/PROTOCOL.md",
+      "sha256": "79d70af8a23d1701452c09dd9e327e4bb3ec43d0216595d28c1f10e6ce099956"
+    },
+    "work/r81/REPLAY.md": {
+      "archive": "R81-protocol-frozen.zip",
+      "member": "work/r81/REPLAY.md",
+      "sha256": "1854f5cc5ca7e2600593840aff5b928a3c4fc0888129dc76bfab49473e55e49a"
+    },
+    "work/r81/audit_r81.py": {
+      "archive": "R81-protocol-frozen.zip",
+      "member": "work/r81/audit_r81.py",
+      "sha256": "08df65236bb078e3acf659d9fcb932a796050e35a7f426ec30467deb31bed9bf"
+    },
+    "work/r81/bank81.py": {
+      "archive": "R81-protocol-frozen.zip",
+      "member": "work/r81/bank81.py",
+      "sha256": "baf5da2df0c9e00974f54925af784bc4ebadb93af96394077d2036236b93160d"
+    },
+    "work/r81/controllers81.py": {
+      "archive": "R81-protocol-frozen.zip",
+      "member": "work/r81/controllers81.py",
+      "sha256": "9692a7ef3f06317b4167e835bd798db980f75e5c425015aa8ef9b7e739a29254"
+    },
+    "work/r81/plan.py": {
+      "archive": "R81-protocol-frozen.zip",
+      "member": "work/r81/plan.py",
+      "sha256": "31cd27d62358b2631f92f07df3ff38214845488d6a951192920bf295fea21c28"
+    },
+    "work/r81/replay_r80.py": {
+      "archive": "R81-R80-replay-audit.zip",
+      "member": "replay_r80.py",
+      "sha256": "1c132aadeef50c106f63848ddd40e750b4da78eb21d9a403a1866d51d9241e7b"
+    },
+    "work/r81/requirements.txt": {
+      "archive": "R81-protocol-frozen.zip",
+      "member": "work/r81/requirements.txt",
+      "sha256": "a2c2b8a5558ec07213d784f964c1ce2bd6d695ef5eeab5afd800aa01a7124e51"
+    },
+    "work/r81/restore_r80.py": {
+      "archive": "R81-protocol-frozen.zip",
+      "member": "work/r81/restore_r80.py",
+      "sha256": "9e5324184c11f3a924ab77a45734c4a43d5469bbac428220ece044df47f76896"
+    },
+    "work/r81/run_r81.py": {
+      "archive": "R81-protocol-frozen.zip",
+      "member": "work/r81/run_r81.py",
+      "sha256": "cb571c2223bb4df08ad31b4549f7b0db0e8e236eea6e3737794996ab88d67aea"
+    },
+    "work/r81/stats81.py": {
+      "archive": "R81-protocol-frozen.zip",
+      "member": "work/r81/stats81.py",
+      "sha256": "04ec771a6d092e6922cd05165e030db396fb359aa062457c1ec4583cd4fa59d4"
+    },
+    "work/r82/PROTOCOL.md": {
+      "archive": "R82-protocol-frozen.zip",
+      "member": "work/r82/PROTOCOL.md",
+      "sha256": "b5e3ba4e928e2e63b019ab29d9dde15d6e104e556ccddccaed9a24c6fa5b82d0"
+    },
+    "work/r82/R82-fixture-hook-restoration.json": {
+      "archive": "R82-fixture-hook-restoration.zip",
+      "member": "R82-fixture-hook-restoration.json",
+      "sha256": "190569fa9603258cad1ef625b955078fa7de06dcb7d6e58d7c05b0c3ab97b6b4"
+    },
+    "work/r82/R82-import-compatibility.json": {
+      "archive": "R82-import-compatibility.zip",
+      "member": "R82-import-compatibility.json",
+      "sha256": "68a79ba91b293c0be52077e5897c7bb698ec3c8b116b56c6a9d5e6bcc83fa983"
+    },
+    "work/r82/R82-qa-origin-normalization.json": {
+      "archive": "R82-qa-origin-normalization.zip",
+      "member": "R82-qa-origin-normalization.json",
+      "sha256": "01ffd532c66bccab412adaca77ccd91e4c6f60b947b1175633bf72c2dabf09b7"
+    },
+    "work/r82/REPLAY.md": {
+      "archive": "R82-protocol-frozen.zip",
+      "member": "work/r82/REPLAY.md",
+      "sha256": "98adb76f70d72d6e5d3d505abdbe8ecff3ef82043151e080557114cc9caf85ae"
+    },
+    "work/r82/audit_r82.py": {
+      "archive": "R82-protocol-frozen.zip",
+      "member": "work/r82/audit_r82.py",
+      "sha256": "4acaa5c3786568468f5cdaac420a720f5b4b15f35a41464e224bf68760197ee8"
+    },
+    "work/r82/bank82.py": {
+      "archive": "R82-protocol-frozen.zip",
+      "member": "work/r82/bank82.py",
+      "sha256": "280bc56b6fc70f02ca45d96330fe3278ae5128a4b386b6005e59717683cb0f29"
+    },
+    "work/r82/ctrl82.py": {
+      "archive": "R82-protocol-frozen.zip",
+      "member": "work/r82/ctrl82.py",
+      "sha256": "4754e6ac03d0289c9fe20c8e47414c240fc89558a3c5ce8d7d916a665cfc4aea"
+    },
+    "work/r82/launch_r82.py": {
+      "archive": "R82-import-compatibility.zip",
+      "member": "launch_r82.py",
+      "sha256": "a34777918088e60972685a84fd0ff11f5b7eef2b5fbed90176f2d4d1aba96669"
+    },
+    "work/r82/launch_r82_v2.py": {
+      "archive": "R82-fixture-hook-restoration.zip",
+      "member": "launch_r82_v2.py",
+      "sha256": "c40dd2532344e82e5772f6d5a1a19c609f6e761b09aa2c244b1e0a73898bff82"
+    },
+    "work/r82/launch_r82_v3.py": {
+      "archive": "R82-qa-origin-normalization.zip",
+      "member": "launch_r82_v3.py",
+      "sha256": "547ace05f0bdda8d3a356577878bb0a0a6903f141c47bb2bc660ff41a7ad2a08"
+    },
+    "work/r82/metrics82.py": {
+      "archive": "R82-protocol-frozen.zip",
+      "member": "work/r82/metrics82.py",
+      "sha256": "ad35c48f0a799bfeb32f5315eec817c15f5d64baaf66406c892af52f85196b3d"
+    },
+    "work/r82/plan82.py": {
+      "archive": "R82-protocol-frozen.zip",
+      "member": "work/r82/plan82.py",
+      "sha256": "4d64ceeb66b5e3495f5a1c5251811824296f18cce69a1736414660378985732c"
+    },
+    "work/r82/queue82.py": {
+      "archive": "R82-protocol-frozen.zip",
+      "member": "work/r82/queue82.py",
+      "sha256": "467cfa92cf1056253e083e19f0ce78efc3581f1e2fb70d541549a712977911db"
+    },
+    "work/r82/requirements.txt": {
+      "archive": "R82-protocol-frozen.zip",
+      "member": "work/r82/requirements.txt",
+      "sha256": "a2c2b8a5558ec07213d784f964c1ce2bd6d695ef5eeab5afd800aa01a7124e51"
+    },
+    "work/r82/run_checked_v3.py": {
+      "archive": "R82-execution-edge-v3.zip",
+      "member": "run_checked_v3.py",
+      "sha256": "e5b07bde991e0d69b64b6942b792e3286a55e7d2e20c3b959b6aac4c7b6d3eff"
+    },
+    "work/r82/run_r82.py": {
+      "archive": "R82-protocol-frozen.zip",
+      "member": "work/r82/run_r82.py",
+      "sha256": "36f15a9d2894bb2de2049a2751f4e2993c3e520ae58b668ef8fb7093a19c6092"
+    },
+    "work/r82/stats82.py": {
+      "archive": "R82-protocol-frozen.zip",
+      "member": "work/r82/stats82.py",
+      "sha256": "d16d453894833fb1c36348669a3a21b7214ea8c25146169b2b8009eb1d15a22a"
+    },
+    "work/r83/PROTOCOL.md": {
+      "archive": "R83-protocol-frozen.zip",
+      "member": "work/r83/PROTOCOL.md",
+      "sha256": "a0ea20bd4bc5be2cd1d4fa10b6dd27685ef20cdaa7c950163da56a2a2943e88b"
+    },
+    "work/r83/R83-REPLAY-CHECKED.md": {
+      "archive": "R83-results-replay-index.zip!R83-reporting-design.zip",
+      "member": "R83-REPLAY-CHECKED.md",
+      "sha256": "e8ae6ccf46e2635ea3f729b74eb679eb211e86497a07a2667fb009446ed97993"
+    },
+    "work/r83/R83-qa-existing-fixture-v2.md": {
+      "archive": "R83-execution-edge-v2.zip!R83-qualify-replay-only-v2.zip",
+      "member": "R83-qa-existing-fixture-v2.md",
+      "sha256": "d5b8fc64dbff267f8901f69d7b2f3eed5ac1521a173ecb405a407cfb8dc96f9c"
+    },
+    "work/r83/R83-qa-existing-fixture.md": {
+      "archive": "R83-execution-edge-v2.zip!R83-qualify-replay-only-v2.zip",
+      "member": "R83-qa-existing-fixture.md",
+      "sha256": "ac8450cee5ab8025a603c41cb8a3bcbef561541d8c42953834bb877f5daea02f"
+    },
+    "work/r83/REPLAY.md": {
+      "archive": "R83-protocol-frozen.zip",
+      "member": "work/r83/REPLAY.md",
+      "sha256": "9d7ae22f8468bb12a04b7c71b8c38b58b688b915778e8982a63931262f38976e"
+    },
+    "work/r83/audit_r83.py": {
+      "archive": "R83-results-replay-index.zip!R83-reporting-design.zip",
+      "member": "audit_r83.py",
+      "sha256": "b376adbdd85acc111819cf5c55ef3e4b0177056570ef0ca3aea35b91f5985333"
+    },
+    "work/r83/bank83.py": {
+      "archive": "R83-protocol-frozen.zip",
+      "member": "work/r83/bank83.py",
+      "sha256": "b548c8bc3587a28351ac01a4efa11a93d7d4d17cd017b22eaf6593a56983ec25"
+    },
+    "work/r83/evaluate83.py": {
+      "archive": "R83-protocol-frozen.zip",
+      "member": "work/r83/evaluate83.py",
+      "sha256": "39a9576652f431f2091662fc19746f10a48ca620888d5a1ff7c500e6c8d7c102"
+    },
+    "work/r83/qa_existing_fixture_83.py": {
+      "archive": "R83-execution-edge-v2.zip!R83-qualify-replay-only-v2.zip",
+      "member": "qa_existing_fixture_83.py",
+      "sha256": "be4c9a6d2c73975105e97927d9984e6364e83e1c33afed6e800ad935a25223bc"
+    },
+    "work/r83/qa_existing_fixture_83_v2.py": {
+      "archive": "R83-execution-edge-v2.zip!R83-qualify-replay-only-v2.zip",
+      "member": "qa_existing_fixture_83_v2.py",
+      "sha256": "82515d4027c9ec3e6862f75f73fa3f11f598d1c883c4b78d495ac4da1d83ba29"
+    },
+    "work/r83/run_checked_r83_v2.py": {
+      "archive": "R83-execution-edge-v2.zip",
+      "member": "run_checked_r83_v2.py",
+      "sha256": "ef377c215ef44095795027c09fa34b2a5767ba007582562fa7ce39e4a1690875"
+    },
+    "work/r83/run_r83.py": {
+      "archive": "R83-protocol-frozen.zip",
+      "member": "work/r83/run_r83.py",
+      "sha256": "f49d71d497b01299a8f1e64404929bc6461830ec9348416541c71d8cae498734"
+    },
+    "work/r83/shadow83.py": {
+      "archive": "R83-protocol-frozen.zip",
+      "member": "work/r83/shadow83.py",
+      "sha256": "52380c185a365c527918af3d625e3dd0d082b1c000fe4e8835f27c81ddce2f69"
+    },
+    "work/r84/PROTOCOL.md": {
+      "archive": "R84-protocol-frozen.zip",
+      "member": "work/r84/PROTOCOL.md",
+      "sha256": "73e884b70f60a9ef3844c37970bfb21eb05205ad886e5543ea149f2b63a4ac5f"
+    },
+    "work/r84/R84-QA-REPLAY-only.md": {
+      "archive": "R84-execution-edge.zip!R84-qa-metadata-only.zip",
+      "member": "R84-QA-REPLAY-only.md",
+      "sha256": "22f26369bd5c9b8b30d69d01944308842a021b8d375032772cfa46c15272df02"
+    },
+    "work/r84/REPLAY.md": {
+      "archive": "R84-protocol-frozen.zip",
+      "member": "work/r84/REPLAY.md",
+      "sha256": "2fe528c6d71bba0932b228022fca5398d8e96e04b62a627c0ac1af6db09765b2"
+    },
+    "work/r84/bank84.py": {
+      "archive": "R84-protocol-frozen.zip",
+      "member": "work/r84/bank84.py",
+      "sha256": "14ade30a41f281f9110552f450ad81ca544d1c178f311188dda50d124ac4e8b9"
+    },
+    "work/r84/finalize84.py": {
+      "archive": "R84-protocol-frozen.zip",
+      "member": "work/r84/finalize84.py",
+      "sha256": "e675aa6607611bd514095489c272c79f174b78a7236a94c197c7e28f66d64499"
+    },
+    "work/r84/measure84.py": {
+      "archive": "R84-protocol-frozen.zip",
+      "member": "work/r84/measure84.py",
+      "sha256": "17b71425173275cec1dea120e12ea57a71bb6fad66fa5aec8844e7e9b158f3dc"
+    },
+    "work/r84/predict84.py": {
+      "archive": "R84-protocol-frozen.zip",
+      "member": "work/r84/predict84.py",
+      "sha256": "eb83ea70a67c11ae11b3da2165914226410d992a103669600ddcae3f02f39c5c"
+    },
+    "work/r84/qa_posture84.py": {
+      "archive": "R84-execution-edge.zip!R84-qa-metadata-only.zip",
+      "member": "qa_posture84.py",
+      "sha256": "9480965b45234441e6e7cc3843687c6aa603d45d0788285b5cb664fcf8e9fc24"
+    },
+    "work/r84/run_checked_r84.py": {
+      "archive": "R84-execution-edge.zip",
+      "member": "run_checked_r84.py",
+      "sha256": "0fc7d1a948d2ebc4db8ba738e33b0f2bb29402b2c84759414e9278bbfb571b44"
+    },
+    "work/r84/run_r84.py": {
+      "archive": "R84-protocol-frozen.zip",
+      "member": "work/r84/run_r84.py",
+      "sha256": "f0b21d31e4ea9f2468f8e29e71c82d5ea4eadc3cae01a02aea5e91f81a905c6b"
+    },
+    "work/r85/PROTOCOL.md": {
+      "archive": "R85-protocol-frozen.zip",
+      "member": "work/r85/PROTOCOL.md",
+      "sha256": "80173bb5cf105f8e35cd5adabf2341d73a705bc4217d47434a282a70cc28eed6"
+    },
+    "work/r85/REPLAY.md": {
+      "archive": "R85-protocol-frozen.zip",
+      "member": "work/r85/REPLAY.md",
+      "sha256": "acc51cacec0305289bab41640cda6e374aa20449734c36976b29d10cf3b55f54"
+    },
+    "work/r85/bank85.py": {
+      "archive": "R85-protocol-frozen.zip",
+      "member": "work/r85/bank85.py",
+      "sha256": "b722fe882a4a7df987323be592a271c59e6e65e0d9d3bb2ffc785aa44e6c00e2"
+    },
+    "work/r85/finalize85.py": {
+      "archive": "R85-protocol-frozen.zip",
+      "member": "work/r85/finalize85.py",
+      "sha256": "e797ee019370edf1c04b38fd71d833e5ce35e572dd3dfa1475e179ca714ef9f0"
+    },
+    "work/r85/measure85.py": {
+      "archive": "R85-protocol-frozen.zip",
+      "member": "work/r85/measure85.py",
+      "sha256": "a1d825746123cf27ec429dd3f0139d3155ae56fdba77595665b93ee5e3c76dcb"
+    },
+    "work/r85/predict85.py": {
+      "archive": "R85-protocol-frozen.zip",
+      "member": "work/r85/predict85.py",
+      "sha256": "5a90f51942b300bbe5d811d546bdcafeaabbb6b8967be9af3b96036eedaab1c3"
+    },
+    "work/r85/run_r85.py": {
+      "archive": "R85-protocol-frozen.zip",
+      "member": "work/r85/run_r85.py",
+      "sha256": "5102dccd8737e9a3e93cf80d7ec3dde05a71c5c2dcb44cc4ed009e7bde6c5186"
+    }
+  }
+}

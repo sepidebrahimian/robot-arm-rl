@@ -1,0 +1,11 @@
+{
+  "changed_acceptance_thresholds": false,
+  "changed_controller_or_experiment": false,
+  "changed_recorded_effort_or_comparison_scores": false,
+  "new_simulations_done": 0,
+  "original_preregistered_audit_sha256": "0f3d66176f0fbdef7fc5c57112ef51e27efac6499523b24e857d63023f152e49",
+  "patch_source_sha256": "aa8b7fc65a2e95a93006395fbc6e308226e5487e28cbd2569f2b82002f3cb942",
+  "realized_audit_sha256": "761cf78f20edd32cb45bc58eb8e4e35f3133e324221133c604821f315915e015",
+  "reason": "Floating timestamps and shifted reduction order differed by 4.55e-13 on redundant exact whole-hold effort identity. Use integer verified physical substeps and exact-duration sample clock for this one identity only.",
+  "repair_scope": "Redundant integrity assertion for total delivered torque during complete runs only."
+}

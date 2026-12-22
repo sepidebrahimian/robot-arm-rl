@@ -1,0 +1,7 @@
+# R85 reproduction, final step in this authorized sequence
+
+Restore verified R84/R83/R82 archives via their recorded SHA/Library receipts and reproduction instructions; older sources remain unchanged. R85 has no third-party executable instructions and its exact original simulator and source anchors are pinned by the freeze. Use tested Linux CPU reproduction environment with PYTHONDONTWRITEBYTECODE=1 and launch env/bin/python -u r85/run_r85.py from work.
+
+For a new isolated study copy only, freeze before any fit. Recover the freeze and validate files if resuming. Run fit-fixture, fixture --block 0 and --block 1, then qualify (original physical records required; no re-run to qualify). The analytical filter fixtures prove only digital signal behavior. After the exact fixture package is durably stored, run fit-dev, all eight dev --block N stages and select-dev. Check/save the actual gate from independently rerun command reconstruction. If the gate fails, finalize with independent bank/fit/locks explicitly unopened. If the gate passes, first store lock-test, then fit-test then test --block 0..11. Save each exact raw block before advancing.
+
+Use PYTHONDONTWRITEBYTECODE=1 MPLCONFIGDIR="$PWD/r85/.mpl" env/bin/python -u r85/finalize85.py for the no-new-physics final audit and figures. It uses exact outcomes only: any new physical simulation, train, testing under unknown latency or starting R86 is outside this scope. Retry only missing validated checkpoints after failure; do not silently repeat or change a committed score.
