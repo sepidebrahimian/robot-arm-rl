@@ -1,0 +1,10 @@
+# Keep owner-local evidence outside the checkout.
+__pycache__/
+run/
+raw/
+raw-routes/
+*.zip
+*.npy
+*.npz
+bank93.py
+R93-durable-archive-manifest.json
