@@ -1,0 +1,9 @@
+# Owner-local data and replay files should stay outside the Git checkout.
+__pycache__/
+run/
+raw/
+raw-routes/
+*.zip
+*.npy
+*.npz
+R89-durable-archive-manifest.json
