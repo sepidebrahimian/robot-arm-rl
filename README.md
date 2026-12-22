@@ -148,8 +148,10 @@ S11. Do not mix checkpoints with the original frozen selections.
 - [Compact simulation defense reference](reports/defense-fa.md)
 - [Stage reports S00–S11](reports/stages)
 
-## Research branch: R74–R85
+## Research branch: R74–R86
 
 See the [source index and verified replay setup](research/precision/replay-r74-r85/README.md)
 for the separate research experiments. This directory is not the final-suite
 `main` workflow described above.
+
+- [R86 controller, frozen-source checks and exact replay inputs](research/precision/forward-r86/README.md)

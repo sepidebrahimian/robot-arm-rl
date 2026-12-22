@@ -1,0 +1,9 @@
+*.zip
+*.npz
+*.pth
+*.pt
+*.pkl
+*.gz
+**/run/
+**/raw/
+**/weights/
